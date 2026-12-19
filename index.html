@@ -3472,5 +3472,51 @@ _idle(function(){
   });
 });
 </script>
+<style>
+  /* Play the story, and the whole-world control */
+  .leaflet-top.leaflet-left .leaflet-bar.leaflet-control-world a.play-story{display:inline-flex !important;align-items:center;gap:8px;background:rgba(29,49,71,0.95) !important;color:#eef0f2 !important}
+  .leaflet-top.leaflet-left .leaflet-bar.leaflet-control-world a.play-story:hover{background:rgba(50,108,159,0.95) !important}
+  #playStory .tri{width:0;height:0;border-left:8px solid #c8dceb;border-top:5px solid transparent;border-bottom:5px solid transparent}
+  #storyOverlay{position:fixed;inset:0;z-index:6000;background:#06101c;display:none}
+  #storyOverlay.open{display:block}
+  #storyOverlay iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  #storyClose{position:absolute;left:50%;top:64px;transform:translateX(-50%);z-index:2;padding:7px 14px;font:400 12px/1 'Marcellus','Georgia',serif;letter-spacing:1px;text-transform:uppercase;
+    color:#eef0f2;background:rgba(8,12,27,0.92);border:1px solid rgba(149,198,228,0.45);border-radius:3px;cursor:pointer}
+  #storyClose:hover{background:rgba(50,108,159,0.9)}
+  .leaflet-top.leaflet-left .leaflet-bar.leaflet-control-world a{width:auto !important;padding:0 13px !important;font:400 12.5px/34px 'Marcellus','Georgia',serif !important;letter-spacing:.8px;text-transform:uppercase;white-space:nowrap;text-decoration:none}
+</style>
+<div id="storyOverlay" role="dialog" aria-label="The Banned Market: the story map">
+  <button id="storyClose" type="button">&larr; Back to the map</button>
+  <iframe id="storyFrame" title="The Banned Market: Illegal Drugs Worldwide" allow="autoplay; fullscreen"></iframe>
+</div>
+<script>
+(function(){
+  var STORY_URL = "https://welcometoyourgalaxy.github.io/maps/drug_trade.html";
+  var ov = document.getElementById("storyOverlay"), fr = document.getElementById("storyFrame");
+  function openStory(){ if (!fr.getAttribute("src") || fr.getAttribute("src") === "about:blank") fr.setAttribute("src", STORY_URL); ov.classList.add("open"); }
+  document.getElementById("storyClose").addEventListener("click", function(){
+    try { fr.contentWindow.speechSynthesis && fr.contentWindow.speechSynthesis.cancel(); } catch (e) {}
+    fr.setAttribute("src", "about:blank"); ov.classList.remove("open");
+  });
+  document.addEventListener("keydown", function(e){ if (e.key === "Escape" && ov.classList.contains("open")) document.getElementById("storyClose").click(); });
+  /* the whole world: one press brings the full map back into the open space between the panels */
+  function wholeWorld(){
+    try { map.closePopup(); } catch (e) {}
+    var p = (typeof visiblePad === "function") ? visiblePad() : { tl: [40, 110], br: [40, 60] };
+    map.fitBounds([[-56, -172], [76, 180]], { paddingTopLeft: p.tl, paddingBottomRight: p.br, animate: true });
+  }
+  var World = L.Control.extend({ options: { position: "topleft" }, onAdd: function(){
+    var div = L.DomUtil.create("div", "leaflet-bar leaflet-control leaflet-control-world");
+    var a = L.DomUtil.create("a", "", div); a.href = "#"; a.title = "Show the whole world"; a.setAttribute("role", "button"); a.textContent = "Whole world";
+    L.DomEvent.on(a, "click", function(e){ L.DomEvent.preventDefault(e); L.DomEvent.stopPropagation(e); wholeWorld(); });
+    var s = L.DomUtil.create("a", "play-story", div); s.href = "#"; s.id = "playStory"; s.title = "Play the story of the illegal drug trade worldwide, from the treaties to the street"; s.setAttribute("role", "button");
+    s.innerHTML = '<span class="tri"></span>Play the story';
+    L.DomEvent.on(s, "click", function(e){ L.DomEvent.preventDefault(e); L.DomEvent.stopPropagation(e); openStory(); });
+    L.DomEvent.disableClickPropagation(div);
+    return div; } });
+  map.addControl(new World());
+})();
+</script>
+
 </body>
 </html>
