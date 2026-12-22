@@ -3621,7 +3621,7 @@ body.story #playStory .tri{border:0;width:8px;height:8px;background:#c8dceb;}
 body.story #sidebar,body.story #rightbar,body.story #idxStatsBar{display:none !important;}
 body.story #stChap,body.story #stPanel,body.story #stBar{display:flex;}
 .st-box{position:fixed;z-index:1100;flex-direction:column;background:rgba(8,12,27,0.94);border:1px solid var(--accent-soft);border-radius:10px;box-shadow:0 8px 32px rgba(0,0,0,0.45);color:#e0ddd5;font-family:'Marcellus','Georgia',serif;}
-#stChap{left:12px;top:86px;bottom:78px;width:300px;}
+#stChap{left:12px;top:88px;bottom:78px;width:300px;}
 #stChap .st-hd,#stPanel .st-hd{padding:10px 14px 8px;border-bottom:1px solid rgba(255,255,255,0.08);font-size:11px;letter-spacing:1.2px;text-transform:uppercase;color:#9aa3b6;display:flex;justify-content:space-between;align-items:center;}
 #stChap .st-scroll{overflow-y:auto;padding:4px 10px 10px;scrollbar-width:thin;flex:1;}
 .st-ch-part{font-size:10.5px;letter-spacing:1px;text-transform:uppercase;color:#8a93a8;margin:12px 4px 4px;}
@@ -3633,7 +3633,7 @@ body.story #stChap,body.story #stPanel,body.story #stBar{display:flex;}
 .st-ch.now{background:rgba(50,108,159,0.28);}
 .st-ch.now .n{background:rgba(149,198,228,0.85);color:#0a0c16;border-color:transparent;}
 #stLibH{font-size:10.5px;letter-spacing:1px;text-transform:uppercase;color:#8a93a8;margin:16px 4px 4px;}
-#stPanel{right:12px;top:64px;bottom:78px;width:min(420px,32vw);}
+#stPanel{right:12px;top:88px;bottom:78px;width:min(420px,32vw);}
 #stPBody{overflow-y:auto;padding:12px 16px 14px;flex:1;scrollbar-width:thin;}
 #stPBody h2{font:400 19px/1.25 'Marcellus','Georgia',serif;color:#f0ece4;margin:4px 0 9px;}
 .st-meta{font-size:10.5px;letter-spacing:.8px;text-transform:uppercase;color:#8a93a8;}
@@ -3704,7 +3704,6 @@ body.story #stIntro.open{display:block;}
   <button type="button" data-st="nextch" title="Next chapter">&raquo;</button>
   <span id="stProg"></span><span id="stPos"></span>
   <select id="stSpeed" title="Reading speed"><option value="0.75">Slower</option><option value="1" selected>Normal speed</option><option value="1.4">Faster</option></select>
-  <button type="button" data-st="view">On the map only</button>
   <button type="button" data-st="exit" class="st-exit">Close the story</button>
 </div>
 <div id="stIntro" role="dialog" aria-label="Chapter introduction"></div>
@@ -4019,10 +4018,14 @@ function togglePlay(){
 /* ---------------------------------------------------------------- the slide panel and the chapter list */
 function renderPanel(){
   var f = FLOWS[ST.fi], st = ST.si >= 0 ? f.steps[ST.si] : null, h;
-  if(!st){
-    h = '<div class="st-meta">Chapter '+(ST.fi+1)+' of '+FLOWS.length+' &middot; Introduction</div><h2>'+esc(f.title)+'</h2>'+
-        '<div class="st-text">'+esc(f.kick)+'</div><div class="st-note">The chapter introduction is open in the middle of the map. Press <b>Begin the chapter</b> or the forward button to go to its first slide.</div>';
-  } else {
+  /* During a chapter introduction only the middle box is shown; the slide box on the
+     right stays hidden so there are not two boxes carrying the same text. */
+  var panel = $('stPanel'); if(panel) panel.style.display = st ? '' : 'none';
+  if(!st){ $('stPos').textContent = 'Part '+(f.part+1)+' · Chapter '+(ST.fi+1)+' of '+FLOWS.length+' · Introduction';
+    $('stProg').innerHTML = FLOWS.map(function(g, i){ return '<i class="'+(i < ST.fi ? 'done' : i === ST.fi ? 'now' : '')+'" data-fi="'+i+'" title="Chapter '+(i+1)+': '+esc(g.title)+'"></i>'; }).join('');
+    return;
+  }
+  {
     var ser = st.data ? SER[st.data] : null;
     var recs = st.ex.map(recOf).filter(function(o){ return o.r; });
     var recHtml = '';
@@ -4035,7 +4038,7 @@ function renderPanel(){
     var orgHtml = st.pl.length ? '<div class="m-h">Ringed on the map</div><div class="st-chips">'+st.pl.map(function(k){ var p = PBY[k]; return p ? '<a href="#" class="st-chip" data-org="'+k+'">'+esc(p.n)+'</a>' : ''; }).join('')+'</div>' : '';
     h = '<div class="st-meta">Chapter '+(ST.fi+1)+' of '+FLOWS.length+' &middot; Slide '+(ST.si+1)+' of '+f.steps.length+' &middot; '+esc(st.y)+' &middot; '+esc(st.p)+'</div>'+
         '<h2>'+esc(st.cap)+'</h2>'+
-        (ST.view === 'slide' ? '<div class="st-text">'+st.t+'</div>' : '')+
+        '<div class="st-text">'+st.t+'</div>'+
         (ser ? '<div class="st-legh">'+esc(ser.label)+'</div>'+legendHtml(ser) : '')+
         '<div class="st-note"><b>On the map.</b> '+esc(st.m||'')+'</div>'+orgHtml+recHtml+
         (st.src ? '<div class="ci-c">Source: <a href="'+esc(st.src)+'" target="_blank" rel="noopener">'+esc(host(st.src))+'</a></div>' : '');
@@ -4220,7 +4223,6 @@ document.addEventListener('click', function(e){
   if(c === 'exit') return exitStory();
   if(c === 'chaps') return $('stChap').classList.toggle('open');
   if(c === 'closeread') return closeReader();
-  if(c === 'view'){ ST.view = ST.view === 'slide' ? 'map' : 'slide'; a.textContent = ST.view === 'slide' ? 'On the map only' : 'Show the slide text'; return renderPanel(); }
 }, false);
 document.addEventListener('click', function(e){ if(e.target && e.target.id === 'stRead') closeReader(); });
 document.addEventListener('keydown', function(e){
