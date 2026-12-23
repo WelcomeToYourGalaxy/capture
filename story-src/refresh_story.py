@@ -1,7 +1,7 @@
 """Refresh the story inside index.html after the story map (maps/drug-trade-src) is rebuilt.
 
-The drug_trade build writes capture_story.json next to drug_trade.html. This puts it into
-index.html between the STORY-DATA markers, with the few wordings that pointed at the old
+The build in maps/drug-trade-src writes capture_story.json. This puts it into
+index.html between the STORY-DATA markers, with the few wordings written for a
 stand-alone page changed to fit this map. Nothing else in the page is touched.
 
     python3 story-src/refresh_story.py path/to/capture_story.json index.html
@@ -17,6 +17,7 @@ METHOD_FIX = [
     ("<p>The map has five layers: the story, the directory of organisations, the documented records, the named criminal groups and the trafficking routes.",
      "<p>The story draws on five layers: the story itself, the directory of organisations, the documented records, the named criminal groups and the trafficking routes."),
     ("it is the same dataset that underlies the Drug Underworld Map on this site.", "it is the same dataset this map shows in its own layers."),
+    ("The map was built on ", "Its data was compiled on "),
     ("<h2>What the Map Shows</h2>", "<h2>What the Story Draws On</h2>"),
 ]
 

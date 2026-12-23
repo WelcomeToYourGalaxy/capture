@@ -14,6 +14,9 @@ The output schema is the one the map reads:
       "country": str,    # display name for the iso
       "region": str,     # continent-level bucket
       "subregion": str,  # UN subregion  (also written as "subs" — the page reads that)
+      "ll":    [lat, lon], # where the map pins it; absent when nothing gave a place
+      "place": str,      # the place in words, "Lille, France"
+      "lvl":   str,      # town, region, country, or edition (see wire_places.py)
       "snippet": str,    # first ~240 chars of the summary
       "lang":  str,      # feed language hint
       "sig":   int,      # signal strength, 0-20
@@ -49,7 +52,10 @@ from concurrent.futures import ThreadPoolExecutor
 try:
     import feedparser
 except ImportError:
-    sys.exit("pip install feedparser")
+    if "--place" not in sys.argv:
+        sys.exit("pip install feedparser")
+
+import wire_places
 
 MAX_AGE_DAYS = 45
 MAX_ITEMS    = 1500
@@ -562,6 +568,23 @@ def geotag(text, default_iso=""):
     return best or default_iso
 
 
+def locate(item, edition="", keep_tag=True):
+    """Put the item on the map: the point, the place in words, and the country it belongs to.
+
+    A place read from the headline decides the country. With none, the old country tag is
+    used, and failing that the country of the edition, marked as such."""
+    p = wire_places.place(item["title"], item.get("snippet", ""), edition,
+                          item.get("source", ""), item.get("lang", "en"))
+    iso = p["iso"] if p else (item.get("iso", "") if keep_tag else geotag(item["title"], ""))
+    for k in ("ll", "place", "lvl"):
+        item.pop(k, None)
+    if p:
+        item["ll"], item["place"], item["lvl"] = p["ll"], p["place"], p["level"]
+    cname, region, sub = COUNTRIES.get(iso, (wire_places.LABEL.get(iso, ""), "", ""))
+    item.update(iso=iso, country=cname, region=region, subregion=sub, subs=sub)
+    return item
+
+
 def gnews(q, hl="en-US", gl="US", ceid="US:en"):
     return ("https://news.google.com/rss/search?q=%s&hl=%s&gl=%s&ceid=%s"
             % (quote_plus(q), hl, gl, ceid))
@@ -602,6 +625,8 @@ def read_source(src):
             # Google News appends " - Publisher" to the headline; lift it out
             if getattr(e, "source", None) and getattr(e.source, "title", None):
                 source = clean(e.source.title)
+                if title.endswith(" - " + source):
+                    title = title[: -len(source) - 3].rstrip()
             else:
                 m = re.search(r"\s+-\s+([^-]{2,40})$", title)
                 if m:
@@ -616,16 +641,14 @@ def read_source(src):
               if t else datetime.now(timezone.utc))
         if datetime.now(timezone.utc) - dt > timedelta(days=MAX_AGE_DAYS):
             continue
-        iso = geotag(title + " " + summary, default_iso)
-        cname, region, sub = COUNTRIES.get(iso, ("", "", ""))
-        out.append({
+        item = {
             "title": title, "link": link,
             "date": dt.astimezone(timezone.utc).isoformat().replace("+00:00", "Z"),
             "source": source or urlparse(link).netloc,
-            "iso": iso, "country": cname, "region": region,
-            "subregion": sub, "subs": sub,
             "snippet": summary, "lang": lang, "sig": sig, "why": why, "v": 2,
-        })
+        }
+        locate(item, default_iso, keep_tag=False)
+        out.append(item)
     return name, out, "%d kept, %d off subject" % (len(out), seen_gate)
 
 
@@ -649,7 +672,18 @@ def build_sources(cfg):
     return out
 
 
+def place_archive():
+    """python harvest_wire.py --place : put the headlines already in wire.json on the map."""
+    out = json.load(open("wire.json", encoding="utf-8"))
+    for it in out:
+        locate(it, it.get("iso", ""))
+    json.dump(out, open("wire.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    print("%d of %d placed" % (sum(1 for i in out if i.get("ll")), len(out)))
+
+
 def main():
+    if "--place" in sys.argv:
+        return place_archive()
     cfg = json.load(open("feeds.json"))
     sources = build_sources(cfg)
     print("reading %d sources with %d workers\n" % (len(sources), WORKERS))
@@ -692,6 +726,10 @@ def main():
         paths[i["why"]] = paths.get(i["why"], 0) + 1
     print("\n%d items -> wire.json  (%d geo-tagged, %d untagged, %d countries)"
           % (len(out), tagged, len(out) - tagged, len({i["iso"] for i in out if i["iso"]})))
+    lv = {}
+    for i in out:
+        lv[i.get("lvl", "no place")] = lv.get(i.get("lvl", "no place"), 0) + 1
+    print("pinned by: " + ", ".join("%s %d" % kv for kv in sorted(lv.items())))
     print("gate paths: " + ", ".join("%s %d" % kv for kv in sorted(paths.items())))
     if out:
         print("newest: %s  %s" % (out[0]["date"], out[0]["title"][:70]))
