@@ -89,6 +89,7 @@ def _scan(text, edition):
                 if k in REG and (not REG[k][4] or cap): hit = (i, i + n, "region", k)
                 elif k in NAMES and (cap or len(k) > 4): hit = (i, i + n, "country", NAMES[k])
                 elif k in DEM and (cap or k not in ("us", "eua", "usa")): hit = (i, i + n, "short" if k in SHORT else "leader" if k in LEADER else "people", DEM[k])
+                elif n > 1 and k in STEM: hit = (i, i + n, "people", STEM[k])       # Costa Rican, South African
                 elif k in CITY and cap and k not in STOP: hit = (i, i + n, "town", k)
                 if not hit and n == 1:
                     for cut in range(len(k), 3, -1):
