@@ -1926,7 +1926,7 @@ freeFlat();
 function setGlobe(on){
   GLOBE = !!on;
   map.setProjection({type: GLOBE ? 'globe' : 'mercator'});
-  freeFlat(); wirePlot();
+  freeFlat();
   var b=document.querySelectorAll('#viewBtns button'); b.forEach(function(x){ x.classList.toggle('on', (x.dataset.v==='globe')===GLOBE); });
   setTimeout(function(){ wholeWorld(true); }, 60);
 }
@@ -3173,13 +3173,18 @@ function _sameText(a,b){ function k(t){ return String(t).toLowerCase().replace(/
    only the country of the edition that carried it, which is drawn hollow. Stories at the
    same point are fanned out on a spiral measured in pixels, so forty of them stay forty
    marks at any zoom. This is how the news feeds on this site draw theirs. */
-var WIRE_MAP=false, WIRE_PTS=[], WIRE_TIMER=null;
+var WIRE_MAP=false, WIRE_PTS=[];
 function wirePoint(it){
   if(it.ll && it.ll.length===2) return {ll:it.ll, place:it.place||it.country, lvl:it.lvl||'country'};
-  /* an archive written before stories were placed: the middle of the country it is tagged with */
+  /* an archive written before stories were placed: a point inside the country it is tagged with */
   if(!it.iso || !GEO_FC) return null;
   var f=GEO_FC.features.filter(function(x){ return x.properties.iso===it.iso; })[0], b=f && countryBounds(f);
   return b ? {ll:[(b[0][1]+b[1][1])/2,(b[0][0]+b[1][0])/2], place:it.country||it.iso, lvl:'edition'} : null;
+}
+function wireTip(p){
+  var it=p.items[0];
+  return p.items.length>1 ? '<b>'+esc(p.w.place)+'</b><br><span style="opacity:.75">'+p.items.length+' stories'+(p.w.lvl==='edition'?' published here; their headlines name no place':'')+'</span>'
+       : '<b>'+esc(wireTitle(it))+'</b><br><span style="opacity:.75">'+esc(wirePlace(p.w))+' &middot; '+esc(it.source||'')+'</span>';
 }
 function wirePlace(w){ return w.lvl==='edition' ? 'published in '+w.place : w.place; }
 function wireSpread(){
@@ -3191,17 +3196,29 @@ function wireSpread(){
     return ptFeat(p.at[0], p.at[1], {i:i, ap:p.w.lvl==='edition'?1:0, fr:(Date.now()-_ts(p.it))<=2*86400000?1:0});
   });
 }
-function wirePlot(){ if(LAYERS_READY && map.getSource('wire')) map.getSource('wire').setData({type:'FeatureCollection', features:wireOn()?wireSpread():[]}); }
+function wirePlot(){
+  if(!LAYERS_READY || !map.getSource('wire')) return;
+  map.getSource('wire').setData({type:'FeatureCollection', features: wireOn() ? WIRE_PTS.map(function(p,i){
+    return ptFeat(p.w.ll[1], p.w.ll[0], {i:i, ap:p.w.lvl==='edition'?1:0, n:p.items.length,
+                                         lab:p.items.length>1?String(p.items.length):'', fr:p.fresh?1:0});
+  }) : []});
+}
 function wireOn(){ return WIRE_MAP && !(window.STORYX && STORYX.on()); }
 function drawWireMap(){
   if(!LAYERS_READY) return;
-  var items=_wireFiltered().sort(function(a,b){ return _ts(b)-_ts(a); }), at={}, none=0, ed=0;
+  var items=_wireFiltered().sort(function(a,b){ return _ts(b)-_ts(a); }), at={}, none=0, ed=0, on_=0;
+  /* Stories that resolve to the same place share one mark, drawn on that place and nowhere
+     else. An earlier build fanned them onto a ring measured in screen pixels, which kept a
+     crowd of marks apart but moved every one of them as the map zoomed, so none of them sat
+     where its story was. The mark now carries the number of stories and opens all of them. */
   WIRE_PTS=[];
   items.forEach(function(it){
     var w=wirePoint(it); if(!w){ none++; return; }
-    if(w.lvl==='edition') ed++;
-    var k=w.ll.join(); at[k]=(at[k]==null?-1:at[k])+1;
-    WIRE_PTS.push({it:it, w:w, k:k, n:at[k]});
+    on_++; if(w.lvl==='edition') ed++;
+    var k=w.ll.join(), g=at[k];
+    if(!g){ g=at[k]={w:w, items:[], fresh:false}; WIRE_PTS.push(g); }
+    g.items.push(it);
+    if((Date.now()-_ts(it))<=2*86400000) g.fresh=true;
   });
   /* everything else steps back while the stories are up */
   var on=wireOn(), f=on?0.16:1;
@@ -3212,33 +3229,34 @@ function drawWireMap(){
   var fill=P.light?'#fbf4e2':'#f6f3ea', rim=P.light?'#4a2a2a':'#16202c';
   map.setPaintProperty('wire','circle-color',['case',['==',['get','ap'],1],hexA(rim,0.25),fill]);
   map.setPaintProperty('wire','circle-stroke-color',['case',['==',['get','ap'],1],fill,rim]);
+  map.setPaintProperty('wire-n','text-color',['case',['==',['get','ap'],1],fill,rim]);
+  map.setPaintProperty('wire-n','text-halo-color',['case',['==',['get','ap'],1],'rgba(0,0,0,0)',hexA(fill,0.9)]);
   wirePlot();
   var btn=document.getElementById('wireMapBtn'), key=document.getElementById('wireMapKey');
   btn.textContent=WIRE_MAP?'Take the stories off the map':'Show all stories on the map';
   btn.classList.toggle('on',WIRE_MAP); btn.setAttribute('aria-pressed',WIRE_MAP?'true':'false');
-  key.innerHTML=!WIRE_MAP?'':'<b>'+WIRE_PTS.length+'</b> '+(WIRE_PTS.length===1?'story':'stories')+' on the map'+(none?', '+none+' with no place given':'')+
-    '. Larger marks are from the last 48 hours.<span><i class="k1"></i>'+(WIRE_PTS.length-ed)+' where the headline says</span><span><i class="k2"></i>'+ed+' where it was published, no place named</span>';
+  key.innerHTML=!WIRE_MAP?'':'<b>'+on_+'</b> '+(on_===1?'story':'stories')+' on the map, at '+WIRE_PTS.length+' '+(WIRE_PTS.length===1?'place':'places')+
+    (none?', '+none+' with no place given':'')+'. A mark holding more than one story carries the number. Larger marks are from the last 48 hours.'+
+    '<span><i class="k1"></i>'+(on_-ed)+' at a place the headline names. One that names only a country sits at the middle of that country.</span>'+
+    '<span><i class="k2"></i>'+ed+' at the middle of the country they were published in, because the headline names no place at all.</span>';
 }
 function setWireMap(on){
   WIRE_MAP=!!on; drawWireMap(); renderKeys(); fitPanels();
 }
 function openWire(i){
   var p=WIRE_PTS[i]; if(!p) return;
-  var here=map.project(p.at), seen={}, set=[p];
-  seen[i]=1;
-  WIRE_PTS.forEach(function(q,j){ if(!seen[j] && q.k===p.k){ seen[j]=1; set.push(q); } });
-  map.queryRenderedFeatures([[here.x-9,here.y-9],[here.x+9,here.y+9]],{layers:['wire']}).forEach(function(f){ var j=f.properties.i; if(!seen[j]){ seen[j]=1; set.push(WIRE_PTS[j]); } });
-  var h='<div class="popup-country">'+esc(p.w.place)+'</div><div class="ci-m">From the live wire'+(set.length>1?' &middot; '+set.length+' stories here':'')+'</div>'+
-    set.map(function(q){ return '<div class="wi"><a href="'+esc(q.it.link||'#').replace(/"/g,'&quot;')+'" target="_blank" rel="noopener">'+esc(wireTitle(q.it))+'</a><div class="wm"><b>'+esc(q.it.source||'source unknown')+'</b>'+
-      (q.w.lvl==='edition'?' &middot; the headline names no place; published in '+esc(q.w.place):(q.k!==p.k?' &middot; '+esc(q.w.place):''))+(_ts(q.it)?' &middot; '+ago(_ts(q.it)):'')+'</div></div>'; }).join('')+
+  var h='<div class="popup-country">'+esc(p.w.place)+'</div><div class="ci-m">From the live wire &middot; '+
+    (p.w.lvl==='edition' ? 'the headlines name no place; these were published here' : p.items.length+' '+(p.items.length===1?'story':'stories')+' here')+'</div>'+
+    p.items.map(function(it){ return '<div class="wi"><a href="'+esc(it.link||'#')+'" target="_blank" rel="noopener">'+esc(wireTitle(it))+'</a><div class="wm"><b>'+
+      esc(it.source||'source unknown')+'</b>'+(_ts(it)?' &middot; '+ago(_ts(it)):'')+'</div></div>'; }).join('')+
     '<div class="ci-c">Unchecked headlines. They change nothing else on this map.</div>';
-  popPoint(p.at[0], p.at[1], h, 380);
+  popPoint(p.w.ll[1], p.w.ll[0], h, 380);
 }
 document.getElementById('wireMapBtn').addEventListener('click', function(e){ e.stopPropagation(); setWireMap(!WIRE_MAP); if(WIRE_MAP) wholeWorld(); });
 document.getElementById('wireList').addEventListener('click', function(e){
   var a=e.target.closest('a.wl'); if(!a) return; e.preventDefault();
   if(!WIRE_MAP) setWireMap(true);
-  var it=_wireAll[+a.dataset.wi], i=-1; WIRE_PTS.forEach(function(p,j){ if(p.it===it) i=j; });
+  var it=_wireAll[+a.dataset.wi], i=-1; WIRE_PTS.forEach(function(p,j){ if(p.items.indexOf(it)>=0) i=j; });
   if(i<0) return;
   window._popZoom=Math.max(map.getZoom(), {town:5,region:4.2}[WIRE_PTS[i].w.lvl]||3);
   openWire(i);
@@ -3340,7 +3358,8 @@ function renderMethod(){
 
   h+='<div class="m-h">The live wire</div>';
   h+='<div class="m-p">Headlines are unverified leads. Nothing in the wire enters the score, the case layer or the company layer. A script checks for new ones every two hours: 64 country editions of Google News, each searched in its own language, 15 worldwide searches, and 19 publications and agencies read directly, among them InSight Crime, OCCRP, ICIJ, Europol and the US Department of Justice. A headline is kept only if it names the illicit trade, names an official, an institution or a company, and says that body is implicated. Items older than 45 days drop off.</div>';
-  h+='<div class="m-p"><b>Where a story is pinned.</b> <i>Show all stories on the map</i> places each headline at the most exact place it gives. A place the headline says the story happened in comes before one it only mentions. In order: a <b>town</b>, from the GeoNames list of places with 5,000 people or more; a <b>province or state</b>; a <b>country</b>, named directly or through its people, its institutions or its leader, pinned inside its borders and not at any exact spot. If the headline names nowhere, the story is pinned to the <b>country of the news edition that carried it</b> and drawn as a hollow ring, because that says where it was published and not where it happened. Stories that share a point are fanned out around it. The placing is done by a program reading headlines in 21 languages, and some will be wrong. The link in each box goes to the story itself.</div>';
+  h+='<div class="m-p"><b>Where a story is pinned.</b> <i>Show all stories on the map</i> places each headline at the most exact place it gives. A place the headline says the story happened in comes before one it only mentions. In order: a <b>town</b>, from the GeoNames list of places with 5,000 people or more; a <b>province or state</b>; a <b>country</b>, named directly or through its people, its institutions or its leader, pinned inside its borders and not at any exact spot. If the headline names nowhere, the story is pinned to the <b>country of the news edition that carried it</b> and drawn as a hollow ring, because that says where it was published and not where it happened.</div>';
+  h+='<div class="m-p">A town or a province is a real point. A country is not: a story that names only a country is drawn at a point inside that country\'s largest landmass, chosen to sit clear of its edges, and it means the country rather than that spot. Stories that resolve to the same place share one mark, which carries how many there are and opens all of them; every mark stays on its own place at every zoom. The placing is done by a program reading headlines in 21 languages, and some will be wrong. The link in each box goes to the story itself.</div>';
 
   h+='<div class="m-h">Why there is no percentage</div>';
   h+='<div class="m-warn">UNODC\'s estimate is that much less than 1% &mdash; around 0.2% &mdash; of laundered criminal proceeds are seized, against roughly $1.6 trillion laundered in the reference year, with drugs about half of transnational organised crime proceeds. Detection at that rate makes the documented set a small, non-random sample, biased toward jurisdictions with independent prosecutors, which are the jurisdictions where capture is shallowest. Any percentage of "captured institutions" would be a percentage of what got caught.</div>';
@@ -3521,15 +3540,18 @@ function mapReady(){
   map.addLayer({id:'cases', type:'symbol', source:'cases', layout:{'icon-image':['get','ic'],'icon-allow-overlap':true,'icon-ignore-placement':true}});
   map.addSource('wire',{type:'geojson', data:E});
   map.addLayer({id:'wire', type:'circle', source:'wire',
-    paint:{'circle-radius':['case',['==',['get','fr'],1],6.4,4.6],'circle-color':'#fbf4e2','circle-stroke-color':'#4a2a2a','circle-stroke-width':1.7}});
+    paint:{'circle-radius':['+',['case',['==',['get','fr'],1],6.4,4.6],['min',5,['*',1.6,['sqrt',['-',['get','n'],1]]]]],
+           'circle-color':'#fbf4e2','circle-stroke-color':'#4a2a2a','circle-stroke-width':1.7}});
+  map.addLayer({id:'wire-n', type:'symbol', source:'wire', filter:['>',['get','n'],1],
+    layout:{'text-field':['get','lab'],'text-font':['Jost-Regular'],'text-size':10.5,'text-allow-overlap':true,'text-ignore-placement':true},
+    paint:{'text-color':'#20160f','text-halo-color':'rgba(251,244,226,0.9)','text-halo-width':0.8}});
   LAYERS_READY = true;
   paintStyles(); paintCountries(); drawCaseDots(); drawEntities(); drawGroups(); drawRoutes();
   liftNames(); applyNames();
   wireMapEvents();
   if(window.STORYX) STORYX.onMapReady();
-  map.moveLayer('wire');
+  map.moveLayer('wire'); map.moveLayer('wire-n');
   drawWireMap(); _wireRender();
-  map.on('zoom', function(){ if(!WIRE_MAP || WIRE_TIMER) return; WIRE_TIMER=setTimeout(function(){ WIRE_TIMER=null; wirePlot(); }, 60); });
   wholeWorld(true);
 }
 
@@ -3557,7 +3579,7 @@ function wireMapEvents(){
       cv.style.cursor='pointer';
       if(hovK){ hovK=''; map.setFilter('c-hov',['==',['get','k'],'@']); }
       var html = f.layer.id==='routes-hit' ? esc(ROUTES[f.properties.i].n)
-               : f.layer.id==='wire' ? '<b>'+esc(wireTitle(WIRE_PTS[f.properties.i].it))+'</b><br><span style="opacity:.75">'+esc(wirePlace(WIRE_PTS[f.properties.i].w))+' &middot; '+esc(WIRE_PTS[f.properties.i].it.source||'')+'</span>'
+               : f.layer.id==='wire' ? wireTip(WIRE_PTS[f.properties.i])
                : (window.STORYX && STORYX.tipFor(f)) || esc(f.properties.n||'');
       showTip(e.lngLat, html); return;
     }
@@ -3694,7 +3716,8 @@ body.story #playStory .tri{border:0;width:8px;height:8px;background:#c8dceb;}
 #wireMapBtn:hover{background:rgba(50,108,159,0.85);} #wireMapBtn.on{background:rgba(29,49,71,0.95);}
 #wireMapKey{font-size:11px;line-height:1.5;color:#aab2c4;} #wireMapKey:not(:empty){margin-bottom:8px;}
 #wireMapKey b{color:#f0ece4;font-weight:400;} #wireMapKey span{display:block;}
-#wireMapKey i{display:inline-block;box-sizing:border-box;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:-1px;background:#f6f3ea;border:1.6px solid #4a2a2a;}
+#wireMapKey i{display:inline-block;box-sizing:border-box;width:10px;height:10px;border-radius:50%;margin:0 6px 0 0;vertical-align:-1px;background:#f6f3ea;border:1.6px solid #4a2a2a;flex:0 0 auto;}
+#wireMapKey span{display:flex;align-items:baseline;margin-top:3px;}
 #wireMapKey i.k2{background:transparent;border-color:#f6f3ea;}
 #wireCtl{display:grid !important;grid-template-columns:1fr 1fr;} #wireCtl #wireIso{grid-column:1 / -1;}
 .wi .wm a.wl{display:inline;font-size:inherit;color:#8fb8c9;}

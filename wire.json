@@ -9,17 +9,17 @@
   "sig": 13,
   "why": "capture",
   "v": 2,
+  "iso": "USA",
+  "country": "United States",
+  "region": "Americas",
+  "subregion": "North America",
+  "subs": "North America",
   "ll": [
    39.168,
    -98.442
   ],
   "place": "United States",
-  "lvl": "edition",
-  "iso": "USA",
-  "country": "United States",
-  "region": "Americas",
-  "subregion": "North America",
-  "subs": "North America"
+  "lvl": "edition"
  },
  {
   "title": "60,000 Kuwait companies face bank record verification in anti-money laundering drive",
@@ -31,17 +31,17 @@
   "sig": 14,
   "why": "capture",
   "v": 2,
+  "iso": "KWT",
+  "country": "Kuwait",
+  "region": "",
+  "subregion": "",
+  "subs": "",
   "ll": [
    29.674,
    47.369
   ],
   "place": "Kuwait",
-  "lvl": "country",
-  "iso": "KWT",
-  "country": "Kuwait",
-  "region": "",
-  "subregion": "",
-  "subs": ""
+  "lvl": "country"
  },
  {
   "title": "Alabama prison officer arrested after fentanyl found in body cavity",
@@ -53,17 +53,17 @@
   "sig": 8,
   "why": "role+outcome",
   "v": 2,
+  "iso": "USA",
+  "country": "United States",
+  "region": "Americas",
+  "subregion": "North America",
+  "subs": "North America",
   "ll": [
    32.8,
    -86.8
   ],
   "place": "Alabama, United States",
-  "lvl": "region",
-  "iso": "USA",
-  "country": "United States",
-  "region": "Americas",
-  "subregion": "North America",
-  "subs": "North America"
+  "lvl": "region"
  },
  {
   "title": "Former Slidell Harbor Police Officer, 30, Accused of Dealing Fentanyl and Meth Off Duty",
@@ -75,17 +75,17 @@
   "sig": 11,
   "why": "role+outcome",
   "v": 2,
+  "iso": "USA",
+  "country": "United States",
+  "region": "Americas",
+  "subregion": "North America",
+  "subs": "North America",
   "ll": [
    39.168,
    -98.442
   ],
   "place": "United States",
-  "lvl": "edition",
-  "iso": "USA",
-  "country": "United States",
-  "region": "Americas",
-  "subregion": "North America",
-  "subs": "North America"
+  "lvl": "edition"
  },
  {
   "title": "An Ontario real estate brokerage has been fined $156,750 for failing to report suspicious transactions potentially linked to money laundering.",
@@ -97,17 +97,17 @@
   "sig": 16,
   "why": "capture",
   "v": 2,
+  "iso": "CAN",
+  "country": "Canada",
+  "region": "Americas",
+  "subregion": "North America",
+  "subs": "North America",
   "ll": [
    50.0,
    -86.0
   ],
   "place": "Ontario, Canada",
-  "lvl": "region",
-  "iso": "CAN",
-  "country": "Canada",
-  "region": "Americas",
-  "subregion": "North America",
-  "subs": "North America"
+  "lvl": "region"
  },
  {
   "title": "Williams Lake Mayor address controversial “character reference” for convicted drug dealer",
@@ -119,17 +119,17 @@
   "sig": 9,
   "why": "role+outcome",
   "v": 2,
+  "iso": "CAN",
+  "country": "Canada",
+  "region": "Americas",
+  "subregion": "North America",
+  "subs": "North America",
   "ll": [
    52.142,
    -122.145
   ],
   "place": "Williams Lake, Canada",
-  "lvl": "town",
-  "iso": "CAN",
-  "country": "Canada",
-  "region": "Americas",
-  "subregion": "North America",
-  "subs": "North America"
+  "lvl": "town"
  },
  {
   "title": "Flávio Bolsonaro investigado por alegada lavagem de dinheiro com empresa da Madeira",
@@ -141,17 +141,17 @@
   "sig": 12,
   "why": "capture",
   "v": 2,
+  "iso": "BRA",
+  "country": "Brazil",
+  "region": "Americas",
+  "subregion": "South America",
+  "subs": "South America",
   "ll": [
    -12.558,
    -49.045
   ],
   "place": "Brazil",
-  "lvl": "edition",
-  "iso": "BRA",
-  "country": "Brazil",
-  "region": "Americas",
-  "subregion": "South America",
-  "subs": "South America"
+  "lvl": "edition"
  },
  {
   "title": "Empresa da Madeira envolvida em esquema de lavagem de dinheiro investigado no Brasil",
@@ -163,17 +163,17 @@
   "sig": 12,
   "why": "capture",
   "v": 2,
+  "iso": "BRA",
+  "country": "Brazil",
+  "region": "Americas",
+  "subregion": "South America",
+  "subs": "South America",
   "ll": [
    -12.558,
    -49.045
   ],
   "place": "Brazil",
-  "lvl": "country",
-  "iso": "BRA",
-  "country": "Brazil",
-  "region": "Americas",
-  "subregion": "South America",
-  "subs": "South America"
+  "lvl": "country"
  },
  {
   "title": "Polícia Civil e MP fazem tráfico de drogas e lavagem de dinheiro em SP",
@@ -185,17 +185,17 @@
   "sig": 15,
   "why": "capture",
   "v": 2,
+  "iso": "BRA",
+  "country": "Brazil",
+  "region": "Americas",
+  "subregion": "South America",
+  "subs": "South America",
   "ll": [
    -22.19,
    -48.79
   ],
   "place": "São Paulo state, Brazil",
-  "lvl": "region",
-  "iso": "BRA",
-  "country": "Brazil",
-  "region": "Americas",
-  "subregion": "South America",
-  "subs": "South America"
+  "lvl": "region"
  },
  {
   "title": "Polícia Civil e MP fazem operação contra o tráfico de drogas e lavagem de dinheiro em SP",
@@ -207,17 +207,17 @@
   "sig": 15,
   "why": "capture",
   "v": 2,
+  "iso": "BRA",
+  "country": "Brazil",
+  "region": "Americas",
+  "subregion": "South America",
+  "subs": "South America",
   "ll": [
    -22.19,
    -48.79
   ],
   "place": "São Paulo state, Brazil",
-  "lvl": "region",
-  "iso": "BRA",
-  "country": "Brazil",
-  "region": "Americas",
-  "subregion": "South America",
-  "subs": "South America"
+  "lvl": "region"
  },
  {
   "title": "GameChangers 2026: New Management, Same Criminal Order in Venezuela",
@@ -229,17 +229,17 @@
   "sig": 15,
   "why": "capture",
   "v": 2,
+  "iso": "VEN",
+  "country": "Venezuela",
+  "region": "Americas",
+  "subregion": "South America",
+  "subs": "South America",
   "ll": [
    7.068,
    -64.27
   ],
   "place": "Venezuela",
-  "lvl": "country",
-  "iso": "VEN",
-  "country": "Venezuela",
-  "region": "Americas",
-  "subregion": "South America",
-  "subs": "South America"
+  "lvl": "country"
  },
  {
   "title": "The State Bank of Vietnam disseminates new regulations on preventing and combating money laundering.",
@@ -251,17 +251,17 @@
   "sig": 14,
   "why": "capture",
   "v": 2,
+  "iso": "VNM",
+  "country": "Vietnam",
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "subs": "South-Eastern Asia",
   "ll": [
    21.73,
    105.095
   ],
   "place": "Vietnam",
-  "lvl": "country",
-  "iso": "VNM",
-  "country": "Vietnam",
-  "region": "Asia",
-  "subregion": "South-Eastern Asia",
-  "subs": "South-Eastern Asia"
+  "lvl": "country"
  },
  {
   "title": "Государственный банк Вьетнама распространяет новые правила по предотвращению и борьбе с отмыванием денег.",
@@ -273,17 +273,17 @@
   "sig": 14,
   "why": "capture",
   "v": 2,
+  "iso": "VNM",
+  "country": "Vietnam",
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "subs": "South-Eastern Asia",
   "ll": [
    21.73,
    105.095
   ],
   "place": "Vietnam",
-  "lvl": "country",
-  "iso": "VNM",
-  "country": "Vietnam",
-  "region": "Asia",
-  "subregion": "South-Eastern Asia",
-  "subs": "South-Eastern Asia"
+  "lvl": "country"
  },
  {
   "title": "Bank Negara Vietnam menyebarluaskan peraturan baru tentang pencegahan dan pemberantasan pencucian uang.",
@@ -295,17 +295,17 @@
   "sig": 14,
   "why": "capture",
   "v": 2,
+  "iso": "VNM",
+  "country": "Vietnam",
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "subs": "South-Eastern Asia",
   "ll": [
    21.73,
    105.095
   ],
   "place": "Vietnam",
-  "lvl": "country",
-  "iso": "VNM",
-  "country": "Vietnam",
-  "region": "Asia",
-  "subregion": "South-Eastern Asia",
-  "subs": "South-Eastern Asia"
+  "lvl": "country"
  },
  {
   "title": "Harbor police officer arrested, accused of dealing fentanyl, cocaine and more in Slidell",
@@ -317,17 +317,17 @@
   "sig": 11,
   "why": "role+outcome",
   "v": 2,
+  "iso": "USA",
+  "country": "United States",
+  "region": "Americas",
+  "subregion": "North America",
+  "subs": "North America",
   "ll": [
    30.275,
    -89.781
   ],
   "place": "Slidell, United States",
-  "lvl": "town",
-  "iso": "USA",
-  "country": "United States",
-  "region": "Americas",
-  "subregion": "North America",
-  "subs": "North America"
+  "lvl": "town"
  },
  {
   "title": "Gobernadores bajo la lupa: corrupción, narcotráfico y choques con el gobierno que marcaron el 2026",
@@ -339,17 +339,17 @@
   "sig": 16,
   "why": "capture",
   "v": 2,
+  "iso": "MEX",
+  "country": "Mexico",
+  "region": "Americas",
+  "subregion": "Central America",
+  "subs": "Central America",
   "ll": [
    23.512,
    -101.833
   ],
   "place": "Mexico",
-  "lvl": "edition",
-  "iso": "MEX",
-  "country": "Mexico",
-  "region": "Americas",
-  "subregion": "Central America",
-  "subs": "Central America"
+  "lvl": "edition"
  },
  {
   "title": "Novo delegado-titular de Ubatuba mira crime organizado e lavagem de dinheiro",
@@ -361,17 +361,17 @@
   "sig": 16,
   "why": "capture",
   "v": 2,
+  "iso": "PRT",
+  "country": "Portugal",
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "subs": "Southern Europe",
   "ll": [
    40.694,
    -7.686
   ],
   "place": "Portugal",
-  "lvl": "edition",
-  "iso": "PRT",
-  "country": "Portugal",
-  "region": "Europe",
-  "subregion": "Southern Europe",
-  "subs": "Southern Europe"
+  "lvl": "edition"
  },
  {
   "title": "Novo delegado titular de Ubatuba-SP define combate ao crime organizado e lavagem de dinheiro como prioridade",
@@ -383,17 +383,17 @@
   "sig": 16,
   "why": "capture",
   "v": 2,
+  "iso": "BRA",
+  "country": "Brazil",
+  "region": "Americas",
+  "subregion": "South America",
+  "subs": "South America",
   "ll": [
    -23.434,
    -45.071
   ],
   "place": "Ubatuba, Brazil",
-  "lvl": "town",
-  "iso": "BRA",
-  "country": "Brazil",
-  "region": "Americas",
-  "subregion": "South America",
-  "subs": "South America"
+  "lvl": "town"
  },
  {
   "title": "Vorwurf Geldwäsche – Bank reagiert nach Zeitungsbericht: „Wollen das schnell erledigen“",
@@ -405,17 +405,17 @@
   "sig": 14,
   "why": "capture",
   "v": 2,
+  "iso": "DEU",
+  "country": "Germany",
+  "region": "Europe",
+  "subregion": "Western Europe",
+  "subs": "Western Europe",
   "ll": [
    50.948,
    9.723
   ],
   "place": "Germany",
-  "lvl": "edition",
-  "iso": "DEU",
-  "country": "Germany",
-  "region": "Europe",
-  "subregion": "Western Europe",
-  "subs": "Western Europe"
+  "lvl": "edition"
  },
  {
   "title": "Central Bank of Ireland Backs New EU Anti-Money Laundering Bill to Strengthen Financial Integrity",
@@ -427,17 +427,17 @@
   "sig": 14,
   "why": "capture",
   "v": 2,
+  "iso": "IRL",
+  "country": "Ireland",
+  "region": "Europe",
+  "subregion": "Northern Europe",
+  "subs": "Northern Europe",
   "ll": [
    53.146,
    -7.392
   ],
   "place": "Ireland",
-  "lvl": "country",
-  "iso": "IRL",
-  "country": "Ireland",
-  "region": "Europe",
-  "subregion": "Northern Europe",
-  "subs": "Northern Europe"
+  "lvl": "country"
  },
  {
   "title": "Former Serbian PM Vučević Arrested in Anti-Corruption Sweep",
@@ -449,17 +449,17 @@
   "sig": 20,
   "why": "capture",
   "v": 2,
+  "iso": "SRB",
+  "country": "Serbia",
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "subs": "Southern Europe",
   "ll": [
    44.335,
    20.521
   ],
   "place": "Serbia",
-  "lvl": "country",
-  "iso": "SRB",
-  "country": "Serbia",
-  "region": "Europe",
-  "subregion": "Southern Europe",
-  "subs": "Southern Europe"
+  "lvl": "country"
  },
  {
   "title": "Banca estrena defensa contra el lavado de dinero",
@@ -471,17 +471,17 @@
   "sig": 14,
   "why": "capture",
   "v": 2,
+  "iso": "MEX",
+  "country": "Mexico",
+  "region": "Americas",
+  "subregion": "Central America",
+  "subs": "Central America",
   "ll": [
    23.512,
    -101.833
   ],
   "place": "Mexico",
-  "lvl": "edition",
-  "iso": "MEX",
-  "country": "Mexico",
-  "region": "Americas",
-  "subregion": "Central America",
-  "subs": "Central America"
+  "lvl": "edition"
  },
  {
   "title": "Serbia’s Former PM Milos Vucevic Arrested in Corruption Probe",
@@ -493,17 +493,17 @@
   "sig": 20,
   "why": "capture",
   "v": 2,
+  "iso": "SRB",
+  "country": "Serbia",
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "subs": "Southern Europe",
   "ll": [
    44.335,
    20.521
   ],
   "place": "Serbia",
-  "lvl": "country",
-  "iso": "SRB",
-  "country": "Serbia",
-  "region": "Europe",
-  "subregion": "Southern Europe",
-  "subs": "Southern Europe"
+  "lvl": "country"
  },
  {
   "title": "Kapolda Sumut Ultimatum Bandar Narkoba: Saya Sikat! Polisi Terlibat Langsung Dipecat",
@@ -515,17 +515,17 @@
   "sig": 12,
   "why": "capture",
   "v": 2,
+  "iso": "IDN",
+  "country": "Indonesia",
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "subs": "South-Eastern Asia",
   "ll": [
    2.19,
    99.06
   ],
   "place": "North Sumatra, Indonesia",
-  "lvl": "region",
-  "iso": "IDN",
-  "country": "Indonesia",
-  "region": "Asia",
-  "subregion": "South-Eastern Asia",
-  "subs": "South-Eastern Asia"
+  "lvl": "region"
  },
  {
   "title": "\"The worst disease that societies have”: A Costa Rican State Attorney’s fight against corruption and organized crime",
@@ -537,17 +537,17 @@
   "sig": 13,
   "why": "capture",
   "v": 2,
-  "ll": [
-   39.168,
-   -98.442
-  ],
-  "place": "United States",
-  "lvl": "edition",
-  "iso": "USA",
-  "country": "United States",
+  "iso": "CRI",
+  "country": "Costa Rica",
   "region": "Americas",
-  "subregion": "North America",
-  "subs": "North America"
+  "subregion": "Central America",
+  "subs": "Central America",
+  "ll": [
+   10.048,
+   -83.819
+  ],
+  "place": "Costa Rica",
+  "lvl": "country"
  },
  {
   "title": "Pese a acusaciones de narcotráfico y corrupción, Rocha Moya conserva escoltas pagados por el Gobierno",
@@ -559,17 +559,17 @@
   "sig": 12,
   "why": "capture",
   "v": 2,
+  "iso": "MEX",
+  "country": "Mexico",
+  "region": "Americas",
+  "subregion": "Central America",
+  "subs": "Central America",
   "ll": [
    23.512,
    -101.833
   ],
   "place": "Mexico",
-  "lvl": "edition",
-  "iso": "MEX",
-  "country": "Mexico",
-  "region": "Americas",
-  "subregion": "Central America",
-  "subs": "Central America"
+  "lvl": "edition"
  },
  {
   "title": "Preso por suspeita de envolvimento em lavagem de dinheiro, delegado e ex-secretário Marcus Amim deixou a prisão neste sábado",
@@ -581,17 +581,17 @@
   "sig": 13,
   "why": "capture",
   "v": 2,
+  "iso": "BRA",
+  "country": "Brazil",
+  "region": "Americas",
+  "subregion": "South America",
+  "subs": "South America",
   "ll": [
    -12.558,
    -49.045
   ],
   "place": "Brazil",
-  "lvl": "edition",
-  "iso": "BRA",
-  "country": "Brazil",
-  "region": "Americas",
-  "subregion": "South America",
-  "subs": "South America"
+  "lvl": "edition"
  },
  {
   "title": "Caso lavado de activos: empresa vinculada a alias ‘V’ cobra USD 1,4 millones al IESS por contrato de 2020",
@@ -603,17 +603,17 @@
   "sig": 12,
   "why": "capture",
   "v": 2,
+  "iso": "ECU",
+  "country": "Ecuador",
+  "region": "Americas",
+  "subregion": "South America",
+  "subs": "South America",
   "ll": [
    -1.163,
    -78.308
   ],
   "place": "Ecuador",
-  "lvl": "edition",
-  "iso": "ECU",
-  "country": "Ecuador",
-  "region": "Americas",
-  "subregion": "South America",
-  "subs": "South America"
+  "lvl": "edition"
  },
  {
   "title": "Bank manager charged over multi-million dollar fraud and money laundering syndicate",
@@ -625,17 +625,17 @@
   "sig": 14,
   "why": "capture",
   "v": 2,
+  "iso": "AUS",
+  "country": "Australia",
+  "region": "Oceania",
+  "subregion": "Australia and New Zealand",
+  "subs": "Australia and New Zealand",
   "ll": [
    -23.189,
    132.61
   ],
   "place": "Australia",
-  "lvl": "edition",
-  "iso": "AUS",
-  "country": "Australia",
-  "region": "Oceania",
-  "subregion": "Australia and New Zealand",
-  "subs": "Australia and New Zealand"
+  "lvl": "edition"
  },
  {
   "title": "G7 : les ministres de l'Intérieur unis contre l'infiltration du crime organisé",
@@ -647,17 +647,17 @@
   "sig": 15,
   "why": "capture",
   "v": 2,
+  "iso": "FRA",
+  "country": "France",
+  "region": "Europe",
+  "subregion": "Western Europe",
+  "subs": "Western Europe",
   "ll": [
    46.92,
    2.698
   ],
   "place": "France",
-  "lvl": "edition",
-  "iso": "FRA",
-  "country": "France",
-  "region": "Europe",
-  "subregion": "Western Europe",
-  "subs": "Western Europe"
+  "lvl": "edition"
  },
  {
   "title": "Cash App parent company fined nearly $1 billion after anti-money laundering charges",
@@ -669,17 +669,17 @@
   "sig": 16,
   "why": "capture",
   "v": 2,
+  "iso": "USA",
+  "country": "United States",
+  "region": "Americas",
+  "subregion": "North America",
+  "subs": "North America",
   "ll": [
    39.168,
    -98.442
   ],
   "place": "United States",
-  "lvl": "edition",
-  "iso": "USA",
-  "country": "United States",
-  "region": "Americas",
-  "subregion": "North America",
-  "subs": "North America"
+  "lvl": "edition"
  },
  {
   "title": "Polda Kepri Sanksi Demosi 5 Oknum Polisi yang Peras Tersangka Narkoba",
@@ -691,17 +691,17 @@
   "sig": 8,
   "why": "role+outcome",
   "v": 2,
+  "iso": "IDN",
+  "country": "Indonesia",
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "subs": "South-Eastern Asia",
   "ll": [
    0.92,
    104.45
   ],
   "place": "Riau Islands, Indonesia",
-  "lvl": "region",
-  "iso": "IDN",
-  "country": "Indonesia",
-  "region": "Asia",
-  "subregion": "South-Eastern Asia",
-  "subs": "South-Eastern Asia"
+  "lvl": "region"
  },
  {
   "title": "Aides de l’État, casino et 2,5 millions d’euros saisis... À Grigny, deux gérants de syndics soupçonnés d’escroquerie et de blanchiment",
@@ -713,17 +713,17 @@
   "sig": 12,
   "why": "capture",
   "v": 2,
+  "iso": "FRA",
+  "country": "France",
+  "region": "Europe",
+  "subregion": "Western Europe",
+  "subs": "Western Europe",
   "ll": [
    48.654,
    2.393
   ],
   "place": "Grigny, France",
-  "lvl": "town",
-  "iso": "FRA",
-  "country": "France",
-  "region": "Europe",
-  "subregion": "Western Europe",
-  "subs": "Western Europe"
+  "lvl": "town"
  },
  {
   "title": "Le parquet de Lille a ouvert une enquête contre l’entreprise de prêt-à-porter Pimkie pour abus de biens sociaux et blanchiment",
@@ -735,17 +735,17 @@
   "sig": 12,
   "why": "capture",
   "v": 2,
+  "iso": "FRA",
+  "country": "France",
+  "region": "Europe",
+  "subregion": "Western Europe",
+  "subs": "Western Europe",
   "ll": [
    50.634,
    3.055
   ],
   "place": "Lille, France",
-  "lvl": "town",
-  "iso": "FRA",
-  "country": "France",
-  "region": "Europe",
-  "subregion": "Western Europe",
-  "subs": "Western Europe"
+  "lvl": "town"
  },
  {
   "title": "Bandar Narkoba, Suap Miliaran, dan Pertimbangan Hakim",
@@ -757,17 +757,17 @@
   "sig": 15,
   "why": "capture",
   "v": 2,
+  "iso": "IDN",
+  "country": "Indonesia",
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "subs": "South-Eastern Asia",
   "ll": [
    -1.002,
    114.104
   ],
   "place": "Indonesia",
-  "lvl": "edition",
-  "iso": "IDN",
-  "country": "Indonesia",
-  "region": "Asia",
-  "subregion": "South-Eastern Asia",
-  "subs": "South-Eastern Asia"
+  "lvl": "edition"
  },
  {
   "title": "BC decreta liquidação do BK Bank, fintech investigada por suspeita de lavagem de dinheiro para o PCC",
@@ -779,17 +779,17 @@
   "sig": 14,
   "why": "capture",
   "v": 2,
+  "iso": "BRA",
+  "country": "Brazil",
+  "region": "Americas",
+  "subregion": "South America",
+  "subs": "South America",
   "ll": [
    -12.558,
    -49.045
   ],
   "place": "Brazil",
-  "lvl": "country",
-  "iso": "BRA",
-  "country": "Brazil",
-  "region": "Americas",
-  "subregion": "South America",
-  "subs": "South America"
+  "lvl": "country"
  },
  {
   "title": "PF e MPRJ fazem operação contra milícia que atua na Zona Oeste do Rio; policial penal é preso",
@@ -801,17 +801,17 @@
   "sig": 8,
   "why": "role+outcome",
   "v": 2,
+  "iso": "BRA",
+  "country": "Brazil",
+  "region": "Americas",
+  "subregion": "South America",
+  "subs": "South America",
   "ll": [
    -22.25,
    -42.66
   ],
   "place": "Rio de Janeiro state, Brazil",
-  "lvl": "region",
-  "iso": "BRA",
-  "country": "Brazil",
-  "region": "Americas",
-  "subregion": "South America",
-  "subs": "South America"
+  "lvl": "region"
  },
  {
   "title": "Accused South American Drug Kingpin Refuses All Pretrial Deals, Drawing Judge’s Warning",
@@ -827,7 +827,13 @@
   "country": "United States",
   "region": "Americas",
   "subregion": "North America",
-  "subs": "North America"
+  "subs": "North America",
+  "ll": [
+   39.168,
+   -98.442
+  ],
+  "place": "United States",
+  "lvl": "edition"
  },
  {
   "title": "Nationale Bank ziet ernstige tekortkomingen bij Worldline in strijd tegen witwassen",
@@ -839,17 +845,17 @@
   "sig": 14,
   "why": "capture",
   "v": 2,
+  "iso": "NLD",
+  "country": "Netherlands",
+  "region": "Europe",
+  "subregion": "Western Europe",
+  "subs": "Western Europe",
   "ll": [
    52.096,
    5.324
   ],
   "place": "Netherlands",
-  "lvl": "edition",
-  "iso": "NLD",
-  "country": "Netherlands",
-  "region": "Europe",
-  "subregion": "Western Europe",
-  "subs": "Western Europe"
+  "lvl": "edition"
  },
  {
   "title": "EDNC U.S. Attorney: HSTF Takedown of Mexican Drug Trafficking Organization Co-Conspirators Plead Guilty to Selling Cocaine, Money Laundering, and Illegal Entry",
@@ -861,17 +867,17 @@
   "sig": 16,
   "why": "capture",
   "v": 2,
+  "iso": "USA",
+  "country": "United States",
+  "region": "Americas",
+  "subregion": "North America",
+  "subs": "North America",
   "ll": [
    39.168,
    -98.442
   ],
   "place": "United States",
-  "lvl": "country",
-  "iso": "USA",
-  "country": "United States",
-  "region": "Americas",
-  "subregion": "North America",
-  "subs": "North America"
+  "lvl": "country"
  },
  {
   "title": "Condenaron por lavado de dinero a un cambista que operaba en Cipolletti sin autorización del Banco Central",
@@ -883,17 +889,17 @@
   "sig": 14,
   "why": "capture",
   "v": 2,
+  "iso": "ARG",
+  "country": "Argentina",
+  "region": "Americas",
+  "subregion": "South America",
+  "subs": "South America",
   "ll": [
    -38.934,
    -67.99
   ],
   "place": "Cipolletti, Argentina",
-  "lvl": "town",
-  "iso": "ARG",
-  "country": "Argentina",
-  "region": "Americas",
-  "subregion": "South America",
-  "subs": "South America"
+  "lvl": "town"
  },
  {
   "title": "Policial penal pede ajuda a líder de facção preso após ser ameaçada pelo ex",
@@ -905,17 +911,17 @@
   "sig": 8,
   "why": "role+outcome",
   "v": 2,
+  "iso": "PRT",
+  "country": "Portugal",
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "subs": "Southern Europe",
   "ll": [
    40.694,
    -7.686
   ],
   "place": "Portugal",
-  "lvl": "edition",
-  "iso": "PRT",
-  "country": "Portugal",
-  "region": "Europe",
-  "subregion": "Southern Europe",
-  "subs": "Southern Europe"
+  "lvl": "edition"
  },
  {
   "title": "Banque Cramer solde une affaire de blanchiment en Italie",
@@ -927,17 +933,17 @@
   "sig": 14,
   "why": "capture",
   "v": 2,
+  "iso": "ITA",
+  "country": "Italy",
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "subs": "Southern Europe",
   "ll": [
    45.104,
    10.705
   ],
   "place": "Italy",
-  "lvl": "country",
-  "iso": "ITA",
-  "country": "Italy",
-  "region": "Europe",
-  "subregion": "Southern Europe",
-  "subs": "Southern Europe"
+  "lvl": "country"
  },
  {
   "title": "Kapolri Tegaskan Anggota Polisi Terlibat Narkoba Bakal Dipecat Tidak Hormat",
@@ -949,17 +955,17 @@
   "sig": 12,
   "why": "capture",
   "v": 2,
+  "iso": "IDN",
+  "country": "Indonesia",
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "subs": "South-Eastern Asia",
   "ll": [
    -1.002,
    114.104
   ],
   "place": "Indonesia",
-  "lvl": "country",
-  "iso": "IDN",
-  "country": "Indonesia",
-  "region": "Asia",
-  "subregion": "South-Eastern Asia",
-  "subs": "South-Eastern Asia"
+  "lvl": "country"
  },
  {
   "title": "MPMG deflagra 6ª fase da Operação Celular Zero contra o crime organizado e a corrupção policial em Uberlândia",
@@ -971,17 +977,17 @@
   "sig": 13,
   "why": "capture",
   "v": 2,
+  "iso": "BRA",
+  "country": "Brazil",
+  "region": "Americas",
+  "subregion": "South America",
+  "subs": "South America",
   "ll": [
    -18.919,
    -48.277
   ],
   "place": "Uberlândia, Brazil",
-  "lvl": "town",
-  "iso": "BRA",
-  "country": "Brazil",
-  "region": "Americas",
-  "subregion": "South America",
-  "subs": "South America"
+  "lvl": "town"
  },
  {
   "title": "Al descubierto una década de corrupción laboral y narcotráfico enquistada en el Puerto de Valencia",
@@ -993,17 +999,17 @@
   "sig": 14,
   "why": "capture",
   "v": 2,
+  "iso": "ESP",
+  "country": "Spain",
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "subs": "Southern Europe",
   "ll": [
    39.44,
    -0.32
   ],
   "place": "Port of Valencia, Spain",
-  "lvl": "region",
-  "iso": "ESP",
-  "country": "Spain",
-  "region": "Europe",
-  "subregion": "Southern Europe",
-  "subs": "Southern Europe"
+  "lvl": "region"
  },
  {
   "title": "Polisi Usut Anggota yang Terlibat Bisnis Narkoba Faturrahman",
@@ -1015,17 +1021,17 @@
   "sig": 12,
   "why": "capture",
   "v": 2,
+  "iso": "IDN",
+  "country": "Indonesia",
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "subs": "South-Eastern Asia",
   "ll": [
    -1.002,
    114.104
   ],
   "place": "Indonesia",
-  "lvl": "edition",
-  "iso": "IDN",
-  "country": "Indonesia",
-  "region": "Asia",
-  "subregion": "South-Eastern Asia",
-  "subs": "South-Eastern Asia"
+  "lvl": "edition"
  },
  {
   "title": "Adly Fairuz Jadi Makelar Kasus Kartel Narkoba \"Bad Boy\", Diduga Suap Polisi Rp 10 Miliar",
@@ -1037,17 +1043,17 @@
   "sig": 12,
   "why": "capture",
   "v": 2,
+  "iso": "IDN",
+  "country": "Indonesia",
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "subs": "South-Eastern Asia",
   "ll": [
    -1.002,
    114.104
   ],
   "place": "Indonesia",
-  "lvl": "edition",
-  "iso": "IDN",
-  "country": "Indonesia",
-  "region": "Asia",
-  "subregion": "South-Eastern Asia",
-  "subs": "South-Eastern Asia"
+  "lvl": "edition"
  },
  {
   "title": "Terungkap Peran Adly Fairuz dalam Kasus Suap Bandar Narkoba Bad Boy, Diduga Coba Suap Polisi Rp10 Miliar - Suara Merdeka Pekalongan",
@@ -1059,17 +1065,17 @@
   "sig": 12,
   "why": "capture",
   "v": 2,
+  "iso": "IDN",
+  "country": "Indonesia",
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "subs": "South-Eastern Asia",
   "ll": [
    -1.002,
    114.104
   ],
   "place": "Indonesia",
-  "lvl": "edition",
-  "iso": "IDN",
-  "country": "Indonesia",
-  "region": "Asia",
-  "subregion": "South-Eastern Asia",
-  "subs": "South-Eastern Asia"
+  "lvl": "edition"
  },
  {
   "title": "Adly Fairuz Coba Suap Polisi Rp10 M pada Kasus Bandar Narkoba...",
@@ -1081,17 +1087,17 @@
   "sig": 12,
   "why": "capture",
   "v": 2,
+  "iso": "IDN",
+  "country": "Indonesia",
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "subs": "South-Eastern Asia",
   "ll": [
    -1.002,
    114.104
   ],
   "place": "Indonesia",
-  "lvl": "edition",
-  "iso": "IDN",
-  "country": "Indonesia",
-  "region": "Asia",
-  "subregion": "South-Eastern Asia",
-  "subs": "South-Eastern Asia"
+  "lvl": "edition"
  },
  {
   "title": "Polisi Ungkap Dugaan Suap Rp10 Miliar Terkait DPO Narkoba",
@@ -1103,17 +1109,17 @@
   "sig": 12,
   "why": "capture",
   "v": 2,
+  "iso": "IDN",
+  "country": "Indonesia",
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "subs": "South-Eastern Asia",
   "ll": [
    -1.002,
    114.104
   ],
   "place": "Indonesia",
-  "lvl": "edition",
-  "iso": "IDN",
-  "country": "Indonesia",
-  "region": "Asia",
-  "subregion": "South-Eastern Asia",
-  "subs": "South-Eastern Asia"
+  "lvl": "edition"
  },
  {
   "title": "Latvian Police Honor Investigator Behind Magnitsky, Money Laundering Probes",
@@ -1125,17 +1131,17 @@
   "sig": 15,
   "why": "capture",
   "v": 2,
+  "iso": "LVA",
+  "country": "Latvia",
+  "region": "Europe",
+  "subregion": "Northern Europe",
+  "subs": "Northern Europe",
   "ll": [
    56.641,
    26.629
   ],
   "place": "Latvia",
-  "lvl": "country",
-  "iso": "LVA",
-  "country": "Latvia",
-  "region": "Europe",
-  "subregion": "Northern Europe",
-  "subs": "Northern Europe"
+  "lvl": "country"
  },
  {
   "title": "Lawyer Sheila Namahe charged with money laundering in $840,000 gold deal",
@@ -1163,17 +1169,17 @@
   "sig": 17,
   "why": "capture",
   "v": 2,
+  "iso": "NLD",
+  "country": "Netherlands",
+  "region": "Europe",
+  "subregion": "Western Europe",
+  "subs": "Western Europe",
   "ll": [
    52.096,
    5.324
   ],
   "place": "Netherlands",
-  "lvl": "edition",
-  "iso": "NLD",
-  "country": "Netherlands",
-  "region": "Europe",
-  "subregion": "Western Europe",
-  "subs": "Western Europe"
+  "lvl": "edition"
  },
  {
   "title": "Modus Adly Fairuz Bantu Bandar Narkoba Maboy, Siapkan Rp10,5 M untuk Suap Polisi",
@@ -1185,17 +1191,17 @@
   "sig": 12,
   "why": "capture",
   "v": 2,
+  "iso": "IDN",
+  "country": "Indonesia",
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "subs": "South-Eastern Asia",
   "ll": [
    -1.002,
    114.104
   ],
   "place": "Indonesia",
-  "lvl": "edition",
-  "iso": "IDN",
-  "country": "Indonesia",
-  "region": "Asia",
-  "subregion": "South-Eastern Asia",
-  "subs": "South-Eastern Asia"
+  "lvl": "edition"
  },
  {
   "title": "Kapolri Tegaskan Pecat Anggota Terlibat Narkoba, Tak Ada Perlindungan bagi Oknum — TVRI News",
@@ -1207,17 +1213,17 @@
   "sig": 13,
   "why": "capture",
   "v": 2,
+  "iso": "IDN",
+  "country": "Indonesia",
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "subs": "South-Eastern Asia",
   "ll": [
    -1.002,
    114.104
   ],
   "place": "Indonesia",
-  "lvl": "country",
-  "iso": "IDN",
-  "country": "Indonesia",
-  "region": "Asia",
-  "subregion": "South-Eastern Asia",
-  "subs": "South-Eastern Asia"
+  "lvl": "country"
  },
  {
   "title": "15 Polisi di NTB Dipecat Gegara Narkoba, Kapolda: Tak Peduli Pangkat, Kalau Terlibat Disikat!",
@@ -1229,17 +1235,17 @@
   "sig": 12,
   "why": "capture",
   "v": 2,
+  "iso": "IDN",
+  "country": "Indonesia",
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "subs": "South-Eastern Asia",
   "ll": [
    -8.65,
    117.36
   ],
   "place": "West Nusa Tenggara, Indonesia",
-  "lvl": "region",
-  "iso": "IDN",
-  "country": "Indonesia",
-  "region": "Asia",
-  "subregion": "South-Eastern Asia",
-  "subs": "South-Eastern Asia"
+  "lvl": "region"
  },
  {
   "title": "15 Polisi Terlibat Narkoba di NTB Dipecat, Termasuk Eks Kapolres",
@@ -1251,17 +1257,17 @@
   "sig": 14,
   "why": "capture",
   "v": 2,
+  "iso": "IDN",
+  "country": "Indonesia",
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "subs": "South-Eastern Asia",
   "ll": [
    -8.65,
    117.36
   ],
   "place": "West Nusa Tenggara, Indonesia",
-  "lvl": "region",
-  "iso": "IDN",
-  "country": "Indonesia",
-  "region": "Asia",
-  "subregion": "South-Eastern Asia",
-  "subs": "South-Eastern Asia"
+  "lvl": "region"
  },
  {
   "title": "C.I.C.O.C 2026: Cuando la corrupción y el crimen organizado llega a las instituciones: los desafíos de investigar y desarticular redes criminales",
@@ -1273,17 +1279,17 @@
   "sig": 15,
   "why": "capture",
   "v": 2,
+  "iso": "MEX",
+  "country": "Mexico",
+  "region": "Americas",
+  "subregion": "Central America",
+  "subs": "Central America",
   "ll": [
    23.512,
    -101.833
   ],
   "place": "Mexico",
-  "lvl": "edition",
-  "iso": "MEX",
-  "country": "Mexico",
-  "region": "Americas",
-  "subregion": "Central America",
-  "subs": "Central America"
+  "lvl": "edition"
  },
  {
   "title": "Blanchiment des capitaux : L’U.E retire la RDC des pays à haut risque (Banque centrale du Congo)",
@@ -1295,17 +1301,17 @@
   "sig": 14,
   "why": "capture",
   "v": 2,
+  "iso": "COD",
+  "country": "Congo, Dem. Rep.",
+  "region": "Africa",
+  "subregion": "Middle Africa",
+  "subs": "Middle Africa",
   "ll": [
    -1.539,
    23.382
   ],
   "place": "DR Congo",
-  "lvl": "country",
-  "iso": "COD",
-  "country": "Congo, Dem. Rep.",
-  "region": "Africa",
-  "subregion": "Middle Africa",
-  "subs": "Middle Africa"
+  "lvl": "country"
  },
  {
   "title": "Hong Kong Charges Former Guotai Junan Banker in Money Laundering Case",
@@ -1317,17 +1323,17 @@
   "sig": 13,
   "why": "capture",
   "v": 2,
+  "iso": "HKG",
+  "country": "Hong Kong",
+  "region": "",
+  "subregion": "",
+  "subs": "",
   "ll": [
    22.432,
    114.115
   ],
   "place": "Hong Kong",
-  "lvl": "country",
-  "iso": "HKG",
-  "country": "Hong Kong",
-  "region": "",
-  "subregion": "",
-  "subs": ""
+  "lvl": "country"
  },
  {
   "title": "El juez manda a prisión a cuatro de los detenidos por infiltrar el narco en el puerto de Valencia",
@@ -1339,17 +1345,17 @@
   "sig": 12,
   "why": "role+outcome",
   "v": 2,
+  "iso": "ESP",
+  "country": "Spain",
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "subs": "Southern Europe",
   "ll": [
    39.44,
    -0.32
   ],
   "place": "Port of Valencia, Spain",
-  "lvl": "region",
-  "iso": "ESP",
-  "country": "Spain",
-  "region": "Europe",
-  "subregion": "Southern Europe",
-  "subs": "Southern Europe"
+  "lvl": "region"
  },
  {
   "title": "Una trama de estibadores corruptos sacaba cocaína del Port de Barcelona para tres bandas de narcotraficantes",
@@ -1361,17 +1367,17 @@
   "sig": 17,
   "why": "capture",
   "v": 2,
+  "iso": "ESP",
+  "country": "Spain",
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "subs": "Southern Europe",
   "ll": [
    41.389,
    2.159
   ],
   "place": "Barcelona, Spain",
-  "lvl": "town",
-  "iso": "ESP",
-  "country": "Spain",
-  "region": "Europe",
-  "subregion": "Southern Europe",
-  "subs": "Southern Europe"
+  "lvl": "town"
  },
  {
   "title": "International watchdog warns of major gap in US fight against money laundering",
@@ -1383,17 +1389,17 @@
   "sig": 14,
   "why": "capture",
   "v": 2,
+  "iso": "USA",
+  "country": "United States",
+  "region": "Americas",
+  "subregion": "North America",
+  "subs": "North America",
   "ll": [
    39.168,
    -98.442
   ],
   "place": "United States",
-  "lvl": "country",
-  "iso": "USA",
-  "country": "United States",
-  "region": "Americas",
-  "subregion": "North America",
-  "subs": "North America"
+  "lvl": "country"
  },
  {
   "title": "C.I.C.O.C. 2026: Justicia frente al poder criminal: independencia judicial, integridad institucional y Estado de Derecho ante la corrupción y el crimen organizado",
@@ -1405,17 +1411,17 @@
   "sig": 15,
   "why": "capture",
   "v": 2,
+  "iso": "MEX",
+  "country": "Mexico",
+  "region": "Americas",
+  "subregion": "Central America",
+  "subs": "Central America",
   "ll": [
    23.512,
    -101.833
   ],
   "place": "Mexico",
-  "lvl": "edition",
-  "iso": "MEX",
-  "country": "Mexico",
-  "region": "Americas",
-  "subregion": "Central America",
-  "subs": "Central America"
+  "lvl": "edition"
  },
  {
   "title": "Entain’s $123M Money Laundering Penalty Approved by Australian Court",
@@ -1427,17 +1433,17 @@
   "sig": 16,
   "why": "capture",
   "v": 2,
+  "iso": "AUS",
+  "country": "Australia",
+  "region": "Oceania",
+  "subregion": "Australia and New Zealand",
+  "subs": "Australia and New Zealand",
   "ll": [
    -23.189,
    132.61
   ],
   "place": "Australia",
-  "lvl": "country",
-  "iso": "AUS",
-  "country": "Australia",
-  "region": "Oceania",
-  "subregion": "Australia and New Zealand",
-  "subs": "Australia and New Zealand"
+  "lvl": "country"
  },
  {
   "title": "Bolivia Expels Brazilian Drug Lord After Armed Clinic Raid",
@@ -1449,17 +1455,17 @@
   "sig": 14,
   "why": "role+outcome",
   "v": 2,
+  "iso": "BOL",
+  "country": "Bolivia",
+  "region": "Americas",
+  "subregion": "South America",
+  "subs": "South America",
   "ll": [
    -16.713,
    -64.805
   ],
   "place": "Bolivia",
-  "lvl": "country",
-  "iso": "BOL",
-  "country": "Bolivia",
-  "region": "Americas",
-  "subregion": "South America",
-  "subs": "South America"
+  "lvl": "country"
  },
  {
   "title": "Alleged Fake Dubai Crown Prince Arraigned in Nigeria",
@@ -1471,17 +1477,17 @@
   "sig": 10,
   "why": "capture",
   "v": 2,
+  "iso": "NGA",
+  "country": "Nigeria",
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "subs": "Western Africa",
   "ll": [
    8.889,
    6.979
   ],
   "place": "Nigeria",
-  "lvl": "country",
-  "iso": "NGA",
-  "country": "Nigeria",
-  "region": "Africa",
-  "subregion": "Western Africa",
-  "subs": "Western Africa"
+  "lvl": "country"
  },
  {
   "title": "La Policía Nacional detiene a Antolín Goya en una operación contra la corrupción y el narcotráfico",
@@ -1493,17 +1499,17 @@
   "sig": 12,
   "why": "capture",
   "v": 2,
+  "iso": "PER",
+  "country": "Peru",
+  "region": "Americas",
+  "subregion": "South America",
+  "subs": "South America",
   "ll": [
    -12.911,
    -73.01
   ],
   "place": "Peru",
-  "lvl": "edition",
-  "iso": "PER",
-  "country": "Peru",
-  "region": "Americas",
-  "subregion": "South America",
-  "subs": "South America"
+  "lvl": "edition"
  },
  {
   "title": "La Policía Nacional extiende a Canarias una operación contra el narcotráfico y la corrupción portuaria",
@@ -1515,17 +1521,17 @@
   "sig": 12,
   "why": "capture",
   "v": 2,
+  "iso": "ESP",
+  "country": "Spain",
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "subs": "Southern Europe",
   "ll": [
    28.29,
    -16.63
   ],
   "place": "Canary Islands, Spain",
-  "lvl": "region",
-  "iso": "ESP",
-  "country": "Spain",
-  "region": "Europe",
-  "subregion": "Southern Europe",
-  "subs": "Southern Europe"
+  "lvl": "region"
  },
  {
   "title": "Anlagebetrug Fernzugriff: AnyDesk-Missbrauch, Kredite und Geldwäsche im eigenen Namen – Hilfe bei Bank, Schufa und StA",
@@ -1537,17 +1543,17 @@
   "sig": 14,
   "why": "capture",
   "v": 2,
+  "iso": "DEU",
+  "country": "Germany",
+  "region": "Europe",
+  "subregion": "Western Europe",
+  "subs": "Western Europe",
   "ll": [
    50.948,
    9.723
   ],
   "place": "Germany",
-  "lvl": "edition",
-  "iso": "DEU",
-  "country": "Germany",
-  "region": "Europe",
-  "subregion": "Western Europe",
-  "subs": "Western Europe"
+  "lvl": "edition"
  },
  {
   "title": "Bank of America Dragged Into Case Against Alleged South American Drug Lord Marset",
@@ -1559,17 +1565,17 @@
   "sig": 14,
   "why": "trusted source",
   "v": 2,
+  "iso": "PRT",
+  "country": "Portugal",
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "subs": "Southern Europe",
   "ll": [
    40.694,
    -7.686
   ],
   "place": "Portugal",
-  "lvl": "country",
-  "iso": "PRT",
-  "country": "Portugal",
-  "region": "Europe",
-  "subregion": "Southern Europe",
-  "subs": "Southern Europe"
+  "lvl": "country"
  },
  {
   "title": "UK Recovers More Assets Allegedly Linked to $2.3 Billion Singapore Money Laundering Case",
@@ -1581,17 +1587,17 @@
   "sig": 17,
   "why": "capture",
   "v": 2,
+  "iso": "GBR",
+  "country": "United Kingdom",
+  "region": "Europe",
+  "subregion": "Northern Europe",
+  "subs": "Northern Europe",
   "ll": [
    52.314,
    -1.249
   ],
   "place": "United Kingdom",
-  "lvl": "country",
-  "iso": "GBR",
-  "country": "United Kingdom",
-  "region": "Europe",
-  "subregion": "Northern Europe",
-  "subs": "Northern Europe"
+  "lvl": "country"
  },
  {
   "title": "Ilan Shor Named 2026 Organized Crime and Corruption Person of the Year; Donald Trump Receives \"Special Recognition\"",
@@ -1603,17 +1609,17 @@
   "sig": 14,
   "why": "capture",
   "v": 2,
+  "iso": "USA",
+  "country": "United States",
+  "region": "Americas",
+  "subregion": "North America",
+  "subs": "North America",
   "ll": [
    39.168,
    -98.442
   ],
   "place": "United States",
-  "lvl": "country",
-  "iso": "USA",
-  "country": "United States",
-  "region": "Americas",
-  "subregion": "North America",
-  "subs": "North America"
+  "lvl": "country"
  },
  {
   "title": "Council of Europe’s GRECO President calls on states to close the anti-corruption gaps that organised crime exploits",
@@ -1625,17 +1631,17 @@
   "sig": 15,
   "why": "capture",
   "v": 2,
+  "iso": "USA",
+  "country": "United States",
+  "region": "Americas",
+  "subregion": "North America",
+  "subs": "North America",
   "ll": [
    39.168,
    -98.442
   ],
   "place": "United States",
-  "lvl": "edition",
-  "iso": "USA",
-  "country": "United States",
-  "region": "Americas",
-  "subregion": "North America",
-  "subs": "North America"
+  "lvl": "edition"
  },
  {
   "title": "Police seize S$11 million in cash and crypto money-laundering case; RWS casino staff among 4 arrested",
@@ -1647,17 +1653,17 @@
   "sig": 12,
   "why": "capture",
   "v": 2,
+  "iso": "GBR",
+  "country": "United Kingdom",
+  "region": "Europe",
+  "subregion": "Northern Europe",
+  "subs": "Northern Europe",
   "ll": [
    52.314,
    -1.249
   ],
   "place": "United Kingdom",
-  "lvl": "edition",
-  "iso": "GBR",
-  "country": "United Kingdom",
-  "region": "Europe",
-  "subregion": "Northern Europe",
-  "subs": "Northern Europe"
+  "lvl": "edition"
  },
  {
   "title": "ACT prison officer arrested on drug trafficking charges",
@@ -1669,17 +1675,17 @@
   "sig": 8,
   "why": "role+outcome",
   "v": 2,
+  "iso": "AUS",
+  "country": "Australia",
+  "region": "Oceania",
+  "subregion": "Australia and New Zealand",
+  "subs": "Australia and New Zealand",
   "ll": [
    -23.189,
    132.61
   ],
   "place": "Australia",
-  "lvl": "edition",
-  "iso": "AUS",
-  "country": "Australia",
-  "region": "Oceania",
-  "subregion": "Australia and New Zealand",
-  "subs": "Australia and New Zealand"
+  "lvl": "edition"
  },
  {
   "title": "Four arrested over alleged money laundering involving crypto-to-casino chip exchanges; over S$11 million seized",
@@ -1691,17 +1697,17 @@
   "sig": 12,
   "why": "capture",
   "v": 2,
+  "iso": "SGP",
+  "country": "Singapore",
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "subs": "South-Eastern Asia",
   "ll": [
    1.349,
    103.823
   ],
   "place": "Singapore",
-  "lvl": "edition",
-  "iso": "SGP",
-  "country": "Singapore",
-  "region": "Asia",
-  "subregion": "South-Eastern Asia",
-  "subs": "South-Eastern Asia"
+  "lvl": "edition"
  },
  {
   "title": "Policía desmantela red de narcotráfico, sicariato y corrupción en el centro de Cali",
@@ -1713,17 +1719,17 @@
   "sig": 12,
   "why": "capture",
   "v": 2,
+  "iso": "COL",
+  "country": "Colombia",
+  "region": "Americas",
+  "subregion": "South America",
+  "subs": "South America",
   "ll": [
    3.431,
    -76.52
   ],
   "place": "Cali, Colombia",
-  "lvl": "town",
-  "iso": "COL",
-  "country": "Colombia",
-  "region": "Americas",
-  "subregion": "South America",
-  "subs": "South America"
+  "lvl": "town"
  },
  {
   "title": "Golpe a la corrupción en el Puerto de València: otros 40 detenidos por la mafia que colocaba estibadores al servicio del narco",
@@ -1735,17 +1741,17 @@
   "sig": 17,
   "why": "capture",
   "v": 2,
+  "iso": "ESP",
+  "country": "Spain",
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "subs": "Southern Europe",
   "ll": [
    39.44,
    -0.32
   ],
   "place": "Port of Valencia, Spain",
-  "lvl": "region",
-  "iso": "ESP",
-  "country": "Spain",
-  "region": "Europe",
-  "subregion": "Southern Europe",
-  "subs": "Southern Europe"
+  "lvl": "region"
  },
  {
   "title": "Narcotráfico, extorsión, minería ilegal, corrupción y evasión fiscal mueven hasta USD 2.970 millones en Ecuador",
@@ -1757,17 +1763,17 @@
   "sig": 13,
   "why": "capture",
   "v": 2,
+  "iso": "ECU",
+  "country": "Ecuador",
+  "region": "Americas",
+  "subregion": "South America",
+  "subs": "South America",
   "ll": [
    -1.163,
    -78.308
   ],
   "place": "Ecuador",
-  "lvl": "country",
-  "iso": "ECU",
-  "country": "Ecuador",
-  "region": "Americas",
-  "subregion": "South America",
-  "subs": "South America"
+  "lvl": "country"
  },
  {
   "title": "Resorts World Casino Manager Charged in $8.5M Crypto Money Laundering Probe",
@@ -1795,17 +1801,17 @@
   "sig": 12,
   "why": "capture",
   "v": 2,
+  "iso": "SGP",
+  "country": "Singapore",
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "subs": "South-Eastern Asia",
   "ll": [
    1.349,
    103.823
   ],
   "place": "Singapore",
-  "lvl": "country",
-  "iso": "SGP",
-  "country": "Singapore",
-  "region": "Asia",
-  "subregion": "South-Eastern Asia",
-  "subs": "South-Eastern Asia"
+  "lvl": "country"
  },
  {
   "title": "Beaver Dam police officer charged with prostitution, attempted cocaine possession",
@@ -1817,17 +1823,17 @@
   "sig": 8,
   "why": "role+outcome",
   "v": 2,
+  "iso": "USA",
+  "country": "United States",
+  "region": "Americas",
+  "subregion": "North America",
+  "subs": "North America",
   "ll": [
    43.458,
    -88.837
   ],
   "place": "Beaver Dam, United States",
-  "lvl": "town",
-  "iso": "USA",
-  "country": "United States",
-  "region": "Americas",
-  "subregion": "North America",
-  "subs": "North America"
+  "lvl": "town"
  },
  {
   "title": "Beaver Dam police officer arrested on cocaine, prostitution charges",
@@ -1839,17 +1845,17 @@
   "sig": 8,
   "why": "role+outcome",
   "v": 2,
+  "iso": "USA",
+  "country": "United States",
+  "region": "Americas",
+  "subregion": "North America",
+  "subs": "North America",
   "ll": [
    43.458,
    -88.837
   ],
   "place": "Beaver Dam, United States",
-  "lvl": "town",
-  "iso": "USA",
-  "country": "United States",
-  "region": "Americas",
-  "subregion": "North America",
-  "subs": "North America"
+  "lvl": "town"
  },
  {
   "title": "¿No más Tennessee Whiskey? Fundadores de empresa acusados de presunto fraude por $250 millones y lavado de dinero",
@@ -1861,17 +1867,17 @@
   "sig": 12,
   "why": "capture",
   "v": 2,
+  "iso": "USA",
+  "country": "United States",
+  "region": "Americas",
+  "subregion": "North America",
+  "subs": "North America",
   "ll": [
    35.9,
    -86.4
   ],
   "place": "Tennessee, United States",
-  "lvl": "region",
-  "iso": "USA",
-  "country": "United States",
-  "region": "Americas",
-  "subregion": "North America",
-  "subs": "North America"
+  "lvl": "region"
  },
  {
   "title": "Sito Miñanco, ante el juez en Cambados tras ser detenido en una operación con más de 5.000 kilos de cocaína",
@@ -1883,17 +1889,17 @@
   "sig": 9,
   "why": "role+outcome",
   "v": 2,
+  "iso": "ESP",
+  "country": "Spain",
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "subs": "Southern Europe",
   "ll": [
    42.512,
    -8.813
   ],
   "place": "Cambados, Spain",
-  "lvl": "town",
-  "iso": "ESP",
-  "country": "Spain",
-  "region": "Europe",
-  "subregion": "Southern Europe",
-  "subs": "Southern Europe"
+  "lvl": "town"
  },
  {
   "title": "عدد الضواصة ديال “غسل الأموال” فات 800 ضوصي: متابعين فيهم سياسيين ومسؤولين وبزناسة وفاس مزال هي الأولى وطنيا",
@@ -1905,17 +1911,17 @@
   "sig": 13,
   "why": "capture",
   "v": 2,
+  "iso": "MAR",
+  "country": "Morocco",
+  "region": "Africa",
+  "subregion": "Northern Africa",
+  "subs": "Northern Africa",
   "ll": [
    32.038,
    -6.17
   ],
   "place": "Morocco",
-  "lvl": "country",
-  "iso": "MAR",
-  "country": "Morocco",
-  "region": "Africa",
-  "subregion": "Northern Africa",
-  "subs": "Northern Africa"
+  "lvl": "country"
  },
  {
   "title": "Oldest Casino in the World Linked to Money Laundering Probe",
@@ -1943,17 +1949,17 @@
   "sig": 13,
   "why": "capture",
   "v": 2,
+  "iso": "ECU",
+  "country": "Ecuador",
+  "region": "Americas",
+  "subregion": "South America",
+  "subs": "South America",
   "ll": [
    -1.163,
    -78.308
   ],
   "place": "Ecuador",
-  "lvl": "edition",
-  "iso": "ECU",
-  "country": "Ecuador",
-  "region": "Americas",
-  "subregion": "South America",
-  "subs": "South America"
+  "lvl": "edition"
  },
  {
   "title": "EPPO probes alleged money laundering at Casino di Venezia",
@@ -1981,17 +1987,17 @@
   "sig": 12,
   "why": "capture",
   "v": 2,
+  "iso": "FRA",
+  "country": "France",
+  "region": "Europe",
+  "subregion": "Western Europe",
+  "subs": "Western Europe",
   "ll": [
    46.92,
    2.698
   ],
   "place": "France",
-  "lvl": "edition",
-  "iso": "FRA",
-  "country": "France",
-  "region": "Europe",
-  "subregion": "Western Europe",
-  "subs": "Western Europe"
+  "lvl": "edition"
  },
  {
   "title": "VERSION CORREGIDA: ThetaRay y Novared modernizarán con IA los sistemas de prevención del lavado de activos del Banco Nación",
@@ -2003,17 +2009,17 @@
   "sig": 14,
   "why": "capture",
   "v": 2,
+  "iso": "MEX",
+  "country": "Mexico",
+  "region": "Americas",
+  "subregion": "Central America",
+  "subs": "Central America",
   "ll": [
    23.512,
    -101.833
   ],
   "place": "Mexico",
-  "lvl": "edition",
-  "iso": "MEX",
-  "country": "Mexico",
-  "region": "Americas",
-  "subregion": "Central America",
-  "subs": "Central America"
+  "lvl": "edition"
  },
  {
   "title": "Masivo operativo deja a decenas de gendarmes detenidos por corrupción y narcotráfico",
@@ -2025,17 +2031,17 @@
   "sig": 13,
   "why": "capture",
   "v": 2,
+  "iso": "CHL",
+  "country": "Chile",
+  "region": "Americas",
+  "subregion": "South America",
+  "subs": "South America",
   "ll": [
    -23.331,
    -69.227
   ],
   "place": "Chile",
-  "lvl": "edition",
-  "iso": "CHL",
-  "country": "Chile",
-  "region": "Americas",
-  "subregion": "South America",
-  "subs": "South America"
+  "lvl": "edition"
  },
  {
   "title": "President Trump pardons former Las Vegas casino executive charged with money laundering",
@@ -2047,17 +2053,17 @@
   "sig": 16,
   "why": "capture",
   "v": 2,
+  "iso": "USA",
+  "country": "United States",
+  "region": "Americas",
+  "subregion": "North America",
+  "subs": "North America",
   "ll": [
    36.175,
    -115.137
   ],
   "place": "Las Vegas, United States",
-  "lvl": "town",
-  "iso": "USA",
-  "country": "United States",
-  "region": "Americas",
-  "subregion": "North America",
-  "subs": "North America"
+  "lvl": "town"
  },
  {
   "title": "Manquements d’initiés, blanchiment… le PNF se saisit du dossier de l’entreprise Solution-30, soupçonnée d’infractions pénales",
@@ -2069,17 +2075,17 @@
   "sig": 12,
   "why": "capture",
   "v": 2,
+  "iso": "FRA",
+  "country": "France",
+  "region": "Europe",
+  "subregion": "Western Europe",
+  "subs": "Western Europe",
   "ll": [
    46.92,
    2.698
   ],
   "place": "France",
-  "lvl": "edition",
-  "iso": "FRA",
-  "country": "France",
-  "region": "Europe",
-  "subregion": "Western Europe",
-  "subs": "Western Europe"
+  "lvl": "edition"
  },
  {
   "title": "Searches in Cyprus and Greece Net Arrest, Luxury Assets in EU Gas Terminal Fraud Probe",
@@ -2091,17 +2097,17 @@
   "sig": 13,
   "why": "capture",
   "v": 2,
+  "iso": "CYP",
+  "country": "Cyprus",
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "subs": "Western Asia",
   "ll": [
    34.88,
    32.977
   ],
   "place": "Cyprus",
-  "lvl": "country",
-  "iso": "CYP",
-  "country": "Cyprus",
-  "region": "Asia",
-  "subregion": "Western Asia",
-  "subs": "Western Asia"
+  "lvl": "country"
  },
  {
   "title": "Milunka Savić (46) meldete Geldwäsche-Verdachtsfälle in Serbien und verlor ihren Job bei der Erste Bank. Nun erhebt sie schwere Vorwürfe.",
@@ -2113,17 +2119,17 @@
   "sig": 14,
   "why": "capture",
   "v": 2,
+  "iso": "SRB",
+  "country": "Serbia",
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "subs": "Southern Europe",
   "ll": [
    44.335,
    20.521
   ],
   "place": "Serbia",
-  "lvl": "country",
-  "iso": "SRB",
-  "country": "Serbia",
-  "region": "Europe",
-  "subregion": "Southern Europe",
-  "subs": "Southern Europe"
+  "lvl": "country"
  },
  {
   "title": "Corrupción penitenciaria: Detienen a 32 gendarmes en investigación por corrupción y narcotráfico",
@@ -2135,17 +2141,17 @@
   "sig": 13,
   "why": "capture",
   "v": 2,
+  "iso": "MEX",
+  "country": "Mexico",
+  "region": "Americas",
+  "subregion": "Central America",
+  "subs": "Central America",
   "ll": [
    23.512,
    -101.833
   ],
   "place": "Mexico",
-  "lvl": "edition",
-  "iso": "MEX",
-  "country": "Mexico",
-  "region": "Americas",
-  "subregion": "Central America",
-  "subs": "Central America"
+  "lvl": "edition"
  },
  {
   "title": "Operación Alcatraz golpea red de corrupción y narcotráfico en cárceles de Chile: 43 detenidos, 29 de ellos gendarmes",
@@ -2157,17 +2163,17 @@
   "sig": 13,
   "why": "capture",
   "v": 2,
+  "iso": "CHL",
+  "country": "Chile",
+  "region": "Americas",
+  "subregion": "South America",
+  "subs": "South America",
   "ll": [
    -23.331,
    -69.227
   ],
   "place": "Chile",
-  "lvl": "country",
-  "iso": "CHL",
-  "country": "Chile",
-  "region": "Americas",
-  "subregion": "South America",
-  "subs": "South America"
+  "lvl": "country"
  },
  {
   "title": "Detienen a 29 gendarmes por presunta red de corrupción y narcotráfico en cárceles de Chile",
@@ -2179,17 +2185,17 @@
   "sig": 13,
   "why": "capture",
   "v": 2,
+  "iso": "CHL",
+  "country": "Chile",
+  "region": "Americas",
+  "subregion": "South America",
+  "subs": "South America",
   "ll": [
    -23.331,
    -69.227
   ],
   "place": "Chile",
-  "lvl": "country",
-  "iso": "CHL",
-  "country": "Chile",
-  "region": "Americas",
-  "subregion": "South America",
-  "subs": "South America"
+  "lvl": "country"
  },
  {
   "title": "UAE central bank finds anti-money laundering violations at Pakistani lender UBL's branches",
@@ -2201,17 +2207,17 @@
   "sig": 14,
   "why": "capture",
   "v": 2,
+  "iso": "PAK",
+  "country": "Pakistan",
+  "region": "Asia",
+  "subregion": "Southern Asia",
+  "subs": "Southern Asia",
   "ll": [
    27.862,
    67.427
   ],
   "place": "Pakistan",
-  "lvl": "country",
-  "iso": "PAK",
-  "country": "Pakistan",
-  "region": "Asia",
-  "subregion": "Southern Asia",
-  "subs": "Southern Asia"
+  "lvl": "country"
  },
  {
   "title": "UAE Central Bank finds anti-money laundering violations at United Bank Limited",
@@ -2223,17 +2229,17 @@
   "sig": 16,
   "why": "capture",
   "v": 2,
+  "iso": "ARE",
+  "country": "United Arab Emirates",
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "subs": "Western Asia",
   "ll": [
    23.441,
    54.28
   ],
   "place": "United Arab Emirates",
-  "lvl": "country",
-  "iso": "ARE",
-  "country": "United Arab Emirates",
-  "region": "Asia",
-  "subregion": "Western Asia",
-  "subs": "Western Asia"
+  "lvl": "country"
  },
  {
   "title": "Detienen a cuatro alcaldes de México por presunta corrupción y vínculos con el crimen organizado",
@@ -2245,17 +2251,17 @@
   "sig": 15,
   "why": "capture",
   "v": 2,
+  "iso": "MEX",
+  "country": "Mexico",
+  "region": "Americas",
+  "subregion": "Central America",
+  "subs": "Central America",
   "ll": [
    23.512,
    -101.833
   ],
   "place": "Mexico",
-  "lvl": "country",
-  "iso": "MEX",
-  "country": "Mexico",
-  "region": "Americas",
-  "subregion": "Central America",
-  "subs": "Central America"
+  "lvl": "country"
  },
  {
   "title": "Cuatro alcaldes de México son arrestados bajo acusaciones de corrupción y vínculos con el crimen organizado",
@@ -2267,17 +2273,17 @@
   "sig": 15,
   "why": "capture",
   "v": 2,
+  "iso": "MEX",
+  "country": "Mexico",
+  "region": "Americas",
+  "subregion": "Central America",
+  "subs": "Central America",
   "ll": [
    23.512,
    -101.833
   ],
   "place": "Mexico",
-  "lvl": "country",
-  "iso": "MEX",
-  "country": "Mexico",
-  "region": "Americas",
-  "subregion": "Central America",
-  "subs": "Central America"
+  "lvl": "country"
  },
  {
   "title": "Operación Alcatraz: detienen a 31 gendarmes por red de narcotráfico y corrupción en Colina 2",
@@ -2289,17 +2295,17 @@
   "sig": 13,
   "why": "capture",
   "v": 2,
+  "iso": "COL",
+  "country": "Colombia",
+  "region": "Americas",
+  "subregion": "South America",
+  "subs": "South America",
   "ll": [
    3.448,
    -73.342
   ],
   "place": "Colombia",
-  "lvl": "edition",
-  "iso": "COL",
-  "country": "Colombia",
-  "region": "Americas",
-  "subregion": "South America",
-  "subs": "South America"
+  "lvl": "edition"
  },
  {
   "title": "Así operaban los 29 gendarmes detenidos por red de narcotráfico y corrupción en Colina 2",
@@ -2311,17 +2317,17 @@
   "sig": 13,
   "why": "capture",
   "v": 2,
+  "iso": "COL",
+  "country": "Colombia",
+  "region": "Americas",
+  "subregion": "South America",
+  "subs": "South America",
   "ll": [
    3.448,
    -73.342
   ],
   "place": "Colombia",
-  "lvl": "edition",
-  "iso": "COL",
-  "country": "Colombia",
-  "region": "Americas",
-  "subregion": "South America",
-  "subs": "South America"
+  "lvl": "edition"
  },
  {
   "title": "Megaoperativo contra red de corrupción y narcotráfico en cárceles de Chile: hay 48 detenidos, entre ellos 31 gendarmes",
@@ -2333,17 +2339,17 @@
   "sig": 13,
   "why": "capture",
   "v": 2,
+  "iso": "CHL",
+  "country": "Chile",
+  "region": "Americas",
+  "subregion": "South America",
+  "subs": "South America",
   "ll": [
    -23.331,
    -69.227
   ],
   "place": "Chile",
-  "lvl": "country",
-  "iso": "CHL",
-  "country": "Chile",
-  "region": "Americas",
-  "subregion": "South America",
-  "subs": "South America"
+  "lvl": "country"
  },
  {
   "title": "Operación Alcatraz: 48 detenidos por red de corrupción y narcotráfico en cárceles, 31 vinculados a Gendarmería",
@@ -2355,17 +2361,17 @@
   "sig": 13,
   "why": "capture",
   "v": 2,
+  "iso": "ECU",
+  "country": "Ecuador",
+  "region": "Americas",
+  "subregion": "South America",
+  "subs": "South America",
   "ll": [
    -1.163,
    -78.308
   ],
   "place": "Ecuador",
-  "lvl": "edition",
-  "iso": "ECU",
-  "country": "Ecuador",
-  "region": "Americas",
-  "subregion": "South America",
-  "subs": "South America"
+  "lvl": "edition"
  },
  {
   "title": "Policía chilena desbarata red de corrupción y narcotráfico en Gendarmería",
@@ -2377,17 +2383,17 @@
   "sig": 14,
   "why": "capture",
   "v": 2,
+  "iso": "CHL",
+  "country": "Chile",
+  "region": "Americas",
+  "subregion": "South America",
+  "subs": "South America",
   "ll": [
    -23.331,
    -69.227
   ],
   "place": "Chile",
-  "lvl": "country",
-  "iso": "CHL",
-  "country": "Chile",
-  "region": "Americas",
-  "subregion": "South America",
-  "subs": "South America"
+  "lvl": "country"
  },
  {
   "title": "“Operación Alcatraz” deja 48 detenidos por red de narcotráfico y corrupción en Colina 2: hay 31 funcionarios de Gendarmería involucrados",
@@ -2399,17 +2405,17 @@
   "sig": 13,
   "why": "capture",
   "v": 2,
+  "iso": "CHL",
+  "country": "Chile",
+  "region": "Americas",
+  "subregion": "South America",
+  "subs": "South America",
   "ll": [
    -23.331,
    -69.227
   ],
   "place": "Chile",
-  "lvl": "edition",
-  "iso": "CHL",
-  "country": "Chile",
-  "region": "Americas",
-  "subregion": "South America",
-  "subs": "South America"
+  "lvl": "edition"
  },
  {
   "title": "La Banque TD maintient ses efforts pour lutter contre le blanchiment d’argent",
@@ -2421,17 +2427,17 @@
   "sig": 14,
   "why": "capture",
   "v": 2,
+  "iso": "FRA",
+  "country": "France",
+  "region": "Europe",
+  "subregion": "Western Europe",
+  "subs": "Western Europe",
   "ll": [
    46.92,
    2.698
   ],
   "place": "France",
-  "lvl": "edition",
-  "iso": "FRA",
-  "country": "France",
-  "region": "Europe",
-  "subregion": "Western Europe",
-  "subs": "Western Europe"
+  "lvl": "edition"
  },
  {
   "title": "\"System Vučić untergraben\" – Erste-Bank-Angestellte meldet Geldwäsche – verliert Job",
@@ -2443,17 +2449,17 @@
   "sig": 14,
   "why": "capture",
   "v": 2,
+  "iso": "SRB",
+  "country": "Serbia",
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "subs": "Southern Europe",
   "ll": [
    44.335,
    20.521
   ],
   "place": "Serbia",
-  "lvl": "country",
-  "iso": "SRB",
-  "country": "Serbia",
-  "region": "Europe",
-  "subregion": "Southern Europe",
-  "subs": "Southern Europe"
+  "lvl": "country"
  },
  {
   "title": "Skandal Pencucian Uang Ueno Bank Meluas, Mantan Ibu Negara Paraguay Ditangkap",
@@ -2465,17 +2471,17 @@
   "sig": 14,
   "why": "capture",
   "v": 2,
+  "iso": "PRY",
+  "country": "Paraguay",
+  "region": "Americas",
+  "subregion": "South America",
+  "subs": "South America",
   "ll": [
    -21.712,
    -60.154
   ],
   "place": "Paraguay",
-  "lvl": "country",
-  "iso": "PRY",
-  "country": "Paraguay",
-  "region": "Americas",
-  "subregion": "South America",
-  "subs": "South America"
+  "lvl": "country"
  },
  {
   "title": "Arrestan y acusan en EEUU de soborno a un juez mexicano en caso de narcotráfico internacional",
@@ -2487,17 +2493,17 @@
   "sig": 15,
   "why": "capture",
   "v": 2,
+  "iso": "USA",
+  "country": "United States",
+  "region": "Americas",
+  "subregion": "North America",
+  "subs": "North America",
   "ll": [
    39.168,
    -98.442
   ],
   "place": "United States",
-  "lvl": "country",
-  "iso": "USA",
-  "country": "United States",
-  "region": "Americas",
-  "subregion": "North America",
-  "subs": "North America"
+  "lvl": "country"
  },
  {
   "title": "Casinò di Sanremo, conclusa la verifica in materia di prevenzione del riciclaggio condotta dal Nucleo Speciale di Polizia Valutaria",
@@ -2509,17 +2515,17 @@
   "sig": 12,
   "why": "capture",
   "v": 2,
+  "iso": "ITA",
+  "country": "Italy",
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "subs": "Southern Europe",
   "ll": [
    43.817,
    7.777
   ],
   "place": "Sanremo, Italy",
-  "lvl": "town",
-  "iso": "ITA",
-  "country": "Italy",
-  "region": "Europe",
-  "subregion": "Southern Europe",
-  "subs": "Southern Europe"
+  "lvl": "town"
  },
  {
   "title": "Polisi Tangkap Mantan Ibu Negara terkait Kasus Pencucian Uang",
@@ -2531,17 +2537,17 @@
   "sig": 12,
   "why": "capture",
   "v": 2,
+  "iso": "IDN",
+  "country": "Indonesia",
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "subs": "South-Eastern Asia",
   "ll": [
    -1.002,
    114.104
   ],
   "place": "Indonesia",
-  "lvl": "edition",
-  "iso": "IDN",
-  "country": "Indonesia",
-  "region": "Asia",
-  "subregion": "South-Eastern Asia",
-  "subs": "South-Eastern Asia"
+  "lvl": "edition"
  },
  {
   "title": "Two Anchorage Residents Sentenced to Decades in Prison for Fentanyl Trafficking and Money Laundering Conspiracies",
@@ -2553,17 +2559,17 @@
   "sig": 15,
   "why": "capture",
   "v": 2,
+  "iso": "USA",
+  "country": "United States",
+  "region": "Americas",
+  "subregion": "North America",
+  "subs": "North America",
   "ll": [
    61.218,
    -149.9
   ],
   "place": "Anchorage, United States",
-  "lvl": "town",
-  "iso": "USA",
-  "country": "United States",
-  "region": "Americas",
-  "subregion": "North America",
-  "subs": "North America"
+  "lvl": "town"
  },
  {
   "title": "AFFIDAVIT: Fort Worth narcotics officer charged with fentanyl possession after overdose",
@@ -2575,17 +2581,17 @@
   "sig": 10,
   "why": "role+outcome",
   "v": 2,
+  "iso": "USA",
+  "country": "United States",
+  "region": "Americas",
+  "subregion": "North America",
+  "subs": "North America",
   "ll": [
    32.725,
    -97.321
   ],
   "place": "Fort Worth, United States",
-  "lvl": "town",
-  "iso": "USA",
-  "country": "United States",
-  "region": "Americas",
-  "subregion": "North America",
-  "subs": "North America"
+  "lvl": "town"
  },
  {
   "title": "Candidato detenido en Panamá por presunto narcotráfico gana elecciones para alcalde en Ecuador",
@@ -2597,17 +2603,17 @@
   "sig": 9,
   "why": "role+outcome",
   "v": 2,
+  "iso": "PAN",
+  "country": "Panama",
+  "region": "Americas",
+  "subregion": "Central America",
+  "subs": "Central America",
   "ll": [
    8.411,
    -81.48
   ],
   "place": "Panama",
-  "lvl": "country",
-  "iso": "PAN",
-  "country": "Panama",
-  "region": "Americas",
-  "subregion": "Central America",
-  "subs": "Central America"
+  "lvl": "country"
  },
  {
   "title": "Terlibat Kasus Perampasan dan Narkoba, 2 Polisi di Cirebon Dipecat",
@@ -2619,17 +2625,17 @@
   "sig": 12,
   "why": "capture",
   "v": 2,
+  "iso": "IDN",
+  "country": "Indonesia",
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "subs": "South-Eastern Asia",
   "ll": [
    -6.706,
    108.557
   ],
   "place": "Cirebon, Indonesia",
-  "lvl": "town",
-  "iso": "IDN",
-  "country": "Indonesia",
-  "region": "Asia",
-  "subregion": "South-Eastern Asia",
-  "subs": "South-Eastern Asia"
+  "lvl": "town"
  },
  {
   "title": "PPATK Ingatkan Bank RI, Pencucian Uang Digital Makin Canggih",
@@ -2641,17 +2647,17 @@
   "sig": 14,
   "why": "capture",
   "v": 2,
+  "iso": "IDN",
+  "country": "Indonesia",
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "subs": "South-Eastern Asia",
   "ll": [
    -1.002,
    114.104
   ],
   "place": "Indonesia",
-  "lvl": "country",
-  "iso": "IDN",
-  "country": "Indonesia",
-  "region": "Asia",
-  "subregion": "South-Eastern Asia",
-  "subs": "South-Eastern Asia"
+  "lvl": "country"
  },
  {
   "title": "Fort Worth narcotics officer indicted for fentanyl possession after overdose incident, court records reveal",
@@ -2663,17 +2669,17 @@
   "sig": 10,
   "why": "role+outcome",
   "v": 2,
+  "iso": "USA",
+  "country": "United States",
+  "region": "Americas",
+  "subregion": "North America",
+  "subs": "North America",
   "ll": [
    32.725,
    -97.321
   ],
   "place": "Fort Worth, United States",
-  "lvl": "town",
-  "iso": "USA",
-  "country": "United States",
-  "region": "Americas",
-  "subregion": "North America",
-  "subs": "North America"
+  "lvl": "town"
  },
  {
   "title": "Entenda o que são os Neccolds, núcleos da Polícia Civil que atuam no combate ao crime organizado e à lavagem de dinheiro",
@@ -2685,17 +2691,17 @@
   "sig": 15,
   "why": "capture",
   "v": 2,
+  "iso": "BRA",
+  "country": "Brazil",
+  "region": "Americas",
+  "subregion": "South America",
+  "subs": "South America",
   "ll": [
    -12.558,
    -49.045
   ],
   "place": "Brazil",
-  "lvl": "edition",
-  "iso": "BRA",
-  "country": "Brazil",
-  "region": "Americas",
-  "subregion": "South America",
-  "subs": "South America"
+  "lvl": "edition"
  },
  {
   "title": "Banco Atlas sigue operando con su presidente Miguel Zaldívar acusado de lavado de dinero",
@@ -2707,17 +2713,17 @@
   "sig": 18,
   "why": "capture",
   "v": 2,
+  "iso": "MEX",
+  "country": "Mexico",
+  "region": "Americas",
+  "subregion": "Central America",
+  "subs": "Central America",
   "ll": [
    23.512,
    -101.833
   ],
   "place": "Mexico",
-  "lvl": "edition",
-  "iso": "MEX",
-  "country": "Mexico",
-  "region": "Americas",
-  "subregion": "Central America",
-  "subs": "Central America"
+  "lvl": "edition"
  },
  {
   "title": "Fiscalía detectó 57 casos de corrupción vinculados al crimen organizado en cinco años y cárceles generan mayor preocupación",
@@ -2729,17 +2735,17 @@
   "sig": 18,
   "why": "capture",
   "v": 2,
+  "iso": "MEX",
+  "country": "Mexico",
+  "region": "Americas",
+  "subregion": "Central America",
+  "subs": "Central America",
   "ll": [
    23.512,
    -101.833
   ],
   "place": "Mexico",
-  "lvl": "edition",
-  "iso": "MEX",
-  "country": "Mexico",
-  "region": "Americas",
-  "subregion": "Central America",
-  "subs": "Central America"
+  "lvl": "edition"
  },
  {
   "title": "Operação da Polícia de SP desarticula esquema bilionário de lavagem de dinheiro por meio de fintechs",
@@ -2751,17 +2757,17 @@
   "sig": 12,
   "why": "capture",
   "v": 2,
+  "iso": "BRA",
+  "country": "Brazil",
+  "region": "Americas",
+  "subregion": "South America",
+  "subs": "South America",
   "ll": [
    -22.19,
    -48.79
   ],
   "place": "São Paulo state, Brazil",
-  "lvl": "region",
-  "iso": "BRA",
-  "country": "Brazil",
-  "region": "Americas",
-  "subregion": "South America",
-  "subs": "South America"
+  "lvl": "region"
  },
  {
   "title": "Kapolri Beri Peringatan, Polisi Terlibat Narkoba Bakal Dipecat",
@@ -2773,17 +2779,17 @@
   "sig": 12,
   "why": "capture",
   "v": 2,
+  "iso": "IDN",
+  "country": "Indonesia",
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "subs": "South-Eastern Asia",
   "ll": [
    -1.002,
    114.104
   ],
   "place": "Indonesia",
-  "lvl": "country",
-  "iso": "IDN",
-  "country": "Indonesia",
-  "region": "Asia",
-  "subregion": "South-Eastern Asia",
-  "subs": "South-Eastern Asia"
+  "lvl": "country"
  },
  {
   "title": "Kapolri Tak Akan Kompromi, Polisi Terlibat Narkoba Akan Dipecat, Berapa Pun Jumlahnya",
@@ -2795,17 +2801,17 @@
   "sig": 12,
   "why": "capture",
   "v": 2,
+  "iso": "IDN",
+  "country": "Indonesia",
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "subs": "South-Eastern Asia",
   "ll": [
    -1.002,
    114.104
   ],
   "place": "Indonesia",
-  "lvl": "country",
-  "iso": "IDN",
-  "country": "Indonesia",
-  "region": "Asia",
-  "subregion": "South-Eastern Asia",
-  "subs": "South-Eastern Asia"
+  "lvl": "country"
  },
  {
   "title": "Investigation Pecunia: EPPO moves against large-scale money laundering via VAT fraud",
@@ -2833,17 +2839,17 @@
   "sig": 18,
   "why": "capture",
   "v": 2,
+  "iso": "PRY",
+  "country": "Paraguay",
+  "region": "Americas",
+  "subregion": "South America",
+  "subs": "South America",
   "ll": [
    -21.712,
    -60.154
   ],
   "place": "Paraguay",
-  "lvl": "country",
-  "iso": "PRY",
-  "country": "Paraguay",
-  "region": "Americas",
-  "subregion": "South America",
-  "subs": "South America"
+  "lvl": "country"
  },
  {
   "title": "Blanchiment d’argent : La prison et 18 MD d'amende contre deux frères",
@@ -2855,17 +2861,17 @@
   "sig": 16,
   "why": "capture",
   "v": 2,
+  "iso": "FRA",
+  "country": "France",
+  "region": "Europe",
+  "subregion": "Western Europe",
+  "subs": "Western Europe",
   "ll": [
    46.92,
    2.698
   ],
   "place": "France",
-  "lvl": "edition",
-  "iso": "FRA",
-  "country": "France",
-  "region": "Europe",
-  "subregion": "Western Europe",
-  "subs": "Western Europe"
+  "lvl": "edition"
  },
  {
   "title": "Huawei dinyatakan bersalah atas penipuan bank dan pencucian uang di AS",
@@ -2877,17 +2883,17 @@
   "sig": 14,
   "why": "capture",
   "v": 2,
+  "iso": "IDN",
+  "country": "Indonesia",
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "subs": "South-Eastern Asia",
   "ll": [
    -1.002,
    114.104
   ],
   "place": "Indonesia",
-  "lvl": "edition",
-  "iso": "IDN",
-  "country": "Indonesia",
-  "region": "Asia",
-  "subregion": "South-Eastern Asia",
-  "subs": "South-Eastern Asia"
+  "lvl": "edition"
  },
  {
   "title": "Skipton bank in Guernsey fined £2m for money laundering failings",
@@ -2899,17 +2905,17 @@
   "sig": 18,
   "why": "capture",
   "v": 2,
+  "iso": "GGY",
+  "country": "Guernsey",
+  "region": "",
+  "subregion": "",
+  "subs": "",
   "ll": [
    49.459,
    -2.587
   ],
   "place": "Guernsey",
-  "lvl": "country",
-  "iso": "GGY",
-  "country": "Guernsey",
-  "region": "",
-  "subregion": "",
-  "subs": ""
+  "lvl": "country"
  },
  {
   "title": "Gaeco investiga suspeita de lavagem de dinheiro e realiza buscas contra sete pessoas e empresa no DF",
@@ -2921,17 +2927,17 @@
   "sig": 12,
   "why": "capture",
   "v": 2,
+  "iso": "BRA",
+  "country": "Brazil",
+  "region": "Americas",
+  "subregion": "South America",
+  "subs": "South America",
   "ll": [
    -15.79,
    -47.88
   ],
   "place": "Federal District, Brazil",
-  "lvl": "region",
-  "iso": "BRA",
-  "country": "Brazil",
-  "region": "Americas",
-  "subregion": "South America",
-  "subs": "South America"
+  "lvl": "region"
  },
  {
   "title": "Dunkerque : trois agents du port mis en examen pour corruption et trafic de stupéfiants",
@@ -2943,17 +2949,17 @@
   "sig": 16,
   "why": "capture",
   "v": 2,
+  "iso": "FRA",
+  "country": "France",
+  "region": "Europe",
+  "subregion": "Western Europe",
+  "subs": "Western Europe",
   "ll": [
    46.92,
    2.698
   ],
   "place": "France",
-  "lvl": "edition",
-  "iso": "FRA",
-  "country": "France",
-  "region": "Europe",
-  "subregion": "Western Europe",
-  "subs": "Western Europe"
+  "lvl": "edition"
  },
  {
   "title": "Trois agents du port de Dunkerque mis en examen et écroués pour des soupçons de trafic de stupéfiants et de corruption",
@@ -2965,17 +2971,17 @@
   "sig": 16,
   "why": "capture",
   "v": 2,
+  "iso": "FRA",
+  "country": "France",
+  "region": "Europe",
+  "subregion": "Western Europe",
+  "subs": "Western Europe",
   "ll": [
    51.034,
    2.377
   ],
   "place": "Dunkirk, France",
-  "lvl": "town",
-  "iso": "FRA",
-  "country": "France",
-  "region": "Europe",
-  "subregion": "Western Europe",
-  "subs": "Western Europe"
+  "lvl": "town"
  },
  {
   "title": "Rüşvet, firar ve kokain: Alanya'da emniyet affetmedi",
@@ -2987,17 +2993,17 @@
   "sig": 12,
   "why": "capture",
   "v": 2,
+  "iso": "TUR",
+  "country": "Turkiye",
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "subs": "Western Asia",
   "ll": [
    36.544,
    32.0
   ],
   "place": "Alanya, Turkey",
-  "lvl": "town",
-  "iso": "TUR",
-  "country": "Turkiye",
-  "region": "Asia",
-  "subregion": "Western Asia",
-  "subs": "Western Asia"
+  "lvl": "town"
  },
  {
   "title": "Man sentenced for money laundering, operating illegal casino in Saanich",
@@ -3009,17 +3015,17 @@
   "sig": 12,
   "why": "capture",
   "v": 2,
+  "iso": "CAN",
+  "country": "Canada",
+  "region": "Americas",
+  "subregion": "North America",
+  "subs": "North America",
   "ll": [
    48.55,
    -123.369
   ],
   "place": "Saanich, Canada",
-  "lvl": "town",
-  "iso": "CAN",
-  "country": "Canada",
-  "region": "Americas",
-  "subregion": "North America",
-  "subs": "North America"
+  "lvl": "town"
  },
  {
   "title": "South Central 102: How Deutsche Bank enabled money laundering and sanctioned oligarchs",
@@ -3031,17 +3037,17 @@
   "sig": 18,
   "why": "capture",
   "v": 2,
+  "iso": "IND",
+  "country": "India",
+  "region": "Asia",
+  "subregion": "Southern Asia",
+  "subs": "Southern Asia",
   "ll": [
    22.357,
    79.221
   ],
   "place": "India",
-  "lvl": "edition",
-  "iso": "IND",
-  "country": "India",
-  "region": "Asia",
-  "subregion": "Southern Asia",
-  "subs": "Southern Asia"
+  "lvl": "edition"
  },
  {
   "title": "Justicia italiana interviene al banco Revolut por presunto blanqueo de capitales",
@@ -3053,17 +3059,17 @@
   "sig": 14,
   "why": "capture",
   "v": 2,
+  "iso": "ITA",
+  "country": "Italy",
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "subs": "Southern Europe",
   "ll": [
    45.104,
    10.705
   ],
   "place": "Italy",
-  "lvl": "country",
-  "iso": "ITA",
-  "country": "Italy",
-  "region": "Europe",
-  "subregion": "Southern Europe",
-  "subs": "Southern Europe"
+  "lvl": "country"
  },
  {
   "title": "Wie die Deutsche Bank dubiose Zahlungen an Trump-Firmen und Spuren zu Geldwäschern entdeckte",
@@ -3075,17 +3081,17 @@
   "sig": 14,
   "why": "capture",
   "v": 2,
+  "iso": "USA",
+  "country": "United States",
+  "region": "Americas",
+  "subregion": "North America",
+  "subs": "North America",
   "ll": [
    39.168,
    -98.442
   ],
   "place": "United States",
-  "lvl": "country",
-  "iso": "USA",
-  "country": "United States",
-  "region": "Americas",
-  "subregion": "North America",
-  "subs": "North America"
+  "lvl": "country"
  },
  {
   "title": "العراق يتعاون مع البنك الدولي لتعقب عائدات الفساد ومكافحة غسل الأموال",
@@ -3097,17 +3103,17 @@
   "sig": 18,
   "why": "capture",
   "v": 2,
+  "iso": "IRQ",
+  "country": "Iraq",
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "subs": "Western Asia",
   "ll": [
    33.065,
    43.201
   ],
   "place": "Iraq",
-  "lvl": "country",
-  "iso": "IRQ",
-  "country": "Iraq",
-  "region": "Asia",
-  "subregion": "Western Asia",
-  "subs": "Western Asia"
+  "lvl": "country"
  },
  {
   "title": "الجمارك تحيل 17 شركة إلى مكافحة غسل الأموال وتلاحق 15 أخرى",
@@ -3119,17 +3125,17 @@
   "sig": 14,
   "why": "capture",
   "v": 2,
+  "iso": "ARE",
+  "country": "United Arab Emirates",
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "subs": "Western Asia",
   "ll": [
    23.441,
    54.28
   ],
   "place": "United Arab Emirates",
-  "lvl": "edition",
-  "iso": "ARE",
-  "country": "United Arab Emirates",
-  "region": "Asia",
-  "subregion": "Western Asia",
-  "subs": "Western Asia"
+  "lvl": "edition"
  },
  {
   "title": "الجمارك تحيل ملفات 17 شركة إلى مكتب مكافحة غسل الأموال وتمويل الإرهاب » وكالة الانباء العراقية (واع) | اخبار العراق",
@@ -3141,17 +3147,17 @@
   "sig": 14,
   "why": "capture",
   "v": 2,
+  "iso": "IRQ",
+  "country": "Iraq",
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "subs": "Western Asia",
   "ll": [
    33.065,
    43.201
   ],
   "place": "Iraq",
-  "lvl": "country",
-  "iso": "IRQ",
-  "country": "Iraq",
-  "region": "Asia",
-  "subregion": "Western Asia",
-  "subs": "Western Asia"
+  "lvl": "country"
  },
  {
   "title": "إحالة 17 شركة لمكتب مكافحة غسل الأموال وتمويل الإرهاب",
@@ -3163,17 +3169,17 @@
   "sig": 12,
   "why": "capture",
   "v": 2,
+  "iso": "ARE",
+  "country": "United Arab Emirates",
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "subs": "Western Asia",
   "ll": [
    23.441,
    54.28
   ],
   "place": "United Arab Emirates",
-  "lvl": "edition",
-  "iso": "ARE",
-  "country": "United Arab Emirates",
-  "region": "Asia",
-  "subregion": "Western Asia",
-  "subs": "Western Asia"
+  "lvl": "edition"
  },
  {
   "title": "Casino Operator Surendra Bahadur Singh Faces Appeal Delay in Money Laundering Case",
@@ -3201,17 +3207,17 @@
   "sig": 14,
   "why": "capture",
   "v": 2,
+  "iso": "UKR",
+  "country": "Ukraine",
+  "region": "Europe",
+  "subregion": "Eastern Europe",
+  "subs": "Eastern Europe",
   "ll": [
    49.497,
    32.395
   ],
   "place": "Ukraine",
-  "lvl": "country",
-  "iso": "UKR",
-  "country": "Ukraine",
-  "region": "Europe",
-  "subregion": "Eastern Europe",
-  "subs": "Eastern Europe"
+  "lvl": "country"
  },
  {
   "title": "Hawks arrest Giyani water project corruption, money laundering suspects",
@@ -3223,17 +3229,17 @@
   "sig": 16,
   "why": "capture",
   "v": 2,
+  "iso": "USA",
+  "country": "United States",
+  "region": "Americas",
+  "subregion": "North America",
+  "subs": "North America",
   "ll": [
    39.168,
    -98.442
   ],
   "place": "United States",
-  "lvl": "edition",
-  "iso": "USA",
-  "country": "United States",
-  "region": "Americas",
-  "subregion": "North America",
-  "subs": "North America"
+  "lvl": "edition"
  },
  {
   "title": "Investigan por lavado de dinero a banco alemán socio de Solaria",
@@ -3245,17 +3251,17 @@
   "sig": 14,
   "why": "capture",
   "v": 2,
+  "iso": "DEU",
+  "country": "Germany",
+  "region": "Europe",
+  "subregion": "Western Europe",
+  "subs": "Western Europe",
   "ll": [
    50.948,
    9.723
   ],
   "place": "Germany",
-  "lvl": "country",
-  "iso": "DEU",
-  "country": "Germany",
-  "region": "Europe",
-  "subregion": "Western Europe",
-  "subs": "Western Europe"
+  "lvl": "country"
  },
  {
   "title": "Vuelve al ruedo, un condenado en España por lavado de dinero del narcotráfico sumó otra empresa de curioso nombre: \"Salta La Linda\"",
@@ -3267,17 +3273,17 @@
   "sig": 15,
   "why": "capture",
   "v": 2,
+  "iso": "ESP",
+  "country": "Spain",
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "subs": "Southern Europe",
   "ll": [
    39.907,
    -3.486
   ],
   "place": "Spain",
-  "lvl": "country",
-  "iso": "ESP",
-  "country": "Spain",
-  "region": "Europe",
-  "subregion": "Southern Europe",
-  "subs": "Southern Europe"
+  "lvl": "country"
  },
  {
   "title": "Bafin verdonnert Münchner State Street Bank zur Beseitigung von Geldwäsche-Mängeln",
@@ -3289,17 +3295,17 @@
   "sig": 14,
   "why": "capture",
   "v": 2,
+  "iso": "DEU",
+  "country": "Germany",
+  "region": "Europe",
+  "subregion": "Western Europe",
+  "subs": "Western Europe",
   "ll": [
    50.948,
    9.723
   ],
   "place": "Germany",
-  "lvl": "country",
-  "iso": "DEU",
-  "country": "Germany",
-  "region": "Europe",
-  "subregion": "Western Europe",
-  "subs": "Western Europe"
+  "lvl": "country"
  },
  {
   "title": "Схема з відмивання 1,7 мільярда євро Дерипаски могла працювати через банк оточення Орбана в Угорщині",
@@ -3311,17 +3317,17 @@
   "sig": 14,
   "why": "capture",
   "v": 2,
+  "iso": "HUN",
+  "country": "Hungary",
+  "region": "Europe",
+  "subregion": "Eastern Europe",
+  "subs": "Eastern Europe",
   "ll": [
    47.365,
    20.545
   ],
   "place": "Hungary",
-  "lvl": "country",
-  "iso": "HUN",
-  "country": "Hungary",
-  "region": "Europe",
-  "subregion": "Eastern Europe",
-  "subs": "Eastern Europe"
+  "lvl": "country"
  },
  {
   "title": "Необанк Revolut перевіряють у Європі через схеми відмивання російських грошей і коштів італійської мафії",
@@ -3333,17 +3339,17 @@
   "sig": 14,
   "why": "capture",
   "v": 2,
+  "iso": "RUS",
+  "country": "Russia",
+  "region": "Europe",
+  "subregion": "Eastern Europe",
+  "subs": "Eastern Europe",
   "ll": [
    56.989,
    43.108
   ],
   "place": "Russia",
-  "lvl": "country",
-  "iso": "RUS",
-  "country": "Russia",
-  "region": "Europe",
-  "subregion": "Eastern Europe",
-  "subs": "Eastern Europe"
+  "lvl": "country"
  },
  {
   "title": "Deutsche Bank викрив схему відмивання €1,7 млрд за участю угорського MKB і Дерипаски",
@@ -3355,17 +3361,17 @@
   "sig": 14,
   "why": "capture",
   "v": 2,
+  "iso": "HUN",
+  "country": "Hungary",
+  "region": "Europe",
+  "subregion": "Eastern Europe",
+  "subs": "Eastern Europe",
   "ll": [
    47.365,
    20.545
   ],
   "place": "Hungary",
-  "lvl": "country",
-  "iso": "HUN",
-  "country": "Hungary",
-  "region": "Europe",
-  "subregion": "Eastern Europe",
-  "subs": "Eastern Europe"
+  "lvl": "country"
  },
  {
   "title": "Polícia Civil deflagra operação contra a lavagem de dinheiro do narcotráfico em três estados",
@@ -3377,17 +3383,17 @@
   "sig": 15,
   "why": "capture",
   "v": 2,
+  "iso": "BRA",
+  "country": "Brazil",
+  "region": "Americas",
+  "subregion": "South America",
+  "subs": "South America",
   "ll": [
    -12.558,
    -49.045
   ],
   "place": "Brazil",
-  "lvl": "edition",
-  "iso": "BRA",
-  "country": "Brazil",
-  "region": "Americas",
-  "subregion": "South America",
-  "subs": "South America"
+  "lvl": "edition"
  },
  {
   "title": "Mafia, blanchiment : la banque en ligne Revolut épinglée par la justice italienne",
@@ -3399,17 +3405,17 @@
   "sig": 17,
   "why": "capture",
   "v": 2,
+  "iso": "ITA",
+  "country": "Italy",
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "subs": "Southern Europe",
   "ll": [
    45.104,
    10.705
   ],
   "place": "Italy",
-  "lvl": "country",
-  "iso": "ITA",
-  "country": "Italy",
-  "region": "Europe",
-  "subregion": "Southern Europe",
-  "subs": "Southern Europe"
+  "lvl": "country"
  },
  {
   "title": "Tiga oknum polisi terlibat narkoba di Sulsel terancam dipecat",
@@ -3421,17 +3427,17 @@
   "sig": 14,
   "why": "capture",
   "v": 2,
+  "iso": "IDN",
+  "country": "Indonesia",
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "subs": "South-Eastern Asia",
   "ll": [
    -3.67,
    119.97
   ],
   "place": "South Sulawesi, Indonesia",
-  "lvl": "region",
-  "iso": "IDN",
-  "country": "Indonesia",
-  "region": "Asia",
-  "subregion": "South-Eastern Asia",
-  "subs": "South-Eastern Asia"
+  "lvl": "region"
  },
  {
   "title": "Documentos de Deutsche Bank vinculan a empresas de Trump con redes de lavado de dinero",
@@ -3443,17 +3449,17 @@
   "sig": 14,
   "why": "capture",
   "v": 2,
+  "iso": "USA",
+  "country": "United States",
+  "region": "Americas",
+  "subregion": "North America",
+  "subs": "North America",
   "ll": [
    39.168,
    -98.442
   ],
   "place": "United States",
-  "lvl": "country",
-  "iso": "USA",
-  "country": "United States",
-  "region": "Americas",
-  "subregion": "North America",
-  "subs": "North America"
+  "lvl": "country"
  },
  {
   "title": "Northmill Bank fined in Sweden for anti-money laundering failures",
@@ -3465,17 +3471,17 @@
   "sig": 18,
   "why": "capture",
   "v": 2,
+  "iso": "SWE",
+  "country": "Sweden",
+  "region": "Europe",
+  "subregion": "Northern Europe",
+  "subs": "Northern Europe",
   "ll": [
    65.721,
    18.614
   ],
   "place": "Sweden",
-  "lvl": "country",
-  "iso": "SWE",
-  "country": "Sweden",
-  "region": "Europe",
-  "subregion": "Northern Europe",
-  "subs": "Northern Europe"
+  "lvl": "country"
  },
  {
   "title": "Chinese national who used Jersey company for money laundering scheme to pay back £35m",
@@ -3487,17 +3493,17 @@
   "sig": 12,
   "why": "capture",
   "v": 2,
+  "iso": "JEY",
+  "country": "Jersey",
+  "region": "",
+  "subregion": "",
+  "subs": "",
   "ll": [
    49.209,
    -2.123
   ],
   "place": "Jersey",
-  "lvl": "country",
-  "iso": "JEY",
-  "country": "Jersey",
-  "region": "",
-  "subregion": "",
-  "subs": ""
+  "lvl": "country"
  },
  {
   "title": "Jersey company linked to Singapore’s largest money-laundering case: NCA freezes £45m of UK assets.",
@@ -3509,17 +3515,17 @@
   "sig": 12,
   "why": "capture",
   "v": 2,
+  "iso": "SGP",
+  "country": "Singapore",
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "subs": "South-Eastern Asia",
   "ll": [
    1.349,
    103.823
   ],
   "place": "Singapore",
-  "lvl": "country",
-  "iso": "SGP",
-  "country": "Singapore",
-  "region": "Asia",
-  "subregion": "South-Eastern Asia",
-  "subs": "South-Eastern Asia"
+  "lvl": "country"
  },
  {
   "title": "Filtración del Deutsche Bank apunta a un blanqueo de capitales",
@@ -3531,17 +3537,17 @@
   "sig": 14,
   "why": "capture",
   "v": 2,
+  "iso": "MEX",
+  "country": "Mexico",
+  "region": "Americas",
+  "subregion": "Central America",
+  "subs": "Central America",
   "ll": [
    23.512,
    -101.833
   ],
   "place": "Mexico",
-  "lvl": "edition",
-  "iso": "MEX",
-  "country": "Mexico",
-  "region": "Americas",
-  "subregion": "Central America",
-  "subs": "Central America"
+  "lvl": "edition"
  },
  {
   "title": "« Inside Deutsche Bank » : comment le géant bancaire a découvert qu’il avait servi d’intermédiaire à un gigantesque réseau de blanchiment",
@@ -3553,17 +3559,17 @@
   "sig": 14,
   "why": "capture",
   "v": 2,
+  "iso": "FRA",
+  "country": "France",
+  "region": "Europe",
+  "subregion": "Western Europe",
+  "subs": "Western Europe",
   "ll": [
    46.92,
    2.698
   ],
   "place": "France",
-  "lvl": "edition",
-  "iso": "FRA",
-  "country": "France",
-  "region": "Europe",
-  "subregion": "Western Europe",
-  "subs": "Western Europe"
+  "lvl": "edition"
  },
  {
   "title": "La banque hongroise qui avait prêté à Marine Le Pen en 2022 mise en cause pour blanchiment d’argent russe",
@@ -3575,17 +3581,17 @@
   "sig": 14,
   "why": "capture",
   "v": 2,
+  "iso": "HUN",
+  "country": "Hungary",
+  "region": "Europe",
+  "subregion": "Eastern Europe",
+  "subs": "Eastern Europe",
   "ll": [
    47.365,
    20.545
   ],
   "place": "Hungary",
-  "lvl": "country",
-  "iso": "HUN",
-  "country": "Hungary",
-  "region": "Europe",
-  "subregion": "Eastern Europe",
-  "subs": "Eastern Europe"
+  "lvl": "country"
  },
  {
   "title": "L'enquête sur Deutsche Bank révèle des opérations russes de blanchiment d'argent via une banque hongroise proc",
@@ -3597,17 +3603,17 @@
   "sig": 16,
   "why": "capture",
   "v": 2,
+  "iso": "RUS",
+  "country": "Russia",
+  "region": "Europe",
+  "subregion": "Eastern Europe",
+  "subs": "Eastern Europe",
   "ll": [
    56.989,
    43.108
   ],
   "place": "Russia",
-  "lvl": "country",
-  "iso": "RUS",
-  "country": "Russia",
-  "region": "Europe",
-  "subregion": "Eastern Europe",
-  "subs": "Eastern Europe"
+  "lvl": "country"
  },
  {
   "title": "Trump, Epstein, blanchiment russe... Ce que révèlent 15 millions de documents secrets de Deutsche Bank",
@@ -3619,17 +3625,17 @@
   "sig": 14,
   "why": "capture",
   "v": 2,
+  "iso": "RUS",
+  "country": "Russia",
+  "region": "Europe",
+  "subregion": "Eastern Europe",
+  "subs": "Eastern Europe",
   "ll": [
    56.989,
    43.108
   ],
   "place": "Russia",
-  "lvl": "country",
-  "iso": "RUS",
-  "country": "Russia",
-  "region": "Europe",
-  "subregion": "Eastern Europe",
-  "subs": "Eastern Europe"
+  "lvl": "country"
  },
  {
   "title": "DWS und Deutsche Bank: Zwölf Milliarden Euro Betriebsrenten - ohne Aufsicht über Geldwäsche",
@@ -3641,17 +3647,17 @@
   "sig": 14,
   "why": "capture",
   "v": 2,
+  "iso": "DEU",
+  "country": "Germany",
+  "region": "Europe",
+  "subregion": "Western Europe",
+  "subs": "Western Europe",
   "ll": [
    50.948,
    9.723
   ],
   "place": "Germany",
-  "lvl": "edition",
-  "iso": "DEU",
-  "country": "Germany",
-  "region": "Europe",
-  "subregion": "Western Europe",
-  "subs": "Western Europe"
+  "lvl": "edition"
  },
  {
   "title": "Inchiesta Deutsche Bank, dai documenti su Trump al riciclaggio: cosa sappiamo",
@@ -3663,17 +3669,17 @@
   "sig": 14,
   "why": "capture",
   "v": 2,
+  "iso": "USA",
+  "country": "United States",
+  "region": "Americas",
+  "subregion": "North America",
+  "subs": "North America",
   "ll": [
    39.168,
    -98.442
   ],
   "place": "United States",
-  "lvl": "country",
-  "iso": "USA",
-  "country": "United States",
-  "region": "Americas",
-  "subregion": "North America",
-  "subs": "North America"
+  "lvl": "country"
  },
  {
   "title": "Трампа и российских олигархов связали с отмыванием денег через Deutsche Bank",
@@ -3685,17 +3691,17 @@
   "sig": 14,
   "why": "capture",
   "v": 2,
+  "iso": "RUS",
+  "country": "Russia",
+  "region": "Europe",
+  "subregion": "Eastern Europe",
+  "subs": "Eastern Europe",
   "ll": [
    56.989,
    43.108
   ],
   "place": "Russia",
-  "lvl": "country",
-  "iso": "RUS",
-  "country": "Russia",
-  "region": "Europe",
-  "subregion": "Eastern Europe",
-  "subs": "Eastern Europe"
+  "lvl": "country"
  },
  {
   "title": "Витік Deutsche Bank: Російська мережа з відмивання коштів могла використовувати банк соратників Віктора Орбана в Угорщині",
@@ -3707,17 +3713,17 @@
   "sig": 16,
   "why": "capture",
   "v": 2,
+  "iso": "RUS",
+  "country": "Russia",
+  "region": "Europe",
+  "subregion": "Eastern Europe",
+  "subs": "Eastern Europe",
   "ll": [
    56.989,
    43.108
   ],
   "place": "Russia",
-  "lvl": "country",
-  "iso": "RUS",
-  "country": "Russia",
-  "region": "Europe",
-  "subregion": "Eastern Europe",
-  "subs": "Eastern Europe"
+  "lvl": "country"
  },
  {
   "title": "Deutsche Bank Belgeleri Trump'ın Bakü Şirketlerini Kara Para Aklama Ağına Bağladı",
@@ -3729,17 +3735,17 @@
   "sig": 14,
   "why": "capture",
   "v": 2,
+  "iso": "AZE",
+  "country": "Azerbaijan",
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "subs": "Western Asia",
   "ll": [
    40.378,
    49.892
   ],
   "place": "Baku, Azerbaijan",
-  "lvl": "town",
-  "iso": "AZE",
-  "country": "Azerbaijan",
-  "region": "Asia",
-  "subregion": "Western Asia",
-  "subs": "Western Asia"
+  "lvl": "town"
  },
  {
   "title": "UK regulator charges man with money laundering",
@@ -3751,17 +3757,17 @@
   "sig": 13,
   "why": "capture",
   "v": 2,
+  "iso": "GBR",
+  "country": "United Kingdom",
+  "region": "Europe",
+  "subregion": "Northern Europe",
+  "subs": "Northern Europe",
   "ll": [
    52.314,
    -1.249
   ],
   "place": "United Kingdom",
-  "lvl": "country",
-  "iso": "GBR",
-  "country": "United Kingdom",
-  "region": "Europe",
-  "subregion": "Northern Europe",
-  "subs": "Northern Europe"
+  "lvl": "country"
  },
  {
   "title": "Deutsche Bank dropped Islami Bank over money-laundering concerns",
@@ -3773,17 +3779,17 @@
   "sig": 14,
   "why": "capture",
   "v": 2,
+  "iso": "USA",
+  "country": "United States",
+  "region": "Americas",
+  "subregion": "North America",
+  "subs": "North America",
   "ll": [
    39.168,
    -98.442
   ],
   "place": "United States",
-  "lvl": "edition",
-  "iso": "USA",
-  "country": "United States",
-  "region": "Americas",
-  "subregion": "North America",
-  "subs": "North America"
+  "lvl": "edition"
  },
  {
   "title": "Sudan’s central bank freezes dozens of accounts over money laundering",
@@ -3795,17 +3801,17 @@
   "sig": 14,
   "why": "capture",
   "v": 2,
+  "iso": "SDN",
+  "country": "Sudan",
+  "region": "Africa",
+  "subregion": "Northern Africa",
+  "subs": "Northern Africa",
   "ll": [
    16.614,
    29.299
   ],
   "place": "Sudan",
-  "lvl": "country",
-  "iso": "SDN",
-  "country": "Sudan",
-  "region": "Africa",
-  "subregion": "Northern Africa",
-  "subs": "Northern Africa"
+  "lvl": "country"
  },
  {
   "title": "Cambodian company linked to money laundering operates a B.C. branch",
@@ -3817,17 +3823,17 @@
   "sig": 12,
   "why": "capture",
   "v": 2,
+  "iso": "CAN",
+  "country": "Canada",
+  "region": "Americas",
+  "subregion": "North America",
+  "subs": "North America",
   "ll": [
    53.73,
    -127.65
   ],
   "place": "British Columbia, Canada",
-  "lvl": "region",
-  "iso": "CAN",
-  "country": "Canada",
-  "region": "Americas",
-  "subregion": "North America",
-  "subs": "North America"
+  "lvl": "region"
  },
  {
   "title": "Documentos do Deutsche Bank ligam empresas de Trump a esquemas de lavagem de dinheiro",
@@ -3839,17 +3845,17 @@
   "sig": 14,
   "why": "capture",
   "v": 2,
+  "iso": "USA",
+  "country": "United States",
+  "region": "Americas",
+  "subregion": "North America",
+  "subs": "North America",
   "ll": [
    39.168,
    -98.442
   ],
   "place": "United States",
-  "lvl": "country",
-  "iso": "USA",
-  "country": "United States",
-  "region": "Americas",
-  "subregion": "North America",
-  "subs": "North America"
+  "lvl": "country"
  },
  {
   "title": "Deutsche Bank falhou na prevenção à lavagem de dinheiro apesar de alertas internos, revela investigação",
@@ -3861,17 +3867,17 @@
   "sig": 14,
   "why": "capture",
   "v": 2,
+  "iso": "BRA",
+  "country": "Brazil",
+  "region": "Americas",
+  "subregion": "South America",
+  "subs": "South America",
   "ll": [
    -12.558,
    -49.045
   ],
   "place": "Brazil",
-  "lvl": "edition",
-  "iso": "BRA",
-  "country": "Brazil",
-  "region": "Americas",
-  "subregion": "South America",
-  "subs": "South America"
+  "lvl": "edition"
  },
  {
   "title": "Mafia, blanchiment : la banque en ligne Revolut dans le viseur de la justice italienne",
@@ -3883,17 +3889,17 @@
   "sig": 17,
   "why": "capture",
   "v": 2,
+  "iso": "ITA",
+  "country": "Italy",
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "subs": "Southern Europe",
   "ll": [
    45.104,
    10.705
   ],
   "place": "Italy",
-  "lvl": "country",
-  "iso": "ITA",
-  "country": "Italy",
-  "region": "Europe",
-  "subregion": "Southern Europe",
-  "subs": "Southern Europe"
+  "lvl": "country"
  },
  {
   "title": "Brisante Deutsche-Bank-Enthüllung: Geldwäsche-Warnungen ignoriert?",
@@ -3905,17 +3911,17 @@
   "sig": 14,
   "why": "capture",
   "v": 2,
+  "iso": "DEU",
+  "country": "Germany",
+  "region": "Europe",
+  "subregion": "Western Europe",
+  "subs": "Western Europe",
   "ll": [
    50.948,
    9.723
   ],
   "place": "Germany",
-  "lvl": "edition",
-  "iso": "DEU",
-  "country": "Germany",
-  "region": "Europe",
-  "subregion": "Western Europe",
-  "subs": "Western Europe"
+  "lvl": "edition"
  },
  {
   "title": "Geldwäsche-Leak: Deutsche Bank opferte Compliance für Profite",
@@ -3927,17 +3933,17 @@
   "sig": 14,
   "why": "capture",
   "v": 2,
+  "iso": "DEU",
+  "country": "Germany",
+  "region": "Europe",
+  "subregion": "Western Europe",
+  "subs": "Western Europe",
   "ll": [
    50.948,
    9.723
   ],
   "place": "Germany",
-  "lvl": "edition",
-  "iso": "DEU",
-  "country": "Germany",
-  "region": "Europe",
-  "subregion": "Western Europe",
-  "subs": "Western Europe"
+  "lvl": "edition"
  },
  {
   "title": "Deutsche Bank: Leak legt Geschäfte trotz Geldwäsche-Warnungen nahe",
@@ -3949,17 +3955,17 @@
   "sig": 14,
   "why": "capture",
   "v": 2,
+  "iso": "DEU",
+  "country": "Germany",
+  "region": "Europe",
+  "subregion": "Western Europe",
+  "subs": "Western Europe",
   "ll": [
    50.948,
    9.723
   ],
   "place": "Germany",
-  "lvl": "edition",
-  "iso": "DEU",
-  "country": "Germany",
-  "region": "Europe",
-  "subregion": "Western Europe",
-  "subs": "Western Europe"
+  "lvl": "edition"
  },
  {
   "title": "Inchiesta Deutsche Bank, il mega-leak e i documenti segreti su Trump: i bonifici dalle centrali del riciclaggio russo e il «novus ordo» dal 2016",
@@ -3971,17 +3977,17 @@
   "sig": 14,
   "why": "capture",
   "v": 2,
+  "iso": "RUS",
+  "country": "Russia",
+  "region": "Europe",
+  "subregion": "Eastern Europe",
+  "subs": "Eastern Europe",
   "ll": [
    56.989,
    43.108
   ],
   "place": "Russia",
-  "lvl": "country",
-  "iso": "RUS",
-  "country": "Russia",
-  "region": "Europe",
-  "subregion": "Eastern Europe",
-  "subs": "Eastern Europe"
+  "lvl": "country"
  },
  {
   "title": "Le omissioni di Deutsche Bank su Trump e il riciclaggio azero e russo",
@@ -3993,17 +3999,17 @@
   "sig": 14,
   "why": "capture",
   "v": 2,
+  "iso": "RUS",
+  "country": "Russia",
+  "region": "Europe",
+  "subregion": "Eastern Europe",
+  "subs": "Eastern Europe",
   "ll": [
    56.989,
    43.108
   ],
   "place": "Russia",
-  "lvl": "country",
-  "iso": "RUS",
-  "country": "Russia",
-  "region": "Europe",
-  "subregion": "Eastern Europe",
-  "subs": "Eastern Europe"
+  "lvl": "country"
  },
  {
   "title": "“Nessun controllo anti riciclaggio”. Commissariata la banca Revolut",
@@ -4015,17 +4021,17 @@
   "sig": 14,
   "why": "capture",
   "v": 2,
+  "iso": "ITA",
+  "country": "Italy",
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "subs": "Southern Europe",
   "ll": [
    45.104,
    10.705
   ],
   "place": "Italy",
-  "lvl": "edition",
-  "iso": "ITA",
-  "country": "Italy",
-  "region": "Europe",
-  "subregion": "Southern Europe",
-  "subs": "Southern Europe"
+  "lvl": "edition"
  },
  {
   "title": "Italiaanse rechter plaatst Revolut onder toezicht na witwassen door maffia",
@@ -4037,17 +4043,17 @@
   "sig": 15,
   "why": "capture",
   "v": 2,
+  "iso": "ITA",
+  "country": "Italy",
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "subs": "Southern Europe",
   "ll": [
    45.104,
    10.705
   ],
   "place": "Italy",
-  "lvl": "country",
-  "iso": "ITA",
-  "country": "Italy",
-  "region": "Europe",
-  "subregion": "Southern Europe",
-  "subs": "Southern Europe"
+  "lvl": "country"
  },
  {
   "title": "Deutsche Bank bleef Russische oligarchen bedienen ondanks waarschuwingen voor witwassen, blijkt uit gelekte documenten",
@@ -4059,17 +4065,17 @@
   "sig": 14,
   "why": "capture",
   "v": 2,
+  "iso": "RUS",
+  "country": "Russia",
+  "region": "Europe",
+  "subregion": "Eastern Europe",
+  "subs": "Eastern Europe",
   "ll": [
    56.989,
    43.108
   ],
   "place": "Russia",
-  "lvl": "country",
-  "iso": "RUS",
-  "country": "Russia",
-  "region": "Europe",
-  "subregion": "Eastern Europe",
-  "subs": "Eastern Europe"
+  "lvl": "country"
  },
  {
   "title": "Звільнення генерального директора Sense Bank через справу про відмивання грошей",
@@ -4081,17 +4087,17 @@
   "sig": 18,
   "why": "capture",
   "v": 2,
+  "iso": "UKR",
+  "country": "Ukraine",
+  "region": "Europe",
+  "subregion": "Eastern Europe",
+  "subs": "Eastern Europe",
   "ll": [
    49.497,
    32.395
   ],
   "place": "Ukraine",
-  "lvl": "edition",
-  "iso": "UKR",
-  "country": "Ukraine",
-  "region": "Europe",
-  "subregion": "Eastern Europe",
-  "subs": "Eastern Europe"
+  "lvl": "edition"
  },
  {
   "title": "بسبب لوائح غسل الأموال.. إدانة 200 شركة بسوق الفن فى بريطانيا",
@@ -4103,17 +4109,17 @@
   "sig": 12,
   "why": "capture",
   "v": 2,
+  "iso": "GBR",
+  "country": "United Kingdom",
+  "region": "Europe",
+  "subregion": "Northern Europe",
+  "subs": "Northern Europe",
   "ll": [
    52.314,
    -1.249
   ],
   "place": "United Kingdom",
-  "lvl": "country",
-  "iso": "GBR",
-  "country": "United Kingdom",
-  "region": "Europe",
-  "subregion": "Northern Europe",
-  "subs": "Northern Europe"
+  "lvl": "country"
  },
  {
   "title": "Deutsche Bank'ta büyük skandal: Kara para aklama, Trump, Epstein...",
@@ -4125,17 +4131,17 @@
   "sig": 14,
   "why": "capture",
   "v": 2,
+  "iso": "USA",
+  "country": "United States",
+  "region": "Americas",
+  "subregion": "North America",
+  "subs": "North America",
   "ll": [
    39.168,
    -98.442
   ],
   "place": "United States",
-  "lvl": "country",
-  "iso": "USA",
-  "country": "United States",
-  "region": "Americas",
-  "subregion": "North America",
-  "subs": "North America"
+  "lvl": "country"
  },
  {
   "title": "Eks Plt Bupati Sabu Raijua Tersangka Korupsi, Langsung Ditahan",
@@ -4147,17 +4153,17 @@
   "sig": 15,
   "why": "capture",
   "v": 2,
+  "iso": "IDN",
+  "country": "Indonesia",
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "subs": "South-Eastern Asia",
   "ll": [
    -10.51,
    121.84
   ],
   "place": "Sabu Raijua, Indonesia",
-  "lvl": "region",
-  "iso": "IDN",
-  "country": "Indonesia",
-  "region": "Asia",
-  "subregion": "South-Eastern Asia",
-  "subs": "South-Eastern Asia"
+  "lvl": "region"
  },
  {
   "title": "Sebuah video yang memperlihatkan sejumlah tersangka kasus narkoba makan bersama anggota kepolisian di sebuah restoran mewah di Kota Medan viral di media sosial. Dalam rekaman yang beredar, terlihat para tersangka mengenakan kaus oranye bertuliskan tahanan sedang menikmati hidangan bersama sejumlah anggota polisi dalam satu meja. Video tersebut kemudian menuai perhatian warganet. Kabid Humas Polda Sumatera Utara, Kombes Pol Ferry Walintukan, membenarkan adanya kegiatan tersebut. Ia menjelaskan, peristiwa itu berlangsung di Restoran Kembang, Jalan Medan–Tanjung Morawa, Kecamatan Medan Amplas, Kota Medan, Senin (16/11/2026). Menurut Ferry, kegiatan makan bersama tersebut dilaksanakan setelah konferensi pers pengungkapan kasus narkoba di Mapolda Sumut. Rilis kasus itu dipimpin langsung Kapolda Sumut Irjen Pol Sonny Irawan dan dihadiri sejumlah Kapolres.",
@@ -4169,17 +4175,17 @@
   "sig": 8,
   "why": "role+outcome",
   "v": 2,
+  "iso": "IDN",
+  "country": "Indonesia",
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "subs": "South-Eastern Asia",
   "ll": [
    3.583,
    98.667
   ],
   "place": "Medan, Indonesia",
-  "lvl": "town",
-  "iso": "IDN",
-  "country": "Indonesia",
-  "region": "Asia",
-  "subregion": "South-Eastern Asia",
-  "subs": "South-Eastern Asia"
+  "lvl": "town"
  },
  {
   "title": "B.C. attorney general orders ICBC to investigate claims linked to casino money-laundering probe",
@@ -4191,17 +4197,17 @@
   "sig": 16,
   "why": "capture",
   "v": 2,
+  "iso": "CAN",
+  "country": "Canada",
+  "region": "Americas",
+  "subregion": "North America",
+  "subs": "North America",
   "ll": [
    53.73,
    -127.65
   ],
   "place": "British Columbia, Canada",
-  "lvl": "region",
-  "iso": "CAN",
-  "country": "Canada",
-  "region": "Americas",
-  "subregion": "North America",
-  "subs": "North America"
+  "lvl": "region"
  },
  {
   "title": "Standard Bank faces R17m penalty over anti-money laundering compliance failures",
@@ -4213,17 +4219,17 @@
   "sig": 18,
   "why": "capture",
   "v": 2,
+  "iso": "ZAF",
+  "country": "South Africa",
+  "region": "Africa",
+  "subregion": "Southern Africa",
+  "subs": "Southern Africa",
   "ll": [
    -30.007,
    24.152
   ],
   "place": "South Africa",
-  "lvl": "edition",
-  "iso": "ZAF",
-  "country": "South Africa",
-  "region": "Africa",
-  "subregion": "Southern Africa",
-  "subs": "Southern Africa"
+  "lvl": "edition"
  },
  {
   "title": "Tribunal Italiano Somete a Filial del Banco Revolut a Supervisión por Blanqueo de Capitales",
@@ -4235,17 +4241,17 @@
   "sig": 14,
   "why": "capture",
   "v": 2,
+  "iso": "ITA",
+  "country": "Italy",
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "subs": "Southern Europe",
   "ll": [
    45.104,
    10.705
   ],
   "place": "Italy",
-  "lvl": "country",
-  "iso": "ITA",
-  "country": "Italy",
-  "region": "Europe",
-  "subregion": "Southern Europe",
-  "subs": "Southern Europe"
+  "lvl": "country"
  },
  {
   "title": "El banco central de Brasil enfrenta críticas por comentarios sobre lavado de dinero con stablecoins",
@@ -4257,17 +4263,17 @@
   "sig": 14,
   "why": "capture",
   "v": 2,
+  "iso": "BRA",
+  "country": "Brazil",
+  "region": "Americas",
+  "subregion": "South America",
+  "subs": "South America",
   "ll": [
    -12.558,
    -49.045
   ],
   "place": "Brazil",
-  "lvl": "country",
-  "iso": "BRA",
-  "country": "Brazil",
-  "region": "Americas",
-  "subregion": "South America",
-  "subs": "South America"
+  "lvl": "country"
  },
  {
   "title": "La justicia italiana interviene al banco digital Revolut por deficiencias en el control de blanqueo de capitales",
@@ -4279,17 +4285,17 @@
   "sig": 14,
   "why": "capture",
   "v": 2,
+  "iso": "ITA",
+  "country": "Italy",
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "subs": "Southern Europe",
   "ll": [
    45.104,
    10.705
   ],
   "place": "Italy",
-  "lvl": "country",
-  "iso": "ITA",
-  "country": "Italy",
-  "region": "Europe",
-  "subregion": "Southern Europe",
-  "subs": "Southern Europe"
+  "lvl": "country"
  },
  {
   "title": "Naciones Unidas reconoce a Banco W por su campaña de prevención contra el lavado de activos",
@@ -4301,17 +4307,17 @@
   "sig": 14,
   "why": "capture",
   "v": 2,
+  "iso": "MEX",
+  "country": "Mexico",
+  "region": "Americas",
+  "subregion": "Central America",
+  "subs": "Central America",
   "ll": [
    23.512,
    -101.833
   ],
   "place": "Mexico",
-  "lvl": "edition",
-  "iso": "MEX",
-  "country": "Mexico",
-  "region": "Americas",
-  "subregion": "Central America",
-  "subs": "Central America"
+  "lvl": "edition"
  },
  {
   "title": "Banco W fue reconocida por la ONU por su campaña contra el lavado de activos",
@@ -4323,17 +4329,17 @@
   "sig": 14,
   "why": "capture",
   "v": 2,
+  "iso": "COL",
+  "country": "Colombia",
+  "region": "Americas",
+  "subregion": "South America",
+  "subs": "South America",
   "ll": [
    3.448,
    -73.342
   ],
   "place": "Colombia",
-  "lvl": "edition",
-  "iso": "COL",
-  "country": "Colombia",
-  "region": "Americas",
-  "subregion": "South America",
-  "subs": "South America"
+  "lvl": "edition"
  },
  {
   "title": "La justicia italiana interviene el banco Revolut por sospechas de blanqueo de capitales",
@@ -4345,17 +4351,17 @@
   "sig": 14,
   "why": "capture",
   "v": 2,
+  "iso": "ITA",
+  "country": "Italy",
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "subs": "Southern Europe",
   "ll": [
    45.104,
    10.705
   ],
   "place": "Italy",
-  "lvl": "country",
-  "iso": "ITA",
-  "country": "Italy",
-  "region": "Europe",
-  "subregion": "Southern Europe",
-  "subs": "Southern Europe"
+  "lvl": "country"
  },
  {
   "title": "Banco Central do Brasil enfrenta reação negativa por comentários sobre lavagem de dinheiro com stablecoins",
@@ -4367,17 +4373,17 @@
   "sig": 14,
   "why": "capture",
   "v": 2,
+  "iso": "BRA",
+  "country": "Brazil",
+  "region": "Americas",
+  "subregion": "South America",
+  "subs": "South America",
   "ll": [
    -12.558,
    -49.045
   ],
   "place": "Brazil",
-  "lvl": "country",
-  "iso": "BRA",
-  "country": "Brazil",
-  "region": "Americas",
-  "subregion": "South America",
-  "subs": "South America"
+  "lvl": "country"
  },
  {
   "title": "La banque Revolut sous tutelle en Italie en raison de contrôles insuffisants sur le blanchiment d’argent",
@@ -4389,17 +4395,17 @@
   "sig": 14,
   "why": "capture",
   "v": 2,
+  "iso": "ITA",
+  "country": "Italy",
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "subs": "Southern Europe",
   "ll": [
    45.104,
    10.705
   ],
   "place": "Italy",
-  "lvl": "country",
-  "iso": "ITA",
-  "country": "Italy",
-  "region": "Europe",
-  "subregion": "Southern Europe",
-  "subs": "Southern Europe"
+  "lvl": "country"
  },
  {
   "title": "Brésil : La Banque centrale sous pression après ses déclarations sur les stablecoins et le blanchiment d’argent",
@@ -4411,17 +4417,17 @@
   "sig": 14,
   "why": "capture",
   "v": 2,
+  "iso": "BRA",
+  "country": "Brazil",
+  "region": "Americas",
+  "subregion": "South America",
+  "subs": "South America",
   "ll": [
    -12.558,
    -49.045
   ],
   "place": "Brazil",
-  "lvl": "country",
-  "iso": "BRA",
-  "country": "Brazil",
-  "region": "Americas",
-  "subregion": "South America",
-  "subs": "South America"
+  "lvl": "country"
  },
  {
   "title": "Revolut commissariata, la Procura: controlli inadeguati su riciclaggio. La banca: \"Collaboriamo con autorità\"",
@@ -4433,17 +4439,17 @@
   "sig": 14,
   "why": "capture",
   "v": 2,
+  "iso": "ITA",
+  "country": "Italy",
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "subs": "Southern Europe",
   "ll": [
    45.104,
    10.705
   ],
   "place": "Italy",
-  "lvl": "edition",
-  "iso": "ITA",
-  "country": "Italy",
-  "region": "Europe",
-  "subregion": "Southern Europe",
-  "subs": "Southern Europe"
+  "lvl": "edition"
  },
  {
   "title": "Commissariata Banca Revolut: “Rapporti con indagati per riciclaggio aggravati dal metodo mafioso”",
@@ -4455,17 +4461,17 @@
   "sig": 14,
   "why": "capture",
   "v": 2,
+  "iso": "ITA",
+  "country": "Italy",
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "subs": "Southern Europe",
   "ll": [
    45.104,
    10.705
   ],
   "place": "Italy",
-  "lvl": "edition",
-  "iso": "ITA",
-  "country": "Italy",
-  "region": "Europe",
-  "subregion": "Southern Europe",
-  "subs": "Southern Europe"
+  "lvl": "edition"
  },
  {
   "title": "Riciclaggio, banca Revolut commissariata",
@@ -4477,17 +4483,17 @@
   "sig": 14,
   "why": "capture",
   "v": 2,
+  "iso": "ITA",
+  "country": "Italy",
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "subs": "Southern Europe",
   "ll": [
    45.104,
    10.705
   ],
   "place": "Italy",
-  "lvl": "edition",
-  "iso": "ITA",
-  "country": "Italy",
-  "region": "Europe",
-  "subregion": "Southern Europe",
-  "subs": "Southern Europe"
+  "lvl": "edition"
  },
  {
   "title": "Revolut, la banca digitale commissariata per riciclaggio. Servizi e clienti: che cosa succede ora",
@@ -4499,17 +4505,17 @@
   "sig": 14,
   "why": "capture",
   "v": 2,
+  "iso": "ITA",
+  "country": "Italy",
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "subs": "Southern Europe",
   "ll": [
    45.104,
    10.705
   ],
   "place": "Italy",
-  "lvl": "edition",
-  "iso": "ITA",
-  "country": "Italy",
-  "region": "Europe",
-  "subregion": "Southern Europe",
-  "subs": "Southern Europe"
+  "lvl": "edition"
  },
  {
   "title": "PENYIDIK KEJARI SABU RAIJUA TETAPKAN MANTAN PLT. BUPATI SABU RAIJUA SEBAGAI TERSANGKA",
@@ -4521,17 +4527,17 @@
   "sig": 10,
   "why": "role+outcome",
   "v": 2,
+  "iso": "IDN",
+  "country": "Indonesia",
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "subs": "South-Eastern Asia",
   "ll": [
    -10.51,
    121.84
   ],
   "place": "Sabu Raijua, Indonesia",
-  "lvl": "region",
-  "iso": "IDN",
-  "country": "Indonesia",
-  "region": "Asia",
-  "subregion": "South-Eastern Asia",
-  "subs": "South-Eastern Asia"
+  "lvl": "region"
  },
  {
   "title": "Korupsi Modal Usaha Pabrik Rumput Laut, Mantan Bupati Sabu Raijua NTT Ditahan",
@@ -4543,17 +4549,17 @@
   "sig": 15,
   "why": "capture",
   "v": 2,
+  "iso": "IDN",
+  "country": "Indonesia",
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "subs": "South-Eastern Asia",
   "ll": [
    -10.51,
    121.84
   ],
   "place": "Sabu Raijua, Indonesia",
-  "lvl": "region",
-  "iso": "IDN",
-  "country": "Indonesia",
-  "region": "Asia",
-  "subregion": "South-Eastern Asia",
-  "subs": "South-Eastern Asia"
+  "lvl": "region"
  },
  {
   "title": "Eks Bupati Sabu Raijua NTT Tersangka Kasus Korupsi Modal Usaha Rumput Laut",
@@ -4565,17 +4571,17 @@
   "sig": 15,
   "why": "capture",
   "v": 2,
+  "iso": "IDN",
+  "country": "Indonesia",
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "subs": "South-Eastern Asia",
   "ll": [
    -10.51,
    121.84
   ],
   "place": "Sabu Raijua, Indonesia",
-  "lvl": "region",
-  "iso": "IDN",
-  "country": "Indonesia",
-  "region": "Asia",
-  "subregion": "South-Eastern Asia",
-  "subs": "South-Eastern Asia"
+  "lvl": "region"
  },
  {
   "title": "Mantan Plt Bupati Sabu ditetapkan sebagai tersangka korupsi",
@@ -4587,17 +4593,17 @@
   "sig": 15,
   "why": "capture",
   "v": 2,
+  "iso": "IDN",
+  "country": "Indonesia",
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "subs": "South-Eastern Asia",
   "ll": [
    -1.002,
    114.104
   ],
   "place": "Indonesia",
-  "lvl": "edition",
-  "iso": "IDN",
-  "country": "Indonesia",
-  "region": "Asia",
-  "subregion": "South-Eastern Asia",
-  "subs": "South-Eastern Asia"
+  "lvl": "edition"
  },
  {
   "title": "Mantan Bupati Sabu Raijua Jadi Tersangka Korupsi Rumput Laut",
@@ -4609,17 +4615,17 @@
   "sig": 15,
   "why": "capture",
   "v": 2,
+  "iso": "IDN",
+  "country": "Indonesia",
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "subs": "South-Eastern Asia",
   "ll": [
    -10.51,
    121.84
   ],
   "place": "Sabu Raijua, Indonesia",
-  "lvl": "region",
-  "iso": "IDN",
-  "country": "Indonesia",
-  "region": "Asia",
-  "subregion": "South-Eastern Asia",
-  "subs": "South-Eastern Asia"
+  "lvl": "region"
  },
  {
   "title": "Mantan Plt Bupati Sabu Raijua Ditahan Terkait Dugaan Korupsi Senilai Rp3,88 Miliar",
@@ -4631,17 +4637,17 @@
   "sig": 15,
   "why": "capture",
   "v": 2,
+  "iso": "IDN",
+  "country": "Indonesia",
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "subs": "South-Eastern Asia",
   "ll": [
    -10.51,
    121.84
   ],
   "place": "Sabu Raijua, Indonesia",
-  "lvl": "region",
-  "iso": "IDN",
-  "country": "Indonesia",
-  "region": "Asia",
-  "subregion": "South-Eastern Asia",
-  "subs": "South-Eastern Asia"
+  "lvl": "region"
  },
  {
   "title": "Bank sentral Brasil menghadapi kecaman atas pernyataan pencucian uang terkait stablecoin",
@@ -4653,17 +4659,17 @@
   "sig": 14,
   "why": "capture",
   "v": 2,
+  "iso": "BRA",
+  "country": "Brazil",
+  "region": "Americas",
+  "subregion": "South America",
+  "subs": "South America",
   "ll": [
    -12.558,
    -49.045
   ],
   "place": "Brazil",
-  "lvl": "country",
-  "iso": "BRA",
-  "country": "Brazil",
-  "region": "Americas",
-  "subregion": "South America",
-  "subs": "South America"
+  "lvl": "country"
  },
  {
   "title": "RCMP casino money laundering probe uncovered alleged ‘terrorist financing’ links",
@@ -4675,17 +4681,17 @@
   "sig": 12,
   "why": "capture",
   "v": 2,
+  "iso": "CAN",
+  "country": "Canada",
+  "region": "Americas",
+  "subregion": "North America",
+  "subs": "North America",
   "ll": [
    58.831,
    -119.002
   ],
   "place": "Canada",
-  "lvl": "country",
-  "iso": "CAN",
-  "country": "Canada",
-  "region": "Americas",
-  "subregion": "North America",
-  "subs": "North America"
+  "lvl": "country"
  },
  {
   "title": "Servando Caíño, de la Fiscalía Antidroga: «La corrupción del narcotráfico nos preocupa, pero no es sistémica»",
@@ -4697,17 +4703,17 @@
   "sig": 14,
   "why": "capture",
   "v": 2,
+  "iso": "COL",
+  "country": "Colombia",
+  "region": "Americas",
+  "subregion": "South America",
+  "subs": "South America",
   "ll": [
    3.448,
    -73.342
   ],
   "place": "Colombia",
-  "lvl": "edition",
-  "iso": "COL",
-  "country": "Colombia",
-  "region": "Americas",
-  "subregion": "South America",
-  "subs": "South America"
+  "lvl": "edition"
  },
  {
   "title": "La empresa 911 Society, vinculada a cuñada de Navila Dieb, conecta los casos La Reina y Laberinto por presunto lavado de activos",
@@ -4719,17 +4725,17 @@
   "sig": 12,
   "why": "capture",
   "v": 2,
+  "iso": "MEX",
+  "country": "Mexico",
+  "region": "Americas",
+  "subregion": "Central America",
+  "subs": "Central America",
   "ll": [
    23.512,
    -101.833
   ],
   "place": "Mexico",
-  "lvl": "edition",
-  "iso": "MEX",
-  "country": "Mexico",
-  "region": "Americas",
-  "subregion": "Central America",
-  "subs": "Central America"
+  "lvl": "edition"
  },
  {
   "title": "US Prosecutors Ask Judge to Allow Bribery Evidence in South American Drug Trafficking Case",
@@ -4741,17 +4747,17 @@
   "sig": 20,
   "why": "capture",
   "v": 2,
+  "iso": "USA",
+  "country": "United States",
+  "region": "Americas",
+  "subregion": "North America",
+  "subs": "North America",
   "ll": [
    39.168,
    -98.442
   ],
   "place": "United States",
-  "lvl": "country",
-  "iso": "USA",
-  "country": "United States",
-  "region": "Americas",
-  "subregion": "North America",
-  "subs": "North America"
+  "lvl": "country"
  },
  {
   "title": "BI dan bank sentral Filipina perdalam kerja sama, mencakup cegah pencucian uang",
@@ -4763,17 +4769,17 @@
   "sig": 14,
   "why": "capture",
   "v": 2,
+  "iso": "PHL",
+  "country": "Philippines",
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "subs": "South-Eastern Asia",
   "ll": [
    16.915,
    121.384
   ],
   "place": "Philippines",
-  "lvl": "country",
-  "iso": "PHL",
-  "country": "Philippines",
-  "region": "Asia",
-  "subregion": "South-Eastern Asia",
-  "subs": "South-Eastern Asia"
+  "lvl": "country"
  },
  {
   "title": "MP logra penas de prisión y multa millonaria por lavado de activos contra dos integrantes de organización delictiva de la zona occidental",
@@ -4785,17 +4791,17 @@
   "sig": 19,
   "why": "capture",
   "v": 2,
+  "iso": "MEX",
+  "country": "Mexico",
+  "region": "Americas",
+  "subregion": "Central America",
+  "subs": "Central America",
   "ll": [
    23.512,
    -101.833
   ],
   "place": "Mexico",
-  "lvl": "edition",
-  "iso": "MEX",
-  "country": "Mexico",
-  "region": "Americas",
-  "subregion": "Central America",
-  "subs": "Central America"
+  "lvl": "edition"
  },
  {
   "title": "\"Processo Radici\": incontro pubblico sull'infiltrazione della 'ndrangheta nel territorio",
@@ -4807,17 +4813,17 @@
   "sig": 12,
   "why": "capture",
   "v": 2,
+  "iso": "ITA",
+  "country": "Italy",
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "subs": "Southern Europe",
   "ll": [
    45.104,
    10.705
   ],
   "place": "Italy",
-  "lvl": "country",
-  "iso": "ITA",
-  "country": "Italy",
-  "region": "Europe",
-  "subregion": "Southern Europe",
-  "subs": "Southern Europe"
+  "lvl": "country"
  },
  {
   "title": "MMAG Holdings says bank accounts freed from Anti-Money Laundering Act restrictions",
@@ -4829,17 +4835,17 @@
   "sig": 14,
   "why": "capture",
   "v": 2,
+  "iso": "NZL",
+  "country": "New Zealand",
+  "region": "Oceania",
+  "subregion": "Australia and New Zealand",
+  "subs": "Australia and New Zealand",
   "ll": [
    -45.286,
    169.191
   ],
   "place": "New Zealand",
-  "lvl": "edition",
-  "iso": "NZL",
-  "country": "New Zealand",
-  "region": "Oceania",
-  "subregion": "Australia and New Zealand",
-  "subs": "Australia and New Zealand"
+  "lvl": "edition"
  },
  {
   "title": "Ecuador refuerza controles de billetes de 50 y 100 dólares para prevenir lavado de activos",
@@ -4851,17 +4857,17 @@
   "sig": 14,
   "why": "capture",
   "v": 2,
+  "iso": "ECU",
+  "country": "Ecuador",
+  "region": "Americas",
+  "subregion": "South America",
+  "subs": "South America",
   "ll": [
    -1.163,
    -78.308
   ],
   "place": "Ecuador",
-  "lvl": "country",
-  "iso": "ECU",
-  "country": "Ecuador",
-  "region": "Americas",
-  "subregion": "South America",
-  "subs": "South America"
+  "lvl": "country"
  },
  {
   "title": "UIF congela cuentas de juez mexicano detenido en Colombia por presuntos sobornos del narcotráfico",
@@ -4873,17 +4879,17 @@
   "sig": 15,
   "why": "capture",
   "v": 2,
+  "iso": "COL",
+  "country": "Colombia",
+  "region": "Americas",
+  "subregion": "South America",
+  "subs": "South America",
   "ll": [
    3.448,
    -73.342
   ],
   "place": "Colombia",
-  "lvl": "country",
-  "iso": "COL",
-  "country": "Colombia",
-  "region": "Americas",
-  "subregion": "South America",
-  "subs": "South America"
+  "lvl": "country"
  },
  {
   "title": "UIF bloquea cuentas de juez detenido en Colombia por presuntos sobornos ligados al narcotráfico",
@@ -4895,17 +4901,17 @@
   "sig": 15,
   "why": "capture",
   "v": 2,
+  "iso": "COL",
+  "country": "Colombia",
+  "region": "Americas",
+  "subregion": "South America",
+  "subs": "South America",
   "ll": [
    3.448,
    -73.342
   ],
   "place": "Colombia",
-  "lvl": "country",
-  "iso": "COL",
-  "country": "Colombia",
-  "region": "Americas",
-  "subregion": "South America",
-  "subs": "South America"
+  "lvl": "country"
  },
  {
   "title": "Fiscal de EEUU: cargos contra nacionales de Ecuador buscan desmantelar la corrupción y narcotráfico",
@@ -4917,17 +4923,17 @@
   "sig": 13,
   "why": "capture",
   "v": 2,
+  "iso": "USA",
+  "country": "United States",
+  "region": "Americas",
+  "subregion": "North America",
+  "subs": "North America",
   "ll": [
    39.168,
    -98.442
   ],
   "place": "United States",
-  "lvl": "country",
-  "iso": "USA",
-  "country": "United States",
-  "region": "Americas",
-  "subregion": "North America",
-  "subs": "North America"
+  "lvl": "country"
  },
  {
   "title": "FICCO/SP prende servidores investigados por corrupção e tráfico de drogas — Polícia Federal",
@@ -4939,17 +4945,17 @@
   "sig": 12,
   "why": "capture",
   "v": 2,
+  "iso": "BRA",
+  "country": "Brazil",
+  "region": "Americas",
+  "subregion": "South America",
+  "subs": "South America",
   "ll": [
    -22.19,
    -48.79
   ],
   "place": "São Paulo state, Brazil",
-  "lvl": "region",
-  "iso": "BRA",
-  "country": "Brazil",
-  "region": "Americas",
-  "subregion": "South America",
-  "subs": "South America"
+  "lvl": "region"
  },
  {
   "title": "Multa de 20,7 M al banco Nordea por vulnerar las leyes contra el blanqueo de capitales",
@@ -4961,17 +4967,17 @@
   "sig": 18,
   "why": "capture",
   "v": 2,
+  "iso": "MEX",
+  "country": "Mexico",
+  "region": "Americas",
+  "subregion": "Central America",
+  "subs": "Central America",
   "ll": [
    23.512,
    -101.833
   ],
   "place": "Mexico",
-  "lvl": "edition",
-  "iso": "MEX",
-  "country": "Mexico",
-  "region": "Americas",
-  "subregion": "Central America",
-  "subs": "Central America"
+  "lvl": "edition"
  },
  {
   "title": "¿Tu empresa debe prevenir el lavado de activos? Estas son obligaciones que debes revisar",
@@ -4983,17 +4989,17 @@
   "sig": 12,
   "why": "capture",
   "v": 2,
+  "iso": "MEX",
+  "country": "Mexico",
+  "region": "Americas",
+  "subregion": "Central America",
+  "subs": "Central America",
   "ll": [
    23.512,
    -101.833
   ],
   "place": "Mexico",
-  "lvl": "edition",
-  "iso": "MEX",
-  "country": "Mexico",
-  "region": "Americas",
-  "subregion": "Central America",
-  "subs": "Central America"
+  "lvl": "edition"
  },
  {
   "title": "Генералу СБУ Дуці не пред'явлено хабарництва та «кришування» наркоторгівлі, – адвокат",
@@ -5005,16 +5011,16 @@
   "sig": 15,
   "why": "capture",
   "v": 2,
+  "iso": "UKR",
+  "country": "Ukraine",
+  "region": "Europe",
+  "subregion": "Eastern Europe",
+  "subs": "Eastern Europe",
   "ll": [
    49.497,
    32.395
   ],
   "place": "Ukraine",
-  "lvl": "country",
-  "iso": "UKR",
-  "country": "Ukraine",
-  "region": "Europe",
-  "subregion": "Eastern Europe",
-  "subs": "Eastern Europe"
+  "lvl": "country"
  }
 ]
