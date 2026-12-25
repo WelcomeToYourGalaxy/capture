@@ -44,26 +44,48 @@
   "subs": "South America"
  },
  {
-  "title": "EFCC quizzes Senator Natasha Akpoti-Uduaghan for alleged money laundering",
-  "link": "https://www.premiumtimesng.com/news/top-news/934587-efcc-quizzes-senator-natasha-akpoti-uduaghan-for-alleged-money-laundering.html",
-  "date": "2026-12-24T17:49:16Z",
-  "source": "Premium Times",
-  "snippet": "Mrs Akpoti-Uduaghan, a lawyer and politician serving as the Senator for Kogi Central Senatorial District, is a member of the Peoples Democratic Party (PDP). The post EFCC quizzes Senator Natasha Akpoti-Uduaghan for alleged money laundering ",
+  "title": "Admitted fentanyl dealer sentenced to 7 years in prison, U.S. Attorney of Oregon says",
+  "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOVVZZWdVNGMwLTFBdXB4cnJialdyTEw3Q3JDeWllQjVuVzZoem9KbFV5NHRpOFRGSGtmUVVBUURhMEcweVFVbE1iU01KQ0FWZ1kwTUR1UHFiYlFhSlBmbm5iaVJsOXhieGpxWVdQenhXdGcyQ0dlbThxaXBycm5wY00wQWVuTUFmVVZpeUVMZjFXNHNyZGFRZENOUENvT2pXbk5wU2xJZ3g2cWtJMDlaeVgxY25zUkRxX2VsaGlvcmRhWURkeGdhNW05dk8tczdXUFJEbzhzUQ?oc=5",
+  "date": "2026-12-24T17:42:47Z",
+  "source": "KATU",
+  "snippet": "Admitted fentanyl dealer sentenced to 7 years in prison, U.S. Attorney of Oregon says KATU",
   "lang": "en",
-  "sig": 15,
-  "why": "capture",
+  "sig": 8,
+  "why": "role+outcome",
   "v": 2,
   "ll": [
-   8.889,
-   6.979
+   43.9,
+   -120.6
   ],
-  "place": "Nigeria",
-  "lvl": "country",
-  "iso": "NGA",
-  "country": "Nigeria",
-  "region": "Africa",
-  "subregion": "Western Africa",
-  "subs": "Western Africa"
+  "place": "Oregon, United States",
+  "lvl": "region",
+  "iso": "USA",
+  "country": "United States",
+  "region": "Americas",
+  "subregion": "North America",
+  "subs": "North America"
+ },
+ {
+  "title": "Un ex presidente comunal y un policía santafesino, entre los detenidos por el secuestro de casi 900 kilos de cocaína",
+  "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSFY5eUs2dzk3VUFrT21sZ2Q2N0tpTy1QWE9kMW5saFdCb183MzJ3VTV4Rm5nazFYQXlMZWxab2I3QkJYNzRoMU1FTXl0RzN0cTFnNG1Yb3Rod1h2R2NUUjd6V2QwWGV2T1pMa2hxZWgydEFENXpsNUpjSURKYTV4Q2RLblVNV01VMnc5dVpham5SNXRSOE5FYmFaS1g2dUxSTDB2dm5zMFN5SWN4c0pTSXczOXZkVVFIYXpjRnpZcGpWUjkwZlc3T0t3TjdLMTFNamhoQ2M1TGp1R1XSAeABQVVfeXFMUEVZTU1rR0lsdk1teEVYbmNfa082X1E3anVkN0tTZkZEUkhQLS1VX3JBOUdWOHhBaGVoV1Y2Yk9OMkJ4WDB1R2dMc1JGNVI1VTlIMjRIdGRuX2lPTVduTXJ1SzZGeU84SnlsM1RTQ1ZFTC1feDREX0ZKQzlmUkRZcGFlS09NNUFxdUVoNTN5MXU1bFM5NFROOWNOVDRvMzFpQUh1VlJpVi1XT0dxaC1QdkZUYmF1OXpfVGR5YmJaa0MwN2VZQlVBamp2QlNHa3VsemFaVlFJVU5abHk2Z0pNazY?oc=5",
+  "date": "2026-12-24T13:31:58Z",
+  "source": "El Ciudadano",
+  "snippet": "Un ex presidente comunal y un policía santafesino, entre los detenidos por el secuestro de casi 900 kilos de cocaína El Ciudadano",
+  "lang": "es",
+  "sig": 10,
+  "why": "role+outcome",
+  "v": 2,
+  "ll": [
+   23.512,
+   -101.833
+  ],
+  "place": "Mexico",
+  "lvl": "edition",
+  "iso": "MEX",
+  "country": "Mexico",
+  "region": "Americas",
+  "subregion": "Central America",
+  "subs": "Central America"
  },
  {
   "title": "Polícia Militar prende homem de 61 anos por tráfico de drogas e corrupção de menor em Aurora",
@@ -98,33 +120,11 @@
   "why": "capture",
   "v": 2,
   "ll": [
-   -23.189,
-   132.61
+   3.183,
+   101.683
   ],
-  "place": "Australia",
-  "lvl": "edition",
-  "iso": "AUS",
-  "country": "Australia",
-  "region": "Oceania",
-  "subregion": "Australia and New Zealand",
-  "subs": "Australia and New Zealand"
- },
- {
-  "title": "MAS fines six cross-border remittance firms S$1.32 million for anti-money laundering breaches",
-  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPdy1fQ0lqR2FoZWh5SF81MXNmQ1Z1SU9RTUVGc2dnQXRXYVdVQ2t1dU1GcUNyaDNzMklCMWw5Yi1IOTVqOGRTNlZURFhwQzR6NG02RGVXSGF3NUNjSjF1bGNWbEZXbmthbTJwbDVWMnVYbE1rUkxWXzd5Yk0wOEpxZVhMOTQ5eGdaczQyVTRqb3RJek1zT25zd2JINXkxcUhsZDExUGc5eUl4UUNsX0ROY3pWYWduWVZmZktUYW1pRE14TE4zSkplUlBvWkQ4bmhM?oc=5",
-  "date": "2026-12-24T02:41:08Z",
-  "source": "联合早报",
-  "snippet": "MAS fines six cross-border remittance firms S$1.32 million for anti-money laundering breaches 联合早报",
-  "lang": "en",
-  "sig": 12,
-  "why": "capture",
-  "v": 2,
-  "ll": [
-   3.014,
-   114.1
-  ],
-  "place": "Malaysia",
-  "lvl": "edition",
+  "place": "Sentul, Malaysia",
+  "lvl": "town",
   "iso": "MYS",
   "country": "Malaysia",
   "region": "Asia",
@@ -243,10 +243,10 @@
  },
  {
   "title": "Former Alabama prison officer accused of hiding fentanyl inside body, having relationship with inmate",
-  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSWVwSWZaRjIweUFYX2VEdGxaMHlER3RLVDE3ekJNRDV2WS1UQmdIeTZrazBKMmUtaXpEQXJUOTBCeTNrRV9XLWRsdVhBM1RJVlNIMGpnZ0lBVk5wUlJwVWwtLUdHYXVmUFppbGNtSjlsR1hSZVY0Q3dTcFFETGdCaGgyWmlENjJmU1RSWEF6YVBSeF9FVE5TZ2xxdlM3cUVGRjN3RW95ekZIeWRmd3pEVUVmQm1BOEFnd3BpMw?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONnhlSmw2ZGVXNWxyUjlGck9kRlNBcEpsNzJfeS1TYlZqN1k4eV9nRTFMT3p3dTA2Mnp4R1B5TEk5SGFkYnFBZFd4ZDBQR2pOOEN0bEl3ZE5hZ01tTlRHT05IVmpfXzl0T2FtMHdxRXFxbkpLY3MwcHJ2cUk2VkV1dXZMXy1JdmdWbXZxVWxRTmRxT1RqTHhNWjRNNkxEYlFkeUFXdjlod2RIWGEtTzNqMHVzNXg3Zw?oc=5",
   "date": "2026-12-23T17:55:00Z",
-  "source": "Live 5 News",
-  "snippet": "Former Alabama prison officer accused of hiding fentanyl inside body, having relationship with inmate Live 5 News",
+  "source": "KBTX News 3",
+  "snippet": "Former Alabama prison officer accused of hiding fentanyl inside body, having relationship with inmate KBTX News 3",
   "lang": "en",
   "sig": 8,
   "why": "role+outcome",
@@ -572,11 +572,11 @@
   "subs": "South America"
  },
  {
-  "title": "Polícia Civil e MP fazem tráfico de drogas e lavagem de dinheiro em SP",
-  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNE5Yakc1ZENuXzMtd05xZmJiM18yVGVJWDB0YWJPRmQyTlNHZHJFSFgwcUZrYXR2eHBBd2NVbkI0cjhDWG9SLWxXeWt6MUVQM0kyeDRRMzJydkRpRl9QNjNVNXlyUTFtWk5JektScjAwcUJMZm1sQlZVcGxrWXk0S2VxZGNNVEJMTUl5YzQ5Ykt5alljb2tueUpacFdHdTY5OGRsN19IbnhlYzZJMHdRTTVwU1RzQQ?oc=5",
-  "date": "2026-12-22T11:45:00Z",
-  "source": "BOM DIA SOROCABA",
-  "snippet": "Polícia Civil e MP fazem tráfico de drogas e lavagem de dinheiro em SP BOM DIA SOROCABA",
+  "title": "Polícia Civil e MP fazem operação contra o tráfico de drogas e lavagem de dinheiro em SP",
+  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMkpXbWplenlYNFRscUpvZldJRFpDNzNLQ3ZfTzJid1pyc1NhZ2tjRWFrdDlCQXp3WjlZTDJwbnByam1HbzRnQ05fWFJ4WXItLUxYVmo3UGNHekhuNkVuYnYtbVhIUGIwYlpXUHZmeUowQmtHT00ydmk0RGdVNjFQTk5BUXNIaVh5OVRWdk1jWXBmUG9KUll5YkRUalQ1dmY3TXR4Rzk1VFdmWkNXSHl4Vlh5Rm5SYTlqbjFYMnVuQTJnSDJqd1E?oc=5",
+  "date": "2026-12-22T11:30:26Z",
+  "source": "agenciasp.sp.gov.br",
+  "snippet": "Polícia Civil e MP fazem operação contra o tráfico de drogas e lavagem de dinheiro em SP agenciasp.sp.gov.br",
   "lang": "pt",
   "sig": 15,
   "why": "capture",
@@ -680,6 +680,28 @@
   "region": "Asia",
   "subregion": "South-Eastern Asia",
   "subs": "South-Eastern Asia"
+ },
+ {
+  "title": "Harbor police officer arrested, accused of dealing fentanyl, cocaine and more in Slidell",
+  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPcTB4cFdTNzlvZGFZU1pqd1Z4ejJRMmlIa2JMS1FPN1FPV25aRXZGcGxDUXNROE5kYW11el9hRWVlWS1OeWF6cnlBZERIWm43NGVRRWxEVXBQaU92Q080QkRVeG94STBDYUV0WXBNUGFwWWRIMGxzSjU0RGZKUDNXMUxhWm02TWRic0I1dEtuWGt6QVI3Wjhhd3JSWU92SDJ6MHpibHpSenlZWW1SemFDNnhVakFyUHpGMVJjN2NGeGpVQm9xazlmdkpfRdIB0AFBVV95cUxQclZkUGNMcGlWY3JhM09tN0ZObUNyVVRxSTNYU0dLdlF4SHFzcEFnZ2tiMkhFMllpN2swUUZ5ZkdTTkNvSWZNQjMweHpSVFBKREpIZWxfZTZpeUhlcFptSGxMMHl6S3UzajdObmJPWTd5MGpvemFMbzdyNndVRlpHclFUMTFybUpUVUdnMmtPaWJZdVZZQ2w5VUtaZWotblJuWGJsZ3A3YlFDRlh4elUtRXVSMEVJSVR1YTByMGVIcnF1R2ZXaXYyaDVSSlBiQVhY?oc=5",
+  "date": "2026-12-22T04:09:00Z",
+  "source": "NOLA.com",
+  "snippet": "Harbor police officer arrested, accused of dealing fentanyl, cocaine and more in Slidell NOLA.com",
+  "lang": "en",
+  "sig": 11,
+  "why": "role+outcome",
+  "v": 2,
+  "ll": [
+   30.275,
+   -89.781
+  ],
+  "place": "Slidell, United States",
+  "lvl": "town",
+  "iso": "USA",
+  "country": "United States",
+  "region": "Americas",
+  "subregion": "North America",
+  "subs": "North America"
  },
  {
   "title": "Gobernadores bajo la lupa: corrupción, narcotráfico y choques con el gobierno que marcaron el 2026",
@@ -856,6 +878,22 @@
   "region": "Americas",
   "subregion": "South America",
   "subs": "South America"
+ },
+ {
+  "title": "The Port cocaine plot (II): the corrupt network of the pier masters",
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTDJtQmNGSjgwdzNxUnJGdlgyYlE5cnd4UFRGeUpFZXJQQzYzZGx0MTdxWkN5WExRRElINzRCeDU5aGRWTWx5OGRHUk4wTWExODllZ1J3Nml2SlNiNFY5S1hHV2RVQTZlZUp2VldaQTdNN1JZWmkyWGJYVV83RXlrNTZlTGZJS1VlWVVzNTlHTVZRVFlpMk94NG9tbldyMFFPd2VKazc4VzY4Z1VUVnJzQVhQWDV0dFJ6ZGZ3NXpGRQ?oc=5",
+  "date": "2026-12-19T07:08:14Z",
+  "source": "Diari ARA",
+  "snippet": "The Port cocaine plot (II): the corrupt network of the pier masters Diari ARA",
+  "lang": "en",
+  "sig": 14,
+  "why": "capture",
+  "v": 2,
+  "iso": "",
+  "country": "",
+  "region": "",
+  "subregion": "",
+  "subs": ""
  },
  {
   "title": "Caso lavado de activos: empresa vinculada a alias ‘V’ cobra USD 1,4 millones al IESS por contrato de 2020",
@@ -1094,6 +1132,28 @@
   "subs": "South-Eastern Asia"
  },
  {
+  "title": "Al descubierto una década de corrupción laboral y narcotráfico enquistada en el Puerto de Valencia",
+  "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNb0NRbFpxZ0ZMSml0NUhWaUhhdE9rNWc3dG43Q2s0aVRMVGc0Sk9lUklYalF1UWVWeEJkVEVWR2tvV1JNZUpRMGZiWTItUEhXOVp6TVNkdFNOaU4wOU1ORFJhb2JwbmdqRjhxdGZLTUFYUjA1VFdZY01oZ1hBMUt1MHZ3b05DazM4RDIyVWx3YXNrcFRKYnVqT3RpcUJRS2dFczFjcXY0Q0dvTlJnRUJ6X1dCa1VvSXY1WEJJVE03T2VUTkhpSVFzUW9JN0ZrZDRkTUJta1JDa2hPYmh5Zk9fVHJWOVoyQdIB6wFBVV95cUxQMl9sZmRRWjNwT0NGbTJSNG9XdXloQ3BJYTRhay1OUEZ0czcwNWwzMmFFOXNGN3pidTJUUUFqcjRrRU5hS1BMQWdrNmlfT1VQT0traFdueVNJdG40NWNRSHFXeGhNODA3UzhOdlM3WE42UFZON0NiS3FGYTRsSVQ2a0w2SGxrc0ZNeTJOblJrWURxajNXQlRpbE15TUtsUnNDc0tRSmZYLWZDd0lCZG55cWpWX3M2Y2YwbW9Ydk9fb3lCYjI3Z3lyTW10cHNtYUNPckY5OVVWT2tCbnQ2V2hLbERyQWlDWnFQNGZj?oc=5",
+  "date": "2026-12-16T08:00:00Z",
+  "source": "El Debate",
+  "snippet": "Al descubierto una década de corrupción laboral y narcotráfico enquistada en el Puerto de Valencia El Debate",
+  "lang": "es",
+  "sig": 14,
+  "why": "capture",
+  "v": 2,
+  "ll": [
+   39.44,
+   -0.32
+  ],
+  "place": "Port of Valencia, Spain",
+  "lvl": "region",
+  "iso": "ESP",
+  "country": "Spain",
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "subs": "Southern Europe"
+ },
+ {
   "title": "MPMG deflagra 6ª fase da Operação Celular Zero contra o crime organizado e a corrupção policial em Uberlândia",
   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOeFBmUEk3WmNxRFBrY0RRaDNUM3JvV09fTGVtSm5xNzRiVk1NZThDcW5ucS11MmFRZjRmTEZrVGlRWVNtRld5ZHd3VzBSN3hMQllhWXZhTlo2cmdwTUliLXNKUmZkUkFLeFZlVnBSOXpKblYxa1N1R2YwYUItajdULXU4WWx0b09hbG9lSXVnOTVVSU9DcXZKNXlqWmQ4cmRVNDJuYkZzTW9VUE1mNlZPOVVxZThnNXdQazNDcmFod0s1eTFsMFJxQWs2TE0xYzJNejNId1BqdzdNZFhqVnl0STYtai1rSUdPMWVERl95UW5Ca1NvREpudnBqeVgyX3BsNnI3NA?oc=5",
   "date": "2026-12-16T08:00:00Z",
@@ -1116,6 +1176,28 @@
   "subs": "South America"
  },
  {
+  "title": "Policial penal pede ajuda a líder de facção preso após ser ameaçada pelo ex",
+  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSUlJVm9DbW9zSFRjaVBBR0pIejVsZjE3anEwcS1nNUV3YUhvNTF2MUR0emp3TC1VUjA2enFUQWVpa0tZVHZCWGNvUmJMS0QtR1FOQkZvdXN3VVlkT2czRUx3R0twdDhleVB3TUpJb0NDOUI2YkhkQ0xueUJjd0MwZWk5Vy1lN2R4S0tIcnAyQWw1MkdtU0ROV0I1ZVpCb2QwOGhpMmc5Q29RaEF3b2tZRG5iVEFIX2c1ZnQtM2NqZ0oxUG1pUGc?oc=5",
+  "date": "2026-12-16T08:00:00Z",
+  "source": "Metrópoles",
+  "snippet": "Policial penal pede ajuda a líder de facção preso após ser ameaçada pelo ex Metrópoles",
+  "lang": "pt",
+  "sig": 8,
+  "why": "role+outcome",
+  "v": 2,
+  "ll": [
+   40.694,
+   -7.686
+  ],
+  "place": "Portugal",
+  "lvl": "edition",
+  "iso": "PRT",
+  "country": "Portugal",
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "subs": "Southern Europe"
+ },
+ {
   "title": "Nationale Bank ziet ernstige tekortkomingen bij Worldline in strijd tegen witwassen",
   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPcVBOeF9hUmROT1RxS1JMOVVMWTZTZ1llb05RcEtVYnl5dFJUQnRNX0JnLVZzSlJHZWZxdVVNNnNGaFpMeXczbVJzZEtDU0JEU3ZkRVVYbHZGd0NQSTJWVHRiXzdza3E3ZDh4bG9icGNOb0JRY3BmWUQ5QnJ4Mm51dDJtcUVzbnVTN2lEeEdER0prOFQ4c3lkcjNXOHYxVU9MbnlfN3E2SFV1TTNDOS1NbXRpbERpWU8wN3M4Y01uWnVobGF5ME1pOUtXTQ?oc=5",
   "date": "2026-12-16T08:00:00Z",
@@ -1136,50 +1218,6 @@
   "region": "Europe",
   "subregion": "Western Europe",
   "subs": "Western Europe"
- },
- {
-  "title": "Al descubierto una década de corrupción laboral y narcotráfico enquistada en el Puerto de Valencia",
-  "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNb0NRbFpxZ0ZMSml0NUhWaUhhdE9rNWc3dG43Q2s0aVRMVGc0Sk9lUklYalF1UWVWeEJkVEVWR2tvV1JNZUpRMGZiWTItUEhXOVp6TVNkdFNOaU4wOU1ORFJhb2JwbmdqRjhxdGZLTUFYUjA1VFdZY01oZ1hBMUt1MHZ3b05DazM4RDIyVWx3YXNrcFRKYnVqT3RpcUJRS2dFczFjcXY0Q0dvTlJnRUJ6X1dCa1VvSXY1WEJJVE03T2VUTkhpSVFzUW9JN0ZrZDRkTUJta1JDa2hPYmh5Zk9fVHJWOVoyQdIB6wFBVV95cUxQMl9sZmRRWjNwT0NGbTJSNG9XdXloQ3BJYTRhay1OUEZ0czcwNWwzMmFFOXNGN3pidTJUUUFqcjRrRU5hS1BMQWdrNmlfT1VQT0traFdueVNJdG40NWNRSHFXeGhNODA3UzhOdlM3WE42UFZON0NiS3FGYTRsSVQ2a0w2SGxrc0ZNeTJOblJrWURxajNXQlRpbE15TUtsUnNDc0tRSmZYLWZDd0lCZG55cWpWX3M2Y2YwbW9Ydk9fb3lCYjI3Z3lyTW10cHNtYUNPckY5OVVWT2tCbnQ2V2hLbERyQWlDWnFQNGZj?oc=5",
-  "date": "2026-12-16T03:00:00Z",
-  "source": "El Debate",
-  "snippet": "Al descubierto una década de corrupción laboral y narcotráfico enquistada en el Puerto de Valencia El Debate",
-  "lang": "es",
-  "sig": 14,
-  "why": "capture",
-  "v": 2,
-  "ll": [
-   39.44,
-   -0.32
-  ],
-  "place": "Port of Valencia, Spain",
-  "lvl": "region",
-  "iso": "ESP",
-  "country": "Spain",
-  "region": "Europe",
-  "subregion": "Southern Europe",
-  "subs": "Southern Europe"
- },
- {
-  "title": "Traspaso de Gendarmería al Ministerio de Seguridad: los desafíos ante corrupción y crimen organizado",
-  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNEpQYURKNk9kVXZQQTRsVm1obllEZUVrSkFpUUNFclRBMzVwcjRRcTVxakZ4VE9BNk0xRU5pNHJ3anR5N2gtYmY2TUlGR2xZd3Utdk91bTNsNlNJeVNxMmhVZWhpUld0cXRzb0RJb0R1VHdRX2VIWFVIUlZnU2d5TWd2S0ZScFlyTmpVM0tFRDl4REtPdnNoNVdtdW8zNzBPWTdaeWliSXBScGNPdmJvN29KR1d2V2VR?oc=5",
-  "date": "2026-12-15T17:35:11Z",
-  "source": "Teletrece",
-  "snippet": "Traspaso de Gendarmería al Ministerio de Seguridad: los desafíos ante corrupción y crimen organizado Teletrece",
-  "lang": "es",
-  "sig": 15,
-  "why": "capture",
-  "v": 2,
-  "ll": [
-   -23.331,
-   -69.227
-  ],
-  "place": "Chile",
-  "lvl": "edition",
-  "iso": "CHL",
-  "country": "Chile",
-  "region": "Americas",
-  "subregion": "South America",
-  "subs": "South America"
  },
  {
   "title": "41 Polisi di Kaltim Terlibat Kasus Narkoba, 13 Divonis Pecat",
@@ -1224,6 +1262,28 @@
   "region": "Asia",
   "subregion": "South-Eastern Asia",
   "subs": "South-Eastern Asia"
+ },
+ {
+  "title": "Traspaso de Gendarmería al Ministerio de Seguridad: los desafíos ante corrupción y crimen organizado",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNEpQYURKNk9kVXZQQTRsVm1obllEZUVrSkFpUUNFclRBMzVwcjRRcTVxakZ4VE9BNk0xRU5pNHJ3anR5N2gtYmY2TUlGR2xZd3Utdk91bTNsNlNJeVNxMmhVZWhpUld0cXRzb0RJb0R1VHdRX2VIWFVIUlZnU2d5TWd2S0ZScFlyTmpVM0tFRDl4REtPdnNoNVdtdW8zNzBPWTdaeWliSXBScGNPdmJvN29KR1d2V2VR?oc=5",
+  "date": "2026-12-15T08:00:00Z",
+  "source": "Teletrece",
+  "snippet": "Traspaso de Gendarmería al Ministerio de Seguridad: los desafíos ante corrupción y crimen organizado Teletrece",
+  "lang": "es",
+  "sig": 15,
+  "why": "capture",
+  "v": 2,
+  "ll": [
+   -23.331,
+   -69.227
+  ],
+  "place": "Chile",
+  "lvl": "edition",
+  "iso": "CHL",
+  "country": "Chile",
+  "region": "Americas",
+  "subregion": "South America",
+  "subs": "South America"
  },
  {
   "title": "Adly Fairuz Jadi Makelar Kasus Kartel Narkoba \"Bad Boy\", Diduga Suap Polisi Rp 10 Miliar",
@@ -1924,6 +1984,28 @@
   "subs": "Southern Europe"
  },
  {
+  "title": "Narcotráfico, extorsión, minería ilegal, corrupción y evasión fiscal mueven hasta USD 2.970 millones en Ecuador",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQd0l0amJ1NHpUTmFkSHlIZnNfRFYxRU45bkx3c1ZydnBpTHdHRFZfckNhR05UTG4xTVVyd0VsYzRPMWdSYTlRcXUzNDRFNFhyRFpxelpTZkFDajNNcndpYXpLVUVSZFYwSlY2WHR4TGIwd3ZWZ2tHVnVJcW9uWnI4bUJJTnJvQ2xPbnBkaWtkS1pCVjVVRk10OTV0Wl81Mnhacnc?oc=5",
+  "date": "2026-12-09T08:00:00Z",
+  "source": "Primicias",
+  "snippet": "Narcotráfico, extorsión, minería ilegal, corrupción y evasión fiscal mueven hasta USD 2.970 millones en Ecuador Primicias",
+  "lang": "es",
+  "sig": 13,
+  "why": "capture",
+  "v": 2,
+  "ll": [
+   -1.163,
+   -78.308
+  ],
+  "place": "Ecuador",
+  "lvl": "country",
+  "iso": "ECU",
+  "country": "Ecuador",
+  "region": "Americas",
+  "subregion": "South America",
+  "subs": "South America"
+ },
+ {
   "title": "Resorts World Casino Manager Charged in $8.5M Crypto Money Laundering Probe",
   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeTd0eGtGTGFaY1VOV0tnRW9wQmJjTTZiRDZqZDh5QmhBWHgtUGFGbV9DQXhQR1MyVmVFVEdid0E3WklaVWZCaW1yR2RMY3dlR2RfQWpfSFFZSzN2Q1JRcVQ5dFFvSUNXZWR4SzhrMHA5ZTNNT2l4LV9uXy11Z3V5UEhJVzlTSXRPQkxmR1NnemhZYTJiNDNVWC15YjhWVkgtc0FZeGNCeDRGTGtFTDJSQw?oc=5",
   "date": "2026-12-09T08:00:00Z",
@@ -2006,6 +2088,28 @@
   "subs": "North America"
  },
  {
+  "title": "Sito Miñanco, ante el juez en Cambados tras ser detenido en una operación con más de 5.000 kilos de cocaína",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYzM5cFFneFN5ZERPaVFKc1dXd2ZfLXFjV1RuMms5RDgtMU9NV3FvZ3BjNjVzc29oN3FOcmxBN3Uza3dRTFN2UDZLVkJ0MkNuSEhXbllaMENDSDZPRDFsLTdtbWd5ZGFEOFZNRGhLT0llNGsyUnl2cURNd2JSQWMtZUVVT1E0akNLc2RBLUR2MC05VG9FdDZsUXFTcGJId0tycUU5dWgyR252cGdBWVFN0gG0AUFVX3lxTFBINEVLRVhGdTZQUElDQmUyQXJ3dmVPUmRfbzVoZVRxNTRjT0V4d1JYWTYwdUZ6R19rRllGOXR1ZGV1YlQtdXVEWXc3bUJqeWJXUDNwaC1TYkd3RVhpZUNqS18yMEdjR245ZldGTzRkTEVRLUNBa2tOakJWMTd1UXJCc3ZRY3pIZU05VHRxZmdScGZvbUZHOVB5ZkM1dUxEa1hwelZIRTZSLXhINU80MWMwbnBiVA?oc=5",
+  "date": "2026-12-08T08:00:00Z",
+  "source": "Telemadrid",
+  "snippet": "Sito Miñanco, ante el juez en Cambados tras ser detenido en una operación con más de 5.000 kilos de cocaína Telemadrid",
+  "lang": "es",
+  "sig": 9,
+  "why": "role+outcome",
+  "v": 2,
+  "ll": [
+   42.512,
+   -8.813
+  ],
+  "place": "Cambados, Spain",
+  "lvl": "town",
+  "iso": "ESP",
+  "country": "Spain",
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "subs": "Southern Europe"
+ },
+ {
   "title": "¿No más Tennessee Whiskey? Fundadores de empresa acusados de presunto fraude por $250 millones y lavado de dinero",
   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQeWFIbjZZQUVIdmlmdkh5U0t5ZDdKZFBQbHZmT2xaanphYlhUVTVUZTFwdjNWSDkxdm5YRE5SZVJqVzRpaEd1NVFQYjM5a3ZPTGhHVlRNTFVGZFFXVXhWWnNHZ25Od2hnUktnYjZNdnBkMDZ5VFhJWDBCdXNleGtvM3NUZW5vMlhOcFlSRkE1Zm1OYjJzMWEwelJOVFpMT3NQNy1pSFd0bk1NOEVZam5EOXU2ajkyNU1zdEJhS1cyMUNSREhQSlkwenhWU3VYczJhcFoxeUw3ajdIRWpyX0lkV0VkQWtVQm5UQVQtatIBgAJBVV95cUxNQVo1MVFnTTN1MXp5V2d5UWp4elE5NnZkbEx0SGItcU5QLTBkODF4bVl3dDVraTBQanNxOGxYMk9aU0U5RV9oaW9YVS1FeXJuM1NPOG5tWFVfU0c3TzNCNUNVRzlxSEVmd3RiZ2pvZWo4WnUwamZjVkJqMlRRUVNUZTJMNzdOOG5OdGJoODNsXzFfNzdYNjJHZWFPeEo2LWE2TFUwUG5DeHBZSlVHeWtUcHJMejJWdldCcUtnNV9pOENyLWp5WEcycHBncnZDX3UzU1F1cjdGem1KSExzSHJnODRSUkJaLWFhR2d3Qi1lNGJjNW43eEd1SHFTazBQXzYt?oc=5",
   "date": "2026-12-08T08:00:00Z",
@@ -2028,26 +2132,26 @@
   "subs": "North America"
  },
  {
-  "title": "Sito Miñanco, ante el juez en Cambados tras ser detenido en una operación con más de 5.000 kilos de cocaína",
-  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYzM5cFFneFN5ZERPaVFKc1dXd2ZfLXFjV1RuMms5RDgtMU9NV3FvZ3BjNjVzc29oN3FOcmxBN3Uza3dRTFN2UDZLVkJ0MkNuSEhXbllaMENDSDZPRDFsLTdtbWd5ZGFEOFZNRGhLT0llNGsyUnl2cURNd2JSQWMtZUVVT1E0akNLc2RBLUR2MC05VG9FdDZsUXFTcGJId0tycUU5dWgyR252cGdBWVFN0gG0AUFVX3lxTFBINEVLRVhGdTZQUElDQmUyQXJ3dmVPUmRfbzVoZVRxNTRjT0V4d1JYWTYwdUZ6R19rRllGOXR1ZGV1YlQtdXVEWXc3bUJqeWJXUDNwaC1TYkd3RVhpZUNqS18yMEdjR245ZldGTzRkTEVRLUNBa2tOakJWMTd1UXJCc3ZRY3pIZU05VHRxZmdScGZvbUZHOVB5ZkM1dUxEa1hwelZIRTZSLXhINU80MWMwbnBiVA?oc=5",
+  "title": "عدد الضواصة ديال “غسل الأموال” فات 800 ضوصي: متابعين فيهم سياسيين ومسؤولين وبزناسة وفاس مزال هي الأولى وطنيا",
+  "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxNYVNzOE1aN2FPNENhUHBpUlFWamNQSHhZSjJsVXd1NHlMRTR3LTlLZzBVeWtlS0hOSl9xMHBsM2U5Snh4YUNXcmFuR1hQaFFOYUpma1BQNlhDVEJ3TEk5djA0RmNnRDg2OV9lOEEyaXpIZnlqMWlpOEMtNXdiM0V5TlBvVXlLTjg3UE44Sk9sRm4wR3VqMXdhVjRoZVd5YTJkUGdubXlGM3l3amo4Z1JwcXROMXB2SV9nWDRrOHNHM055REpySE9VeXpUT3UxLVk1dDg5WFlDSXR3azJ1RTNiYm5ZTExoanNmYnk4d3hNVG52RHhWTkdGMUcxYTBzY19QejVoRVZlZ3hnVlRRVFdRMjh3b1FvcVZhT1U0UG1kck8zODQxcFpOWFJTWUdrYW9Gc0lHX083SVItLTA0dE1SQUN0OEJhLVdK?oc=5",
   "date": "2026-12-08T08:00:00Z",
-  "source": "Telemadrid",
-  "snippet": "Sito Miñanco, ante el juez en Cambados tras ser detenido en una operación con más de 5.000 kilos de cocaína Telemadrid",
-  "lang": "es",
-  "sig": 9,
-  "why": "role+outcome",
+  "source": "كود",
+  "snippet": "عدد الضواصة ديال “غسل الأموال” فات 800 ضوصي: متابعين فيهم سياسيين ومسؤولين وبزناسة وفاس مزال هي الأولى وطنيا كود",
+  "lang": "ar",
+  "sig": 13,
+  "why": "capture",
   "v": 2,
   "ll": [
-   42.512,
-   -8.813
+   32.038,
+   -6.17
   ],
-  "place": "Cambados, Spain",
-  "lvl": "town",
-  "iso": "ESP",
-  "country": "Spain",
-  "region": "Europe",
-  "subregion": "Southern Europe",
-  "subs": "Southern Europe"
+  "place": "Morocco",
+  "lvl": "country",
+  "iso": "MAR",
+  "country": "Morocco",
+  "region": "Africa",
+  "subregion": "Northern Africa",
+  "subs": "Northern Africa"
  },
  {
   "title": "Oldest Casino in the World Linked to Money Laundering Probe",
@@ -2202,13 +2306,13 @@
   "why": "capture",
   "v": 2,
   "ll": [
-   58.831,
-   -119.002
+   39.168,
+   -98.442
   ],
-  "place": "Canada",
+  "place": "United States",
   "lvl": "edition",
-  "iso": "CAN",
-  "country": "Canada",
+  "iso": "USA",
+  "country": "United States",
   "region": "Americas",
   "subregion": "North America",
   "subs": "North America"
@@ -2334,16 +2438,16 @@
   "why": "capture",
   "v": 2,
   "ll": [
-   -12.911,
-   -73.01
+   23.512,
+   -101.833
   ],
-  "place": "Peru",
+  "place": "Mexico",
   "lvl": "edition",
-  "iso": "PER",
-  "country": "Peru",
+  "iso": "MEX",
+  "country": "Mexico",
   "region": "Americas",
-  "subregion": "South America",
-  "subs": "South America"
+  "subregion": "Central America",
+  "subs": "Central America"
  },
  {
   "title": "Operación Alcatraz golpea red de corrupción y narcotráfico en cárceles de Chile: 43 detenidos, 29 de ellos gendarmes",
@@ -2478,6 +2582,50 @@
   "subs": "Central America"
  },
  {
+  "title": "Operación Alcatraz: detienen a 31 gendarmes por red de narcotráfico y corrupción en Colina 2",
+  "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVzUzaUNQR3FtYzRHNGUxbnZNTWprYzdmNnRrX3FXY1JXdzZXS3Y2MDhVM2NtSGNTdVhWNTJsYTlQZGFtSXNvWGFBYXFzWkp6NGlWSWxRZE5lZG1kMEhXZ3dDQV81bUlCSTNabGIzenVNamV6OThESHRDeGo5US15dXpyMUtFT05MUlU2RHBfcTVRUS1kU2l4UHZzLXZtRU5ndmhTX0hXWExSc1FNN0hMUVhWcFpKOUFobVNpdWhDLWw5eWdrYlJaYV9OOEdmLXM2YjFwUmpkb0syY0N4?oc=5",
+  "date": "2026-12-03T08:00:00Z",
+  "source": "El Mostrador",
+  "snippet": "Operación Alcatraz: detienen a 31 gendarmes por red de narcotráfico y corrupción en Colina 2 El Mostrador",
+  "lang": "es",
+  "sig": 13,
+  "why": "capture",
+  "v": 2,
+  "ll": [
+   3.448,
+   -73.342
+  ],
+  "place": "Colombia",
+  "lvl": "edition",
+  "iso": "COL",
+  "country": "Colombia",
+  "region": "Americas",
+  "subregion": "South America",
+  "subs": "South America"
+ },
+ {
+  "title": "Así operaban los 29 gendarmes detenidos por red de narcotráfico y corrupción en Colina 2",
+  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTXF2M0dZbWljRTJ4MkJaXzgwZDdKbm52QVF5b1JqV21LbUE5SHRUaGxVV3N6UENMSW5ZRUowYmY0ZEtmd3hOREo2b0FfV3Y0OF94OXFnRUpPcWtwVWRwYnI2QV9jTGdrdFA2eW9Xc0t0ODdWWl9lYUVpMU5oRE0zQ0ZNeXpLa1RXZ0pMVE1ObXgxczRkVEZGSXdhSUhETVZqbEt2MkI5bV93OU1nMlkzZ0FhX0pwRjdfQk9SZ2FJLUpBQQ?oc=5",
+  "date": "2026-12-03T08:00:00Z",
+  "source": "Teletrece",
+  "snippet": "Así operaban los 29 gendarmes detenidos por red de narcotráfico y corrupción en Colina 2 Teletrece",
+  "lang": "es",
+  "sig": 13,
+  "why": "capture",
+  "v": 2,
+  "ll": [
+   3.448,
+   -73.342
+  ],
+  "place": "Colombia",
+  "lvl": "edition",
+  "iso": "COL",
+  "country": "Colombia",
+  "region": "Americas",
+  "subregion": "South America",
+  "subs": "South America"
+ },
+ {
   "title": "Megaoperativo contra red de corrupción y narcotráfico en cárceles de Chile: hay 48 detenidos, entre ellos 31 gendarmes",
   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNeGVuX3VJVzZUcDk4aXN0Vy1oV194RG5JTWdtSkNtYjdhOExUYmZsWUhEdG9DV2EySnVJSmJNSF9GOERUVUtsbUZWU1B1a2FSbnhnNGFCQzNWZkR5YUlKVmpQdUFVY2dVbGlmQ1NtQVlXWEpwUHVMNHZhck1oYUZzRlJTeTJHTlRWZVBMX25xVEtUZzVqMXhObmFtMnhfd3cwQzBkWGVZeld4R21aN1RhLXUtXzByTl9PNWxJWTJ4WXduYnRYTHpMOGNMdVRibmRLam9LY2ZmdHJURFZIemU4YmpoQU9BQW_SAfsBQVVfeXFMTnZYXzZCajA0OV9CaEZBSGxiQTAxUmU2MEVfLWwwOVVDeVlHR3dZT1FMbGdfekpmbEMtcDN0RHBVVksxQmYxZnMyN1E1TktlNmp1aXJSQmFMRnA4M0JzeTY0YWFZdEk2dXBndVBIVk9OQktOREFpb21oaFpJb1JnU3FESlp6ZGZiSURzZkdreF9YMThoWGk5Tm4wQU9YYkVONzZMR1pCX21VUThaeGVUTGhUNElrc290ODhSOVZ2RHpneHlKbTFFTGZ1cTROTHdMOGZrZVVQYUNMSUNJTUVmaXgyRkZKZjhBU0o2aHpFTFU4X0RYWWxfRmlpems?oc=5",
   "date": "2026-12-03T08:00:00Z",
@@ -2500,28 +2648,6 @@
   "subs": "South America"
  },
  {
-  "title": "Operación Alcatraz: detienen a 31 gendarmes por red de narcotráfico y corrupción en Colina 2",
-  "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVzUzaUNQR3FtYzRHNGUxbnZNTWprYzdmNnRrX3FXY1JXdzZXS3Y2MDhVM2NtSGNTdVhWNTJsYTlQZGFtSXNvWGFBYXFzWkp6NGlWSWxRZE5lZG1kMEhXZ3dDQV81bUlCSTNabGIzenVNamV6OThESHRDeGo5US15dXpyMUtFT05MUlU2RHBfcTVRUS1kU2l4UHZzLXZtRU5ndmhTX0hXWExSc1FNN0hMUVhWcFpKOUFobVNpdWhDLWw5eWdrYlJaYV9OOEdmLXM2YjFwUmpkb0syY0N4?oc=5",
-  "date": "2026-12-03T08:00:00Z",
-  "source": "El Mostrador",
-  "snippet": "Operación Alcatraz: detienen a 31 gendarmes por red de narcotráfico y corrupción en Colina 2 El Mostrador",
-  "lang": "es",
-  "sig": 13,
-  "why": "capture",
-  "v": 2,
-  "ll": [
-   -23.331,
-   -69.227
-  ],
-  "place": "Chile",
-  "lvl": "edition",
-  "iso": "CHL",
-  "country": "Chile",
-  "region": "Americas",
-  "subregion": "South America",
-  "subs": "South America"
- },
- {
   "title": "Policía chilena desbarata red de corrupción y narcotráfico en Gendarmería",
   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQM21yQzUzQUZrSnB0Z0F1RUdBR2pIdkJOTzRpekVha0lzVjU5QzZEdXFDdlI0NTkweXBwcW9DOVAzZk4yQWpUejdIbUFuVUQxSDVuUW9QcnQyZTFxOHZTRFJZSUlMcXVwMU1hWXQ4TnNoSldMRnlFTzNuTjU1bVBfUWZMN0JaUS01a09iVW44SjNTa0cyVHBxQnp0U2RnX1pmckE?oc=5",
   "date": "2026-12-03T08:00:00Z",
@@ -2537,28 +2663,6 @@
   ],
   "place": "Chile",
   "lvl": "country",
-  "iso": "CHL",
-  "country": "Chile",
-  "region": "Americas",
-  "subregion": "South America",
-  "subs": "South America"
- },
- {
-  "title": "Así operaban los 29 gendarmes detenidos por red de narcotráfico y corrupción en Colina 2",
-  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTXF2M0dZbWljRTJ4MkJaXzgwZDdKbm52QVF5b1JqV21LbUE5SHRUaGxVV3N6UENMSW5ZRUowYmY0ZEtmd3hOREo2b0FfV3Y0OF94OXFnRUpPcWtwVWRwYnI2QV9jTGdrdFA2eW9Xc0t0ODdWWl9lYUVpMU5oRE0zQ0ZNeXpLa1RXZ0pMVE1ObXgxczRkVEZGSXdhSUhETVZqbEt2MkI5bV93OU1nMlkzZ0FhX0pwRjdfQk9SZ2FJLUpBQQ?oc=5",
-  "date": "2026-12-03T08:00:00Z",
-  "source": "Teletrece",
-  "snippet": "Así operaban los 29 gendarmes detenidos por red de narcotráfico y corrupción en Colina 2 Teletrece",
-  "lang": "es",
-  "sig": 13,
-  "why": "capture",
-  "v": 2,
-  "ll": [
-   -23.331,
-   -69.227
-  ],
-  "place": "Chile",
-  "lvl": "edition",
   "iso": "CHL",
   "country": "Chile",
   "region": "Americas",
@@ -2660,28 +2764,6 @@
   "source": "Infobanknews",
   "snippet": "Skandal Pencucian Uang Ueno Bank Meluas, Mantan Ibu Negara Paraguay Ditangkap Infobanknews",
   "lang": "id",
-  "sig": 14,
-  "why": "capture",
-  "v": 2,
-  "ll": [
-   -21.712,
-   -60.154
-  ],
-  "place": "Paraguay",
-  "lvl": "country",
-  "iso": "PRY",
-  "country": "Paraguay",
-  "region": "Americas",
-  "subregion": "South America",
-  "subs": "South America"
- },
- {
-  "title": "Leticia Ocampos: Paraguay's ex-first lady charged with money laundering after Ueno bank collapse",
-  "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9SZl9GeHZpT1g1WTZqMVJsbzI3LUprY2poYldPdDdTSDZYVU5RMUJqRmRTUVZacGdseUxINlJHaVFsbVlhS0dwbjM4LWxNVlgxMjFtREdvUzhZVlU?oc=5",
-  "date": "2026-12-02T08:00:00Z",
-  "source": "BBC",
-  "snippet": "Leticia Ocampos: Paraguay's ex-first lady charged with money laundering after Ueno bank collapse BBC",
-  "lang": "en",
   "sig": 14,
   "why": "capture",
   "v": 2,
@@ -2950,16 +3032,16 @@
   "why": "capture",
   "v": 2,
   "ll": [
-   3.448,
-   -73.342
+   23.512,
+   -101.833
   ],
-  "place": "Colombia",
+  "place": "Mexico",
   "lvl": "edition",
-  "iso": "COL",
-  "country": "Colombia",
+  "iso": "MEX",
+  "country": "Mexico",
   "region": "Americas",
-  "subregion": "South America",
-  "subs": "South America"
+  "subregion": "Central America",
+  "subs": "Central America"
  },
  {
   "title": "Operação da Polícia de SP desarticula esquema bilionário de lavagem de dinheiro por meio de fintechs",
@@ -2979,6 +3061,28 @@
   "lvl": "region",
   "iso": "BRA",
   "country": "Brazil",
+  "region": "Americas",
+  "subregion": "South America",
+  "subs": "South America"
+ },
+ {
+  "title": "Conmebol questiona demora da Justiça do Paraguai em suposto caso de lavagem de dinheiro ligado à ex-presidente; entenda",
+  "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNMzljQk41b3RwRlpMVFNoeWsxdVp0WWhKTExaY0xnTWVuUVFxaGlEYUdxYmRMRVF4TmdXakxNOVVObFpjbWhPV2tXdVlPY3NFMnVraFVLNWt5blR0bEk2LUxUZ1B0WE9SSGxGY3Q5NFBnY01fWUE4QU1GMm5FZkp6ZDh2X3BTSkxkdjJGNUI2T05lb19iMG5QSEpoU3pjXzJyaGxRSDdwNENXTlJjRG5hV2hObUw0U3djSXU3OURDZ1dnUVVDQTEtVlhSNTFEOVRIVmU2TGg5aWwtVEl4aFJrT0FUa1lxcVNsQzVWR3I3QXlsam1UcW1yNm1EUnpXaUhRTFlFVE1PMDTSAZcCQVVfeXFMTzZTZUtZQkMxM01kc284aDloYXNDcm1WbUxCVTU3U3pnX0U5anVnWlUtMDM0MTVCOHhjaC1FSEh6UVRMU1dDLXMwRXRhNjlpejFUeEY3Nl9YQXptcjR3a2lZOUdmOGcyOHZ0ZndWWG1Ya3JKakRNYlVZU2lCb0hxaUZvZWw1dE05NXVyc0FHU0hoSWF2Q0w1bUJxX25XVmRaeHlGc29QVFQ3UC1HdUNmekp4LVhlRlNmNmJKdkxfRVF6bGVybEx3cE4yZHptZXRSVVhoaW5JQ25VNEw3NEhtS0p5cFBLRzR3Vi1lRXoxT0lsMVJhYXhQdkFjdW52dGNGVy1OLWVJelJJUklRcjBWcUVNNWNkNF9J?oc=5",
+  "date": "2026-11-26T08:00:00Z",
+  "source": "O GLOBO",
+  "snippet": "Conmebol questiona demora da Justiça do Paraguai em suposto caso de lavagem de dinheiro ligado à ex-presidente; entenda O GLOBO",
+  "lang": "pt",
+  "sig": 15,
+  "why": "capture",
+  "v": 2,
+  "ll": [
+   -21.712,
+   -60.154
+  ],
+  "place": "Paraguay",
+  "lvl": "country",
+  "iso": "PRY",
+  "country": "Paraguay",
   "region": "Americas",
   "subregion": "South America",
   "subs": "South America"
@@ -3064,28 +3168,6 @@
   "region": "Americas",
   "subregion": "South America",
   "subs": "South America"
- },
- {
-  "title": "Blanchiment d’argent : La prison et 18 MD d'amende contre deux frères",
-  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUkp3bEtWZ25wVzVXMnNfb2JvemRvU3NmRG1vQkNUdEdpcURibW1wUk1ZWV8xVzR1TzZSd2JaRkFLeDVTOEpIM01EelNFNG9faV9FS19OMFNSdC1zZlhhel95QVpXdlU4QmZUOUlJSHlYT2lfN1R4SkxEbXpWRUZkQjcyQkkyN1lfYS02SWEyVkVkR2RENzN0cW8zNEotZzVGTDFFZE11MG5mWXdIYTJlY2NWRGc2Y180TzJKeTF3TQ?oc=5",
-  "date": "2026-11-25T08:00:00Z",
-  "source": "Mosaique FM",
-  "snippet": "Blanchiment d’argent : La prison et 18 MD d'amende contre deux frères Mosaique FM",
-  "lang": "fr",
-  "sig": 16,
-  "why": "capture",
-  "v": 2,
-  "ll": [
-   32.038,
-   -6.17
-  ],
-  "place": "Morocco",
-  "lvl": "edition",
-  "iso": "MAR",
-  "country": "Morocco",
-  "region": "Africa",
-  "subregion": "Northern Africa",
-  "subs": "Northern Africa"
  },
  {
   "title": "Huawei dinyatakan bersalah atas penipuan bank dan pencucian uang di AS",
@@ -3350,28 +3432,6 @@
   "region": "Asia",
   "subregion": "Western Asia",
   "subs": "Western Asia"
- },
- {
-  "title": "Chinese central bank calls for public comments on new anti-money laundering and counter terrorism financing measures",
-  "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPcjhtR3hWdU0zVnFFUFFKVVNJSzZIejQ5YnR6aUxaOWlENzBLaUl0UlFMNmZ6eW0wcmdMM0tFNmtESjg0YW8wclB1bG5GLTJDR2FIczZHeDMybmxvcUdnV09zdG40TktDdWNFcC1vUEpMQy1DdWN5VjAyNjRGdXNOWnFBb2ZkYmk5ZjBwWlJJNm11UmhOZUduTlZOSTZHaFZ0RVBJcWlzNmtTeVdsdjBianNQQjk5YlotcXF0RXhjZVQ2NzNPeUZZR010ZWVxWUZLdHZVLTFUNTJiVlF0?oc=5",
-  "date": "2026-11-22T21:36:05Z",
-  "source": "Norton Rose Fulbright",
-  "snippet": "Chinese central bank calls for public comments on new anti-money laundering and counter terrorism financing measures Norton Rose Fulbright",
-  "lang": "en",
-  "sig": 14,
-  "why": "capture",
-  "v": 2,
-  "ll": [
-   32.491,
-   109.315
-  ],
-  "place": "China",
-  "lvl": "country",
-  "iso": "CHN",
-  "country": "China",
-  "region": "Asia",
-  "subregion": "Eastern Asia",
-  "subs": "Eastern Asia"
  },
  {
   "title": "الجمارك تحيل ملفات 17 شركة إلى مكتب مكافحة غسل الأموال وتمويل الإرهاب » وكالة الانباء العراقية (واع) | اخبار العراق",
@@ -3655,10 +3715,10 @@
  },
  {
   "title": "Mafia, blanchiment : la banque en ligne Revolut épinglée par la justice italienne",
-  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPd29COElEMGxEYkh3OFV2WDNhY0RtTFJXbE9UQXdKdUs5M0htaTVxcm1VZDh4Z2FoNGFrQlRkSTVTRVc5Uno4S1VBeS1yYjhidk5xdzJLcVpBYzg0Q0J5Z3U3S09WdDZ0dUtta2ZUMnZxY0lFNDU5NHJ5NHRPb2oycllFU3YxNEdBOHhsWFhabktxSTloeFJiSDRUVTNvM3ZMSU9SQjRoa2dacVVLcmRSWHNHWl9VWFJwMmlqcXhXaWhxWU1PVjltMmRHZmU?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQS2dCZkZ2SXBPa19XUEhBVmVWbDZpWDJYQTQ5bjZGQ1VuUTRkejdXNnItMWZrd0ZjTUE0MjBsSlY2dzBHSVJiWC05Wm8zand1Ry1ETmlQNFdRa0NPLTIwZndHZWxYYm9PQkFIMUZ4Tm9KeGJKd3lrZ3ZvLTZENTM5ZG9HeTZEaldReFZkNG4yZ1NNczdIM3I4eVdIZXcybUMxLUhKUF8yR1FYczBHZjczZGhyUFk5eVJ0QmQzRWRORXczZy0xdFZR?oc=5",
   "date": "2026-11-19T08:00:00Z",
-  "source": "L'Alsace",
-  "snippet": "Mafia, blanchiment : la banque en ligne Revolut épinglée par la justice italienne L'Alsace",
+  "source": "Les Dernières Nouvelles d'Alsace",
+  "snippet": "Mafia, blanchiment : la banque en ligne Revolut épinglée par la justice italienne Les Dernières Nouvelles d'Alsace",
   "lang": "fr",
   "sig": 17,
   "why": "capture",
@@ -3764,28 +3824,6 @@
   "subs": ""
  },
  {
-  "title": "'Inside Deutsche Bank': How the banking giant found out it had acted as an intermediary for a huge money-laundering network",
-  "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOUldOMkIyUzZveEVoSmtZcDdrbEp1bXdmdmlsUnZNRWFMZEl3cVhydGVvc1dVZXNieW5sOWp0SXBEb3VtQTVRVS1TNWZwWTFIdGg5bUQ2REVBUU9nZTZFYTI2STc5ZzIyT0k4dGhfSDk0cVc3SWZRUm5aZVRseUhrcGplckxrYTExU0d1N0J0Sm5HR0FiNjhJWnQyb0M0SEJ4V2JZcmQyWEtPUzM0enN6X0V5RGlfY3VhdWpqZXBwdWNEMHZGOUZiMWxORmN1ejF0S3NsZUduN3M3ZHpzRHdFRmRGR2RGZzg2ZEJtM2JSV2xFQUhock9iZUQyTjVXbHdkcTUxN1UwUXZXR3dHRkxodVBVc3ZlNWJyZzVZU3VFRQ?oc=5",
-  "date": "2026-11-18T08:00:00Z",
-  "source": "Le Monde.fr",
-  "snippet": "'Inside Deutsche Bank': How the banking giant found out it had acted as an intermediary for a huge money-laundering network Le Monde.fr",
-  "lang": "en",
-  "sig": 14,
-  "why": "capture",
-  "v": 2,
-  "ll": [
-   3.014,
-   114.1
-  ],
-  "place": "Malaysia",
-  "lvl": "edition",
-  "iso": "MYS",
-  "country": "Malaysia",
-  "region": "Asia",
-  "subregion": "South-Eastern Asia",
-  "subs": "South-Eastern Asia"
- },
- {
   "title": "Filtración del Deutsche Bank apunta a un blanqueo de capitales",
   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSlRybXpfUGVmekhUSEpOSkwwNy1RQWtvbjZJdW9IU2RQWDhlMnFYU0ZLNDZjLThUWVl5dlQtRDVKOXI2NmkxczNpNEhJV1dpaUQ2ejdBOGh2NElXSmdrYzMtTjJTWERaeHg3SzhsLWZNenNBakFOMkNZV0tId0hMdDdzZHh3TUJpQmRiSHpwUlk4Wll4RE42YmM0UnI4WDZvTTgxRXAtSEZLNy02SklPbFFfSEFUbVRRdlYxd9IBwgFBVV95cUxOUWVXUkxXeUoyUFpZb1NtYlBGT2h5VTBXdmRETm9DbHhsU3FEdExUbEJ3bzRzQmFTcTVwUzVUM1hxdFFtUm9rOEtYTVlSMFN0WEhnV0x6dzQzdnBsazY2R0F0UG5rYjBDblBNbTYxbERQQVo3ak04M0drdGRwMGIxbGtiNlQ4R1BLb21jbHN6VnlKUUY0YzR1QkpMV3B2RjdOeFByZlV2SUhJbkZQNm5PYzhwWHE2TTJ1Z3E4a0VibkZIQQ?oc=5",
   "date": "2026-11-18T08:00:00Z",
@@ -3879,6 +3917,28 @@
   "date": "2026-11-18T08:00:00Z",
   "source": "RTL",
   "snippet": "Trump, Epstein, blanchiment russe... Ce que révèlent 15 millions de documents secrets de Deutsche Bank RTL",
+  "lang": "fr",
+  "sig": 14,
+  "why": "capture",
+  "v": 2,
+  "ll": [
+   56.989,
+   43.108
+  ],
+  "place": "Russia",
+  "lvl": "country",
+  "iso": "RUS",
+  "country": "Russia",
+  "region": "Europe",
+  "subregion": "Eastern Europe",
+  "subs": "Eastern Europe"
+ },
+ {
+  "title": "Fuite chez Deutsche Bank: opérations russes de blanchiment d’argent",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZDA4d05wMmduLTRvWGZqZ2QxZUV5WkxKU2wxNTN1MFVsajNuTkFNR0R6bnJCTlp6N19rUGx4WlpIVU9GT3lPNUlPeTBpZGp2MUhUak10azF4VWhkS1B2aDBmejlQbHZCdUczRlJhLU1Vbjd4anJoZmJ4MnE5V3BIRlg2QzZKb1k3el95dkpaYkk3aEc4MkNCZnhqbHk3QWJjcXBLT1Bfd0pDMTJnTkNEdg?oc=5",
+  "date": "2026-11-18T08:00:00Z",
+  "source": "allnews.ch",
+  "snippet": "Fuite chez Deutsche Bank: opérations russes de blanchiment d’argent allnews.ch",
   "lang": "fr",
   "sig": 14,
   "why": "capture",
@@ -4512,28 +4572,6 @@
   "subs": "North America"
  },
  {
-  "title": "Archived: Co-owner of Los Angeles-area toy company sentenced in drug money laundering case",
-  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOa3d6cUxaQWtlM0Q4YUtwNU5NV09tLVhQaTB3bVB2NlAwaERmVFdGaHJjNm9uaTlrOVZWOWFUZ2Nzc01WOXF4emZVNllta2hkd2p6ZjdRMk1fQXp5amVTV3UwYktKNjJ6S05YUks4TktvdmYxZGJZeElseFI3Qk0xV1p6SmRFblBTWU1ON3h1N3EyMzR5azB0b3BkOHRmSDdCZ1M4NDJnU3RZU0FK?oc=5",
-  "date": "2026-11-16T08:00:00Z",
-  "source": "ICE | U.S. Immigration and Customs Enforcement (.gov)",
-  "snippet": "Archived: Co-owner of Los Angeles-area toy company sentenced in drug money laundering case ICE | U.S. Immigration and Customs Enforcement (.gov)",
-  "lang": "en",
-  "sig": 17,
-  "why": "capture",
-  "v": 2,
-  "ll": [
-   3.014,
-   114.1
-  ],
-  "place": "Malaysia",
-  "lvl": "edition",
-  "iso": "MYS",
-  "country": "Malaysia",
-  "region": "Asia",
-  "subregion": "South-Eastern Asia",
-  "subs": "South-Eastern Asia"
- },
- {
   "title": "Standard Bank faces R17m penalty over anti-money laundering compliance failures",
   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWGU2TVZlSFY5MEdyWndldlp0LXdLUDNMYzJKYjAwRUQ1dTdZUUpueTFqYkNaeHpxWFY4SGJLMUtsRERFVWpPb0VHZm00OEVRbGgzV191Z0tsZURhUndqX1ZaRHFsWWRkWlJUUmNEWS1PZ1RraEozTG5UX21ULWtJTzhPVlQ4MER5cTRJWlk1b0JnWi10Vk1DcG44WVNVOVNrNzBoby1kSzhFcWtmVGZ0TkxiTHNETFZPNVE?oc=5",
   "date": "2026-11-16T08:00:00Z",
@@ -4798,28 +4836,6 @@
   "subs": "Southern Europe"
  },
  {
-  "title": "Commissariata Banca Revolut: \"Riciclaggio con aggravante mafiosa\"",
-  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOREtieC03ZThsWnkzanN2RG9tM0w0T2o3YVdJVFE5bW40X25lQnV2TldZVWZYQ2pPRjlxWVBycWU5blItV2VzSlJESnZBS3pmYmFieG1iTjE5bHJuczhfZDVocDdVQ3JqNzFmQnBXZzh2OW5PdzVVa015R1JXemZRZW5RMm11SXN0elBoN3VJMUpPbTNsNnNmYWxGMkVUTnNXUXVDODBJcjNKaGpmU2ljcHltb2pSUFl3TVJZMDhvX3J5N1pR?oc=5",
-  "date": "2026-11-16T08:00:00Z",
-  "source": "La Prealpina",
-  "snippet": "Commissariata Banca Revolut: \"Riciclaggio con aggravante mafiosa\" La Prealpina",
-  "lang": "it",
-  "sig": 14,
-  "why": "capture",
-  "v": 2,
-  "ll": [
-   45.104,
-   10.705
-  ],
-  "place": "Italy",
-  "lvl": "edition",
-  "iso": "ITA",
-  "country": "Italy",
-  "region": "Europe",
-  "subregion": "Southern Europe",
-  "subs": "Southern Europe"
- },
- {
   "title": "Revolut, la banca digitale commissariata per riciclaggio. Servizi e clienti: che cosa succede ora",
   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNEFEdVpyX2dCb2R1VlNndEU5QzBlaENhakRjRlJNdWRjdjBmNThYRHZIeXFMbWRYaFQ2a1RVUk9MTlFKTUwwMHpEdDhHYmcxOTFwRnZlRnVDMXZLNXFONmxBdEdTb2k4N1BFeGdFajc5S0tDdEFQMnBXNVFCTmlZS3gyeXh3SV9YUXc5VEhobEdKd3FFeXFFSmlyc203U3loT0NidmZ3Vnhycm11c2V0dFRJM0dkT0dlVW84akx6SExzU3NZb01HV3FhQQ?oc=5",
   "date": "2026-11-16T08:00:00Z",
@@ -4996,6 +5012,28 @@
   "subs": "South-Eastern Asia"
  },
  {
+  "title": "Korupsi Modal Usaha Pabrik Rumput Laut, Mantan Bupati Sabu Raijua NTT Ditahan",
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTzl0YlYwWklLMDVkS1JjMnlacnlHWEg4TkpyWmN4Y0laaXo3aXRydm13LUtmNXQ2dkJ1YnI1WFl3WVJqU0ZyakZmYlBxcUJ2SllUVkY1VXc5NExBQ3lZZ1hReDBjYWJGSXVJOGVnWnlySU5NbUlwWlpWeTRRRUFkWDgtdm5IRVUydC02NVVjVXY1cm9LdFdKN3JDX3JaMDJHX0Yzc3hUVnp4aWxDMkVGSXduZVRtUm1HcHU1bzFwQQ?oc=5",
+  "date": "2026-11-16T08:00:00Z",
+  "source": "Kompas.com",
+  "snippet": "Korupsi Modal Usaha Pabrik Rumput Laut, Mantan Bupati Sabu Raijua NTT Ditahan Kompas.com",
+  "lang": "id",
+  "sig": 15,
+  "why": "capture",
+  "v": 2,
+  "ll": [
+   -10.51,
+   121.84
+  ],
+  "place": "Sabu Raijua, Indonesia",
+  "lvl": "region",
+  "iso": "IDN",
+  "country": "Indonesia",
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "subs": "South-Eastern Asia"
+ },
+ {
   "title": "Bank sentral Brasil menghadapi kecaman atas pernyataan pencucian uang terkait stablecoin",
   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSVQ3SlVSTy1udHNKQlU1RWJlbXpfazl1Z2xIV085d1gwa3Y2S1pIeWFFZ1hKbUhxRkh2bTVFWWk3SzhtamRrNENaNmhtdlhCQnFNWkpBSWpwakFLZU5xSVJxNnZuc293bDJFVWZtNjB6cUVMQmtObjJXTFlIY0YybV9KTjZIamR1Zkhrc0lUMkdQdUlxcXRRdU5MbVpYTGdUdXNkc0QwSWdQemo5OTc1WXJGX0I3VTRRa2dmVmlGamI4SEk?oc=5",
   "date": "2026-11-16T08:00:00Z",
@@ -5016,6 +5054,28 @@
   "region": "Americas",
   "subregion": "South America",
   "subs": "South America"
+ },
+ {
+  "title": "Mantan Plt Bupati Sabu ditetapkan sebagai tersangka korupsi",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSXNfRS1HV19jZXBPSmdBRTJtb3l5TWNjU1FMa2Q5bUpHNy05dld6d19BVjMzV3JnUElDdE0zTWlqRHZSTTdldWhxQzMyODliTmdfZjB6eXBZUFlTdm5jOGhqd1hsM25GazJyQWdFOVhoT21nazdkcTltNGtRdncxRjNhU1NZSFZoM09MWWhtU2FqTllzenUtTDFUYkE1cVptQ3JNQWZR?oc=5",
+  "date": "2026-11-16T08:00:00Z",
+  "source": "ANTARA News",
+  "snippet": "Mantan Plt Bupati Sabu ditetapkan sebagai tersangka korupsi ANTARA News",
+  "lang": "id",
+  "sig": 15,
+  "why": "capture",
+  "v": 2,
+  "ll": [
+   -1.002,
+   114.104
+  ],
+  "place": "Indonesia",
+  "lvl": "edition",
+  "iso": "IDN",
+  "country": "Indonesia",
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "subs": "South-Eastern Asia"
  },
  {
   "title": "RCMP casino money laundering probe uncovered alleged ‘terrorist financing’ links",
@@ -5050,16 +5110,16 @@
   "why": "capture",
   "v": 2,
   "ll": [
-   39.907,
-   -3.486
+   3.448,
+   -73.342
   ],
-  "place": "Spain",
+  "place": "Colombia",
   "lvl": "edition",
-  "iso": "ESP",
-  "country": "Spain",
-  "region": "Europe",
-  "subregion": "Southern Europe",
-  "subs": "Southern Europe"
+  "iso": "COL",
+  "country": "Colombia",
+  "region": "Americas",
+  "subregion": "South America",
+  "subs": "South America"
  },
  {
   "title": "La empresa 911 Society, vinculada a cuñada de Navila Dieb, conecta los casos La Reina y Laberinto por presunto lavado de activos",
@@ -5324,27 +5384,5 @@
   "region": "Americas",
   "subregion": "South America",
   "subs": "South America"
- },
- {
-  "title": "Une banque privée suisse de nouveau épinglée pour des manquements aux règles anti-blanchiment",
-  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNb204Y0dnNWdDU096TXJjSVpyZUo5MUNtT3o1SmhvTHFiaVlmUUJVWVlYemFiM2hMa3JpRURta1lFRU1CWHhneVU5TTVORGFjSEQzSk9TbWVEbFBNY3RTN05YdERQbzF3c2lneTdwa3RqVnNiQllXOWF3S1lkeWg3QWNHdC1zcHY4VmVvbkdtSVd1WnhmdVlhcV93MFcwVlVkTXNmX2tFS0E0elIxRnUzdkNzYkJraHIyVFBtSlpyNkQ?oc=5",
-  "date": "2026-11-09T23:16:58Z",
-  "source": "ACAMS",
-  "snippet": "Une banque privée suisse de nouveau épinglée pour des manquements aux règles anti-blanchiment ACAMS",
-  "lang": "fr",
-  "sig": 14,
-  "why": "capture",
-  "v": 2,
-  "ll": [
-   46.662,
-   7.513
-  ],
-  "place": "Switzerland",
-  "lvl": "country",
-  "iso": "CHE",
-  "country": "Switzerland",
-  "region": "Europe",
-  "subregion": "Western Europe",
-  "subs": "Western Europe"
  }
 ]
