@@ -133,10 +133,10 @@
  },
  {
   "title": "Former Alabama prison officer accused of hiding fentanyl inside body, having relationship with inmate",
-  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSWVwSWZaRjIweUFYX2VEdGxaMHlER3RLVDE3ekJNRDV2WS1UQmdIeTZrazBKMmUtaXpEQXJUOTBCeTNrRV9XLWRsdVhBM1RJVlNIMGpnZ0lBVk5wUlJwVWwtLUdHYXVmUFppbGNtSjlsR1hSZVY0Q3dTcFFETGdCaGgyWmlENjJmU1RSWEF6YVBSeF9FVE5TZ2xxdlM3cUVGRjN3RW95ekZIeWRmd3pEVUVmQm1BOEFnd3BpMw?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMGF5RGg3ZFBCNklLS1ZmbC1NZHFvbzhMMlVWYWJQWEYzNHRZcERBSEVfSGxsX1NKblk5T2pyWkphcUhISGVmS2tXUGJmX0RQLUNienREXzhYSUY0cHdoNmpYZjFleTNMcXJaX0pfTG5fc0xVMG92Q0ZBT1diMFdkRHZQS0R0OWxEVi02ZGxGYzZSdWl1anBPTVFIWEhTNk1QUHNYOWI5eTZkNDlrVElFVndxdXJVWF96cnpfdEdzdw?oc=5",
   "date": "2026-12-23T17:55:00Z",
-  "source": "Live 5 News",
-  "snippet": "Former Alabama prison officer accused of hiding fentanyl inside body, having relationship with inmate Live 5 News",
+  "source": "Action News 5",
+  "snippet": "Former Alabama prison officer accused of hiding fentanyl inside body, having relationship with inmate Action News 5",
   "lang": "en",
   "sig": 8,
   "why": "role+outcome",
@@ -174,6 +174,28 @@
   "region": "Americas",
   "subregion": "North America",
   "subs": "North America"
+ },
+ {
+  "title": "99 Polisi Polda Sumut Dipecat, 88 Persen Terlibat Narkotika",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaDRnc3hwaElUZV9zUmtLaTVtMkRTX0dRdzRONmxHZkUxaW9FU1AtZVBNR01qREprZUlyYXZNUWh0alVrZzN2X2ROWWNpMDkxNV91cmFHaVpkek1FQjRScTBudzZYZ2gyVjlEMzZVTVEwc2hPN0d4VE1lUU5aV3d0R096R0QwcnZQejhtOXFOTWk5Nkh4OHJxTzRQUQ?oc=5",
+  "date": "2026-12-23T13:23:34Z",
+  "source": "MODUS ACEH",
+  "snippet": "99 Polisi Polda Sumut Dipecat, 88 Persen Terlibat Narkotika MODUS ACEH",
+  "lang": "id",
+  "sig": 12,
+  "why": "capture",
+  "v": 2,
+  "ll": [
+   2.19,
+   99.06
+  ],
+  "place": "North Sumatra, Indonesia",
+  "lvl": "region",
+  "iso": "IDN",
+  "country": "Indonesia",
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "subs": "South-Eastern Asia"
  },
  {
   "title": "Alcaldes: poder, corrupción e impunidad; Operación Enjambre exhibe nexos con el crimen organizado y opacidad",
@@ -362,16 +384,16 @@
   "why": "capture",
   "v": 2,
   "ll": [
-   -12.558,
-   -49.045
+   40.694,
+   -7.686
   ],
-  "place": "Brazil",
+  "place": "Portugal",
   "lvl": "edition",
-  "iso": "BRA",
-  "country": "Brazil",
-  "region": "Americas",
-  "subregion": "South America",
-  "subs": "South America"
+  "iso": "PRT",
+  "country": "Portugal",
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "subs": "Southern Europe"
  },
  {
   "title": "Empresa da Madeira envolvida em esquema de lavagem de dinheiro investigado no Brasil",
@@ -639,10 +661,10 @@
  },
  {
   "title": "G7 : les ministres de l'Intérieur unis contre l'infiltration du crime organisé",
-  "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQ2hvaTd0cm8zcEJZRl9zNndBcEhvWk5HcU9qbHZSOXNheUh2eUNCOTh2YmJVbUxHelNWTjZXMklBek9NbnJBN2pQR0cyc2kzQmdXLTIwbUxyVkhZaTcwbFNhQjRkZlp5NDctb3dmZnFMalllZHBsQmJvWS14V1o1WXVSR3pMejM0MkZKb3JwYnQ0OTRSVkFJS0pZUWg3RkdNbTJ6a09tU3plY2ZkQzgzdW9hZS1SZ1BYZWZuTTRTSzYtOHpoMjEyZUNGUEJWaERBTWxOZUJn?oc=5",
-  "date": "2026-12-18T20:35:47Z",
-  "source": "France 24",
-  "snippet": "G7 : les ministres de l'Intérieur unis contre l'infiltration du crime organisé France 24",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeHkyWjVMSGYyb2xMU2oxb1VKNjRPd2I5ZTNFbFgyVjllMkdhS1g1YUFrcERyM2NpUmV1SklPdnNSRXdKeTFicE95VjNhdndLRXdJMEpNM3dYYmp5a2J6S0lickpuajY0VWpzOTU3eXo3aTlSVnVyRk1JVnp2NlRHRDFFSEswUkdHdlNYQ19tS3NTak5DVUJHOUx3YUFCZmVrRXMzd0hENjg2WUNiblhJR0laaU84dw?oc=5",
+  "date": "2026-12-18T20:33:00Z",
+  "source": "La Gazette France",
+  "snippet": "G7 : les ministres de l'Intérieur unis contre l'infiltration du crime organisé La Gazette France",
   "lang": "fr",
   "sig": 15,
   "why": "capture",
@@ -661,25 +683,25 @@
  },
  {
   "title": "Cash App parent company fined nearly $1 billion after anti-money laundering charges",
-  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUDJHSGUxaWtudVEydGFrZEI4XzdTN2lhS0FwMHY0Yy1nc2dkRmhiUkdNR0VYQVhyNTN1Z0dHM0c4N0ZrTjJSb2F3M284a2ZWVjZ5X20zeHhuYnp0aFhOOWdTWEhHM3FSazhUd3JUTDhzUG9nUS1vNzhYbnZLekZwbzlfSzFaSFhs0gGOAUFVX3lxTE53ZUZ6VXFCSnVyX1VIQVgyV0dva1g3cW9qV21TOTNRNWJCT2NvVGdTZmFqRFB1bE1KNHhwVTc0Zm0yaUJNOXZSUUNFRXVoR0JLV0EzX2s0UzFQV3dMQ08xODFXVzlHazZCaGEzY056NjdpWFRQU3FkQjNUM2NYNDJHTUEzZ1M2LXNjM1lpblE?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOR2dlZ1JKNVlRN0lGZnA5ODloa2NkYVFhZWpkVVNJVlNyTmhtYlNjTjg0RHppcmdoOXRzRGVsM05zR0ZHRjRJNl8zdWo2UXpkS0tnQ1JqdWRoU0d2UTNjYnpZVnNjc0tMNjVrV05IcFdvWXBqWkVlbjlYNTRvVV9WbHd2MHBCYnNWVk1PUWp30gGTAUFVX3lxTE43TE1mOEtuRnFsN0FxaE1ERE9OWWttU0tfa2tHcWZONXBIWFlfTUpONW11VkR6UWVXMFUtYjh3bnh3M2xOQmdLU3UzVFVRd2tTenIzcW94QldxVnAwVW1qd1J2RWl4VzFxd0p1YlV0ZWM3REs2cHNpc292SVdOWUx5aVdTTkk0NndLOFE0bmVjdWV0NA?oc=5",
   "date": "2026-12-18T17:18:44Z",
-  "source": "FOX 4 News Dallas-Fort Worth",
-  "snippet": "Cash App parent company fined nearly $1 billion after anti-money laundering charges FOX 4 News Dallas-Fort Worth",
+  "source": "FOX 13 Seattle",
+  "snippet": "Cash App parent company fined nearly $1 billion after anti-money laundering charges FOX 13 Seattle",
   "lang": "en",
   "sig": 16,
   "why": "capture",
   "v": 2,
   "ll": [
-   -23.189,
-   132.61
+   39.168,
+   -98.442
   ],
-  "place": "Australia",
+  "place": "United States",
   "lvl": "edition",
-  "iso": "AUS",
-  "country": "Australia",
-  "region": "Oceania",
-  "subregion": "Australia and New Zealand",
-  "subs": "Australia and New Zealand"
+  "iso": "USA",
+  "country": "United States",
+  "region": "Americas",
+  "subregion": "North America",
+  "subs": "North America"
  },
  {
   "title": "Aides de l’État, casino et 2,5 millions d’euros saisis... À Grigny, deux gérants de syndics soupçonnés d’escroquerie et de blanchiment",
@@ -1006,6 +1028,28 @@
   "subs": "South-Eastern Asia"
  },
  {
+  "title": "Adly Fairuz Coba Suap Polisi Rp10 M pada Kasus Bandar Narkoba...",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYnZDWmhTbG9pUDBSWDRjMG1ONnJYVGxpcXpEX2VySUNxbldfdW5BeDdieEhkWXZXa3QtYmhfaEJUNm5YUEF6amtMRlF0NUlBZEQ5dU1yRVJTdGpQRC1FMVpVeEN4RWYycjF5emtrN3Q5TFFOSWlLWkE0TWVCc2VILVdzMnlDMThuMzFDZkNOY0xNZWxFdTJnd3pBZ2tpbTBhTXltcEJhRmM4a3J4S3N5NGxB0gG4AUFVX3lxTE01SVBZUlVKNmRSVmJvLVpsYXA1OVNzWUFlR3RqY2U0OEFpUFkzUnhPWl9DT3ZUQkx3NFFsOTdnZnd1UnNlOHREVG1RZUpJMFd4dkFyWm04c2o0NU5TVnd5N2h2UVRDeTBKaDhieUY1VnRsenE5OVMwMEZ6NFJkMjBmUExVcTliMHhKSHRBaTM3b2xWZm01QkQtTk80c1lqM0ZNOE5SbUw1V3FtZVVIcVJoUGJNVTFmQnA?oc=5",
+  "date": "2026-12-15T03:40:51Z",
+  "source": "Langit7.id",
+  "snippet": "Adly Fairuz Coba Suap Polisi Rp10 M pada Kasus Bandar Narkoba... Langit7.id",
+  "lang": "id",
+  "sig": 12,
+  "why": "capture",
+  "v": 2,
+  "ll": [
+   -1.002,
+   114.104
+  ],
+  "place": "Indonesia",
+  "lvl": "edition",
+  "iso": "IDN",
+  "country": "Indonesia",
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "subs": "South-Eastern Asia"
+ },
+ {
   "title": "Latvian Police Honor Investigator Behind Magnitsky, Money Laundering Probes",
   "link": "https://www.occrp.org/en/news/latvian-police-honor-investigator-behind-magnitsky-money-laundering-probes",
   "date": "2026-12-14T20:03:00Z",
@@ -1220,6 +1264,28 @@
   "subs": ""
  },
  {
+  "title": "Una trama de estibadores corruptos sacaba cocaína del Port de Barcelona para tres bandas de narcotraficantes",
+  "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxObVBJSnJaYU5Dd042YlJPblJVdlRocXlrdXJuMUg4NlMxZFozYzRxTFE5RVdCRzFBcE9ISU1TbUJ3X2RXdW1SRjRNREkzM2NmN1pwcHkwRmhoWFJwQ0FBMUFrb01BWnhTaDJGMDZYSWE1XzYyaldQbHBKb05wTGl4T3YyLVBTUXo0THAtS3NMUEpNVk83dzcyZWFvejdCczFhcHdUQlJ2eGEyOWttTk5RNzhhTmpacVQ5OFRyVi0xVzBpZTQyMThHNUZSbVlaWlR1d21sNy13RV9wc3NoM2h2MVZaZjlfSWs4aXlzeG9aSS02Y014aTY4emhpaExsX2M0cGd2Y1JB0gGGAkFVX3lxTE94eUM5Zm03LXNFWjd1ZjVMMXFfYmpJbTIwQThWYzZEV1J6SUlTclkwdEVtck9DM1RKay1PNEhpVGJkUktCVWdKMlI2UmZXaG9OT1dSbWlPRXJYTHY3Y3ZXTXVDbEtVTkwyY3lsay1nN19DdmFYSmk3NmtHYUFtdG9HQllVcHVVSHdHWGZCX3g0OTRmRHNaTDNITDZEUUIxTnc0OXFCRjRtakVyci1uZi1OZVVqcXI3Uk41Mm9yLWU2MmhvV09vdlZROHpaNTNCdno1OUtWa0t2aDlrQm9YSy0yeHFCQ3BUTkhQVW5Qc2ZDS0Jua0FYdkJJU0hQVzdNcTBCdUF4b3c?oc=5",
+  "date": "2026-12-11T08:00:00Z",
+  "source": "El Periódico",
+  "snippet": "Una trama de estibadores corruptos sacaba cocaína del Port de Barcelona para tres bandas de narcotraficantes El Periódico",
+  "lang": "es",
+  "sig": 17,
+  "why": "capture",
+  "v": 2,
+  "ll": [
+   41.389,
+   2.159
+  ],
+  "place": "Barcelona, Spain",
+  "lvl": "town",
+  "iso": "ESP",
+  "country": "Spain",
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "subs": "Southern Europe"
+ },
+ {
   "title": "El juez manda a prisión a cuatro de los detenidos por infiltrar el narco en el puerto de Valencia",
   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQUzY3UEF6YmhnUGF5MWpqYkxlWHhuX2tYc2ZqeHdmcV9lZHZHRTQ5eFE3bVoxTG5LREIwYVVvdmFVb0d1S1huM3NoZG1HWlI1VlNTQXdUbEYxRkdBcDNteHJyZGQ3Q1Y2anVMQlpXN1dBbVRQU1RSM2haZjF2OVV6Y3JvUEJkSW9FbHBJbXVHd0VZNWVIQlliQ2Nrb1NJVEtra2FDTXg2TXFEamZOdHBVZGhGWUV2VnVicTI3SXlONVFFQk95TXZGTk1rbTRDWkxxT2llRUd6ZmNyX0NoMVEwenc5c2ZQNGpJMVJjYXZXZG5IRXFIY0NrekdfUdIBjwJBVV95cUxOem5ycWM3cDVIN2thczVjTFdiSm5EckduQXNjTEVZZVZ2MEJiQkxXaEVFYU00TllGT0tzdE9CQ1dVSFRBV0lHV1pjQ3hYQXVDZzgxblRPV2dTbm5wN2luQlR3XzkwbVdLdGFSNUphV1ZjaE81aU1vYklaS0ZsOTFWekhTNnZuN1RubUw0RkZFLWY1SE9LSkdTY2Q1MGd2V2JYZnJjN1dNZzdSX1JuNFZuV1RvbE5Bb3ZTM2xBeWhURGlxTENBTHRjelpNLTBUZjlWOEJRN0hVT2VrWXp3RDVnSVE5QWNTLWFNYzY2OTdONVc0eHkwekxkc1NHSWFFWXJSaml3RHNXb3lKOUs1XzVF?oc=5",
   "date": "2026-12-11T08:00:00Z",
@@ -1242,26 +1308,26 @@
   "subs": "Southern Europe"
  },
  {
-  "title": "Una trama de estibadores corruptos sacaba cocaína del Port de Barcelona para tres bandas de narcotraficantes",
-  "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxObVBJSnJaYU5Dd042YlJPblJVdlRocXlrdXJuMUg4NlMxZFozYzRxTFE5RVdCRzFBcE9ISU1TbUJ3X2RXdW1SRjRNREkzM2NmN1pwcHkwRmhoWFJwQ0FBMUFrb01BWnhTaDJGMDZYSWE1XzYyaldQbHBKb05wTGl4T3YyLVBTUXo0THAtS3NMUEpNVk83dzcyZWFvejdCczFhcHdUQlJ2eGEyOWttTk5RNzhhTmpacVQ5OFRyVi0xVzBpZTQyMThHNUZSbVlaWlR1d21sNy13RV9wc3NoM2h2MVZaZjlfSWs4aXlzeG9aSS02Y014aTY4emhpaExsX2M0cGd2Y1JB0gGGAkFVX3lxTE94eUM5Zm03LXNFWjd1ZjVMMXFfYmpJbTIwQThWYzZEV1J6SUlTclkwdEVtck9DM1RKay1PNEhpVGJkUktCVWdKMlI2UmZXaG9OT1dSbWlPRXJYTHY3Y3ZXTXVDbEtVTkwyY3lsay1nN19DdmFYSmk3NmtHYUFtdG9HQllVcHVVSHdHWGZCX3g0OTRmRHNaTDNITDZEUUIxTnc0OXFCRjRtakVyci1uZi1OZVVqcXI3Uk41Mm9yLWU2MmhvV09vdlZROHpaNTNCdno1OUtWa0t2aDlrQm9YSy0yeHFCQ3BUTkhQVW5Qc2ZDS0Jua0FYdkJJU0hQVzdNcTBCdUF4b3c?oc=5",
-  "date": "2026-12-11T08:00:00Z",
-  "source": "El Periódico",
-  "snippet": "Una trama de estibadores corruptos sacaba cocaína del Port de Barcelona para tres bandas de narcotraficantes El Periódico",
-  "lang": "es",
-  "sig": 17,
+  "title": "Politieke corruptie en verwevenheid met georganiseerde misdaad herkenbaar voor Caribische eilanden",
+  "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxObUpYd1RHNEtUc3FITHpNdDFJR2dBallIQ01ycVFhbVFIRUd6aGtjaF9UU1J1S0hXLVpJcEN1cWJETjh3VXozQVJLcTV1aFItbi1BSE9lMXpLMTRSaTE4VEhSMzgxellqVUJkczJvVklDbDN0TlB2S1BqU3Y0cjBDZHNSX3RONXhjS0hHczBiNy1Ib1JUWTBfdWpyWkhocldDMHQzSDlCTXNZSS1PYVhSeVRfb0J1OFJiblJ5bzJGTW94X184RDVZMDE2SmFmclk4M0VVaVgxODVtOHBzbE1JemE0S1Jkdw?oc=5",
+  "date": "2026-12-11T06:55:00Z",
+  "source": "Curacao.nu",
+  "snippet": "Politieke corruptie en verwevenheid met georganiseerde misdaad herkenbaar voor Caribische eilanden Curacao.nu",
+  "lang": "nl",
+  "sig": 12,
   "why": "capture",
   "v": 2,
   "ll": [
-   41.389,
-   2.159
+   52.096,
+   5.324
   ],
-  "place": "Barcelona, Spain",
-  "lvl": "town",
-  "iso": "ESP",
-  "country": "Spain",
+  "place": "Netherlands",
+  "lvl": "edition",
+  "iso": "NLD",
+  "country": "Netherlands",
   "region": "Europe",
-  "subregion": "Southern Europe",
-  "subs": "Southern Europe"
+  "subregion": "Western Europe",
+  "subs": "Western Europe"
  },
  {
   "title": "ملتقى شرطة دبي يناقش التحديات المستقبلية \"لمواجهة جرائم المخدرات وغسل الأموال\"",
@@ -1396,28 +1462,6 @@
   "subs": "Western Africa"
  },
  {
-  "title": "La Policía Nacional detiene a Antolín Goya en una operación contra la corrupción y el narcotráfico",
-  "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOVXl3QnJ6ZjdhenRzZ01kNlh0LXUySXQwVm9TMUFIZFdyUUVHRkhvUmhLZFZEeVdWRlNYdE52bDRIcXBNaHE0T1B1Ymx2MldvZURBM1E2OURfUmJya3lyQk1ac3VQbkpoU21MYWRHMWFsUFVnRDVlVlNWUFNZQzlJQ1pkS1oxd0N2WDJjb0dXcmtVd2tOdXBYeVZCVUY0a0drYzBCNjBzMGdtWFVhandSdTNTSGtQMmFUZVVnTGV5dWdnQTE1VVBpdE5RNExIbm1yRGVhekplYzdTSjBNOXJMS3hOZUhIM2RzR0h3ZdIBgAJBVV95cUxPbWFvdDRvRi16X0YtcFJhdENWZ1kxUWljbmpPX0Q2aVBCQlhYRXltbU9FMkFFcUNLcllhMW9BYWhpRkt0Y0pmVWQ1NVBKMk9Hc2dKMkJERTZEdHUxbmdDa3F4cVd0MEZiNDZiaU56eGh0VjN0N3ZBeFJldUpsM2NGSWQtdHRnZVJhMGptYkg3d2Q1bVFsWlFLQ2JWMFh2U1NmRWZfRzUybURIRm5ITURfSzY4X3QwSVZyZk8xaGRVUkNhOGlpRmdIeXNfLUhiZy1fMkR2bUYxbWw1dmloYkFxMXgxVU9aY3lZRWcwQkZJSVk3NFZMLTh3Z0NwYWFoLU5O?oc=5",
-  "date": "2026-12-10T08:00:00Z",
-  "source": "Cadena SER",
-  "snippet": "La Policía Nacional detiene a Antolín Goya en una operación contra la corrupción y el narcotráfico Cadena SER",
-  "lang": "es",
-  "sig": 12,
-  "why": "capture",
-  "v": 2,
-  "ll": [
-   -12.911,
-   -73.01
-  ],
-  "place": "Peru",
-  "lvl": "edition",
-  "iso": "PER",
-  "country": "Peru",
-  "region": "Americas",
-  "subregion": "South America",
-  "subs": "South America"
- },
- {
   "title": "La Policía Nacional extiende a Canarias una operación contra el narcotráfico y la corrupción portuaria",
   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOa1l0bkVReGNCcVRTSDRVaEpxSFhCdkFHUDUxa3VFYTZXRE9oM1B0Q3ZrXzQxQThsOWgyYklsaVNEeTlEaFJZX01BWEFEenBqRldxWU4tS3JfZkVDRFB4THk0bHNkNW90eGZHRTR3Q2Y4aXFNLXVaNnR5cmcwdjBsWXBMbV9WeE96cU5mZWRGTkxWVnhBWkRoU1BwREZmMURFWHZMZk5iaDdubzTSAbABQVVfeXFMUDh3UUlfU29OOW0xV0dObjFfdlVGSEM5YlgzekNZclhOQjBsRU03VGpVOGdqZ2thdDZRRlFIQldzYUxUaHFKQWpLVEZsWUZScTFWWE11N1JZY2RfUEd6eE41ZkVqX3RwYkpVZWFLYVRnZGh4Nk9PUzB1TGJ1V1JON0cybFJNSFlGMjVqd28xbDJ4NWlDbG1pTVFsRWc0WVdYTldqN2pGUjFoR3czWUV0YUw?oc=5",
   "date": "2026-12-10T08:00:00Z",
@@ -1438,6 +1482,28 @@
   "region": "Europe",
   "subregion": "Southern Europe",
   "subs": "Southern Europe"
+ },
+ {
+  "title": "La Policía Nacional detiene a Antolín Goya en una operación contra la corrupción y el narcotráfico",
+  "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOVXl3QnJ6ZjdhenRzZ01kNlh0LXUySXQwVm9TMUFIZFdyUUVHRkhvUmhLZFZEeVdWRlNYdE52bDRIcXBNaHE0T1B1Ymx2MldvZURBM1E2OURfUmJya3lyQk1ac3VQbkpoU21MYWRHMWFsUFVnRDVlVlNWUFNZQzlJQ1pkS1oxd0N2WDJjb0dXcmtVd2tOdXBYeVZCVUY0a0drYzBCNjBzMGdtWFVhandSdTNTSGtQMmFUZVVnTGV5dWdnQTE1VVBpdE5RNExIbm1yRGVhekplYzdTSjBNOXJMS3hOZUhIM2RzR0h3ZdIBgAJBVV95cUxPbWFvdDRvRi16X0YtcFJhdENWZ1kxUWljbmpPX0Q2aVBCQlhYRXltbU9FMkFFcUNLcllhMW9BYWhpRkt0Y0pmVWQ1NVBKMk9Hc2dKMkJERTZEdHUxbmdDa3F4cVd0MEZiNDZiaU56eGh0VjN0N3ZBeFJldUpsM2NGSWQtdHRnZVJhMGptYkg3d2Q1bVFsWlFLQ2JWMFh2U1NmRWZfRzUybURIRm5ITURfSzY4X3QwSVZyZk8xaGRVUkNhOGlpRmdIeXNfLUhiZy1fMkR2bUYxbWw1dmloYkFxMXgxVU9aY3lZRWcwQkZJSVk3NFZMLTh3Z0NwYWFoLU5O?oc=5",
+  "date": "2026-12-10T08:00:00Z",
+  "source": "Cadena SER",
+  "snippet": "La Policía Nacional detiene a Antolín Goya en una operación contra la corrupción y el narcotráfico Cadena SER",
+  "lang": "es",
+  "sig": 12,
+  "why": "capture",
+  "v": 2,
+  "ll": [
+   -12.911,
+   -73.01
+  ],
+  "place": "Peru",
+  "lvl": "edition",
+  "iso": "PER",
+  "country": "Peru",
+  "region": "Americas",
+  "subregion": "South America",
+  "subs": "South America"
  },
  {
   "title": "Anlagebetrug Fernzugriff: AnyDesk-Missbrauch, Kredite und Geldwäsche im eigenen Namen – Hilfe bei Bank, Schufa und StA",
@@ -2120,11 +2186,33 @@
   "subs": "South America"
  },
  {
+  "title": "Detienen a 29 gendarmes por presunta red de corrupción y narcotráfico en cárceles de Chile",
+  "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPYzBDS1hldjRFbWlQQ3pmbkQwU0JiWEo0cE04UjBsaTNtV2laUlcyak9JSDR3bnpZZjBnOHRjeFA1ODJ5WjRUYy1EQW1qR2tYNFphcE1GUHRBbkJfMjA4dzU0VTA4NE84V015YmdMdW04TU03bG5JcC1taFhkcWg3djlONXVRYk5hN0x2VmNPWjdaRV9vcXZMM0VnSkpRR3NNVElVWlloVEpJTENucV90Q0tpQjhNVVdGS29RTENsMjMtRUxCemFuV3ZXWnFsbm82R1dINU51MF9uRzlLWDY4VnU5QVo?oc=5",
+  "date": "2026-12-03T11:06:16Z",
+  "source": "Radio Agricultura",
+  "snippet": "Detienen a 29 gendarmes por presunta red de corrupción y narcotráfico en cárceles de Chile Radio Agricultura",
+  "lang": "es",
+  "sig": 13,
+  "why": "capture",
+  "v": 2,
+  "ll": [
+   -23.331,
+   -69.227
+  ],
+  "place": "Chile",
+  "lvl": "country",
+  "iso": "CHL",
+  "country": "Chile",
+  "region": "Americas",
+  "subregion": "South America",
+  "subs": "South America"
+ },
+ {
   "title": "UAE central bank finds anti-money laundering violations at Pakistani lender UBL's branches",
-  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWHI4WGhSeEI4VjdHTE9uWmFRZ2RwVmxoMlZlTlU1RnNjd2k5bzNLVXhNV0NQV3R1MnNuSlZhTEhCaEVWZUhUSUxFNVNjVEVLZjNjUFJ0YmVzZGdfMUJ0M2dBclBLaDI3cEo1QjJQcWtEcHJMZWFYOWZzdDJRWlRCclFRay0tQW5LN2ZLcXFXck9VSFFyZGE3YkZ3QUFIMXU0WllUYXlGREFQb0hnRGZRWU14ZW9YY29NTTROQW5hQW9pN19yRUZieHJFZw?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1JdXo4TTBJTklJTm82bkJwbGZCOGpxbTYtaC1GZFIybHhzWWM1RmtydGZaZGpFc3lwb19kcnBORHhZSXBVOGF1ekNOT1cyTmt3?oc=5",
   "date": "2026-12-03T08:00:00Z",
-  "source": "Reuters",
-  "snippet": "UAE central bank finds anti-money laundering violations at Pakistani lender UBL's branches Reuters",
+  "source": "The Edge Malaysia",
+  "snippet": "UAE central bank finds anti-money laundering violations at Pakistani lender UBL's branches The Edge Malaysia",
   "lang": "en",
   "sig": 14,
   "why": "capture",
@@ -2390,6 +2478,28 @@
   "source": "Infobanknews",
   "snippet": "Skandal Pencucian Uang Ueno Bank Meluas, Mantan Ibu Negara Paraguay Ditangkap Infobanknews",
   "lang": "id",
+  "sig": 14,
+  "why": "capture",
+  "v": 2,
+  "ll": [
+   -21.712,
+   -60.154
+  ],
+  "place": "Paraguay",
+  "lvl": "country",
+  "iso": "PRY",
+  "country": "Paraguay",
+  "region": "Americas",
+  "subregion": "South America",
+  "subs": "South America"
+ },
+ {
+  "title": "Leticia Ocampos: Paraguay's ex-first lady charged with money laundering after Ueno bank collapse",
+  "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9SZl9GeHZpT1g1WTZqMVJsbzI3LUprY2poYldPdDdTSDZYVU5RMUJqRmRTUVZacGdseUxINlJHaVFsbVlhS0dwbjM4LWxNVlgxMjFtREdvUzhZVlU?oc=5",
+  "date": "2026-12-02T08:00:00Z",
+  "source": "BBC",
+  "snippet": "Leticia Ocampos: Paraguay's ex-first lady charged with money laundering after Ueno bank collapse BBC",
+  "lang": "en",
   "sig": 14,
   "why": "capture",
   "v": 2,
@@ -2938,16 +3048,16 @@
   "why": "capture",
   "v": 2,
   "ll": [
-   15.08,
-   -14.65
+   51.034,
+   2.377
   ],
-  "place": "Senegal",
-  "lvl": "edition",
-  "iso": "SEN",
-  "country": "Senegal",
-  "region": "Africa",
-  "subregion": "Western Africa",
-  "subs": "Western Africa"
+  "place": "Dunkirk, France",
+  "lvl": "town",
+  "iso": "FRA",
+  "country": "France",
+  "region": "Europe",
+  "subregion": "Western Europe",
+  "subs": "Western Europe"
  },
  {
   "title": "Rüşvet, firar ve kokain: Alanya'da emniyet affetmedi",
@@ -3082,28 +3192,6 @@
   "subs": "Western Asia"
  },
  {
-  "title": "الجمارك تحيل 17 شركة إلى مكافحة غسل الأموال وتلاحق 15 أخرى",
-  "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9nVXFhNWNpTEJuYzgzUFhDazFTR0NWUFpLM1FQUFZRc0RmMHJIYWYxam9LdEZHWHpCQXB5bExQcHhSc3p6Y3c?oc=5",
-  "date": "2026-11-22T08:00:00Z",
-  "source": "جريدة المدى",
-  "snippet": "الجمارك تحيل 17 شركة إلى مكافحة غسل الأموال وتلاحق 15 أخرى جريدة المدى",
-  "lang": "ar",
-  "sig": 14,
-  "why": "capture",
-  "v": 2,
-  "ll": [
-   23.441,
-   54.28
-  ],
-  "place": "United Arab Emirates",
-  "lvl": "edition",
-  "iso": "ARE",
-  "country": "United Arab Emirates",
-  "region": "Asia",
-  "subregion": "Western Asia",
-  "subs": "Western Asia"
- },
- {
   "title": "الجمارك تحيل ملفات 17 شركة إلى مكتب مكافحة غسل الأموال وتمويل الإرهاب » وكالة الانباء العراقية (واع) | اخبار العراق",
   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1femdIVjFIWE91QWxfSk9lMjRCaDN2NW1RQmdPZ2I4dFREdzVmY3RlOGRXY0VjRTZYOGY5a2pZTXFxRmxHaGpTOU0wYklNa3c?oc=5",
   "date": "2026-11-22T08:00:00Z",
@@ -3133,6 +3221,28 @@
   "snippet": "إحالة 17 شركة لمكتب مكافحة غسل الأموال وتمويل الإرهاب الترا العراق",
   "lang": "ar",
   "sig": 12,
+  "why": "capture",
+  "v": 2,
+  "ll": [
+   23.441,
+   54.28
+  ],
+  "place": "United Arab Emirates",
+  "lvl": "edition",
+  "iso": "ARE",
+  "country": "United Arab Emirates",
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "subs": "Western Asia"
+ },
+ {
+  "title": "الجمارك تحيل 17 شركة إلى مكافحة غسل الأموال وتلاحق 15 أخرى",
+  "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9nVXFhNWNpTEJuYzgzUFhDazFTR0NWUFpLM1FQUFZRc0RmMHJIYWYxam9LdEZHWHpCQXB5bExQcHhSc3p6Y3c?oc=5",
+  "date": "2026-11-22T08:00:00Z",
+  "source": "جريدة المدى",
+  "snippet": "الجمارك تحيل 17 شركة إلى مكافحة غسل الأموال وتلاحق 15 أخرى جريدة المدى",
+  "lang": "ar",
+  "sig": 14,
   "why": "capture",
   "v": 2,
   "ll": [
@@ -3218,16 +3328,16 @@
   "why": "capture",
   "v": 2,
   "ll": [
-   52.314,
-   -1.249
+   39.168,
+   -98.442
   ],
-  "place": "United Kingdom",
+  "place": "United States",
   "lvl": "edition",
-  "iso": "GBR",
-  "country": "United Kingdom",
-  "region": "Europe",
-  "subregion": "Northern Europe",
-  "subs": "Northern Europe"
+  "iso": "USA",
+  "country": "United States",
+  "region": "Americas",
+  "subregion": "North America",
+  "subs": "North America"
  },
  {
   "title": "Investigan por lavado de dinero a banco alemán socio de Solaria",
@@ -3450,28 +3560,6 @@
   "subs": "North America"
  },
  {
-  "title": "'Inside Deutsche Bank': How the banking giant found out it had acted as an intermediary for a huge money-laundering network",
-  "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOUldOMkIyUzZveEVoSmtZcDdrbEp1bXdmdmlsUnZNRWFMZEl3cVhydGVvc1dVZXNieW5sOWp0SXBEb3VtQTVRVS1TNWZwWTFIdGg5bUQ2REVBUU9nZTZFYTI2STc5ZzIyT0k4dGhfSDk0cVc3SWZRUm5aZVRseUhrcGplckxrYTExU0d1N0J0Sm5HR0FiNjhJWnQyb0M0SEJ4V2JZcmQyWEtPUzM0enN6X0V5RGlfY3VhdWpqZXBwdWNEMHZGOUZiMWxORmN1ejF0S3NsZUduN3M3ZHpzRHdFRmRGR2RGZzg2ZEJtM2JSV2xFQUhock9iZUQyTjVXbHdkcTUxN1UwUXZXR3dHRkxodVBVc3ZlNWJyZzVZU3VFRQ?oc=5",
-  "date": "2026-11-18T08:00:00Z",
-  "source": "Le Monde.fr",
-  "snippet": "'Inside Deutsche Bank': How the banking giant found out it had acted as an intermediary for a huge money-laundering network Le Monde.fr",
-  "lang": "en",
-  "sig": 14,
-  "why": "capture",
-  "v": 2,
-  "ll": [
-   39.168,
-   -98.442
-  ],
-  "place": "United States",
-  "lvl": "edition",
-  "iso": "USA",
-  "country": "United States",
-  "region": "Americas",
-  "subregion": "North America",
-  "subs": "North America"
- },
- {
   "title": "Northmill Bank fined in Sweden for anti-money laundering failures",
   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVDdqeHhEamJxcTBfX0ZEODFmM1FmdFNwTWs5S2xNN1AxVzI1cDhlbkJwR2p4VXNNTHFrQUJVcE9mbU0tdm1PVnlpbEZHZ0taSnV0OFE4U2w3a0VYSUptQ2pFODYwQXBFaG1yYkFSX0tfa1BrSFJfRVVsT2NDMGl4NFcyT2tLMjVDLXh5UmJSTTBudHJESURnU1U3bVg5NEd5YXpHeVR5dlhDbkFN0gFaQVVfeXFMUGFHNTktRUF3UkhzU0pjOENEN05WbURlX3VsM3R0dGJNSXJSNkhYTlpJS1dFcXRSMmY3Y0tDUFZPdFJjSmVXSlBkNUxIRWFSRndTOTJSZFUwbVVn?oc=5",
   "date": "2026-11-18T08:00:00Z",
@@ -3514,6 +3602,28 @@
   "region": "",
   "subregion": "",
   "subs": ""
+ },
+ {
+  "title": "'Inside Deutsche Bank': How the banking giant found out it had acted as an intermediary for a huge money-laundering network",
+  "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOUldOMkIyUzZveEVoSmtZcDdrbEp1bXdmdmlsUnZNRWFMZEl3cVhydGVvc1dVZXNieW5sOWp0SXBEb3VtQTVRVS1TNWZwWTFIdGg5bUQ2REVBUU9nZTZFYTI2STc5ZzIyT0k4dGhfSDk0cVc3SWZRUm5aZVRseUhrcGplckxrYTExU0d1N0J0Sm5HR0FiNjhJWnQyb0M0SEJ4V2JZcmQyWEtPUzM0enN6X0V5RGlfY3VhdWpqZXBwdWNEMHZGOUZiMWxORmN1ejF0S3NsZUduN3M3ZHpzRHdFRmRGR2RGZzg2ZEJtM2JSV2xFQUhock9iZUQyTjVXbHdkcTUxN1UwUXZXR3dHRkxodVBVc3ZlNWJyZzVZU3VFRQ?oc=5",
+  "date": "2026-11-18T08:00:00Z",
+  "source": "Le Monde.fr",
+  "snippet": "'Inside Deutsche Bank': How the banking giant found out it had acted as an intermediary for a huge money-laundering network Le Monde.fr",
+  "lang": "en",
+  "sig": 14,
+  "why": "capture",
+  "v": 2,
+  "ll": [
+   0.4,
+   37.892
+  ],
+  "place": "Kenya",
+  "lvl": "edition",
+  "iso": "KEN",
+  "country": "Kenya",
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "subs": "Eastern Africa"
  },
  {
   "title": "Filtración del Deutsche Bank apunta a un blanqueo de capitales",
@@ -3790,16 +3900,16 @@
   "why": "capture",
   "v": 2,
   "ll": [
-   52.314,
-   -1.249
+   39.168,
+   -98.442
   ],
-  "place": "United Kingdom",
+  "place": "United States",
   "lvl": "edition",
-  "iso": "GBR",
-  "country": "United Kingdom",
-  "region": "Europe",
-  "subregion": "Northern Europe",
-  "subs": "Northern Europe"
+  "iso": "USA",
+  "country": "United States",
+  "region": "Americas",
+  "subregion": "North America",
+  "subs": "North America"
  },
  {
   "title": "Sudan’s central bank freezes dozens of accounts over money laundering",
@@ -4154,28 +4264,6 @@
   "subs": "North America"
  },
  {
-  "title": "Eks Plt Bupati Sabu Raijua Tersangka Korupsi, Langsung Ditahan",
-  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZHdxU3BPbFZhMWhmUDlRMTZ0M2ZHcmdzUFZESW1DZnJ5U0lDdDM5QTU3N2R5TzdFcGJsRnRGdVc4RDhzdWVJWHZJb3dsb3R5WEJYZG1pdWtZRjdJWUZYRU1ubHRnOU8zZzV0R0I1elpWc1dHa21WZjRzeUhKd0VRTnpQTWRGdlNQMFhLM0k4SDfSAZMBQVVfeXFMUHNBYVk2cGpIbFJxeGM4MkxBU1ZPQW9TZFE2LTZ5SmpLUnRkTmhVLWhDXzlCUnZ2ajRYd081NWJ4OTl1eXdWR2JwYWlzak9iODZ6c3NJNERybVktQVFZNXpLZFM5QTIzd2pmakcweVNQaWVwZ3YtTmNOV3lnbGVLVHJTLTVFdE1rdGZiMDZSQmtrZzhF?oc=5",
-  "date": "2026-11-17T08:00:00Z",
-  "source": "JPNN.com",
-  "snippet": "Eks Plt Bupati Sabu Raijua Tersangka Korupsi, Langsung Ditahan JPNN.com",
-  "lang": "id",
-  "sig": 15,
-  "why": "capture",
-  "v": 2,
-  "ll": [
-   -10.51,
-   121.84
-  ],
-  "place": "Sabu Raijua, Indonesia",
-  "lvl": "region",
-  "iso": "IDN",
-  "country": "Indonesia",
-  "region": "Asia",
-  "subregion": "South-Eastern Asia",
-  "subs": "South-Eastern Asia"
- },
- {
   "title": "Sebuah video yang memperlihatkan sejumlah tersangka kasus narkoba makan bersama anggota kepolisian di sebuah restoran mewah di Kota Medan viral di media sosial. Dalam rekaman yang beredar, terlihat para tersangka mengenakan kaus oranye bertuliskan tahanan sedang menikmati hidangan bersama sejumlah anggota polisi dalam satu meja. Video tersebut kemudian menuai perhatian warganet. Kabid Humas Polda Sumatera Utara, Kombes Pol Ferry Walintukan, membenarkan adanya kegiatan tersebut. Ia menjelaskan, peristiwa itu berlangsung di Restoran Kembang, Jalan Medan–Tanjung Morawa, Kecamatan Medan Amplas, Kota Medan, Senin (16/11/2026). Menurut Ferry, kegiatan makan bersama tersebut dilaksanakan setelah konferensi pers pengungkapan kasus narkoba di Mapolda Sumut. Rilis kasus itu dipimpin langsung Kapolda Sumut Irjen Pol Sonny Irawan dan dihadiri sejumlah Kapolres.",
   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMXNtaG5YUjU5Y1pDRUU5TUJTRkM4Q2xJQmR5WXE5a3VuOTdLY0p6WTFSSTMxQkRSWUlCSVI2WG53b21EaHI4Z3pHckMybDFiZ1Vrem8xMUpJVmQxQ2EzNW80TlZNWWFjWkk0RDBuUnc0YzZTWlNBUTV3LU9BOE9raDZuSjJaZnZ5UkktZkdjZF9maTFxWFowMjFZRWxORk9NVl9zQWpwanAwUDBCcTltcEpMTk5qNHkyMGlLcXAwb1hGTm5pNGdFRmlkRElONXAzc3g5TFhpSFFxMlU?oc=5",
   "date": "2026-11-17T08:00:00Z",
@@ -4196,28 +4284,6 @@
   "region": "Asia",
   "subregion": "South-Eastern Asia",
   "subs": "South-Eastern Asia"
- },
- {
-  "title": "Archived: Co-owner of Los Angeles-area toy company sentenced in drug money laundering case",
-  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOa3d6cUxaQWtlM0Q4YUtwNU5NV09tLVhQaTB3bVB2NlAwaERmVFdGaHJjNm9uaTlrOVZWOWFUZ2Nzc01WOXF4emZVNllta2hkd2p6ZjdRMk1fQXp5amVTV3UwYktKNjJ6S05YUks4TktvdmYxZGJZeElseFI3Qk0xV1p6SmRFblBTWU1ON3h1N3EyMzR5azB0b3BkOHRmSDdCZ1M4NDJnU3RZU0FK?oc=5",
-  "date": "2026-11-16T08:00:00Z",
-  "source": "ICE | U.S. Immigration and Customs Enforcement (.gov)",
-  "snippet": "Archived: Co-owner of Los Angeles-area toy company sentenced in drug money laundering case ICE | U.S. Immigration and Customs Enforcement (.gov)",
-  "lang": "en",
-  "sig": 17,
-  "why": "capture",
-  "v": 2,
-  "ll": [
-   39.168,
-   -98.442
-  ],
-  "place": "United States",
-  "lvl": "edition",
-  "iso": "USA",
-  "country": "United States",
-  "region": "Americas",
-  "subregion": "North America",
-  "subs": "North America"
  },
  {
   "title": "B.C. attorney general orders ICBC to investigate claims linked to casino money-laundering probe",
@@ -4262,6 +4328,28 @@
   "region": "Africa",
   "subregion": "Southern Africa",
   "subs": "Southern Africa"
+ },
+ {
+  "title": "Archived: Co-owner of Los Angeles-area toy company sentenced in drug money laundering case",
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOa3d6cUxaQWtlM0Q4YUtwNU5NV09tLVhQaTB3bVB2NlAwaERmVFdGaHJjNm9uaTlrOVZWOWFUZ2Nzc01WOXF4emZVNllta2hkd2p6ZjdRMk1fQXp5amVTV3UwYktKNjJ6S05YUks4TktvdmYxZGJZeElseFI3Qk0xV1p6SmRFblBTWU1ON3h1N3EyMzR5azB0b3BkOHRmSDdCZ1M4NDJnU3RZU0FK?oc=5",
+  "date": "2026-11-16T08:00:00Z",
+  "source": "ICE | U.S. Immigration and Customs Enforcement (.gov)",
+  "snippet": "Archived: Co-owner of Los Angeles-area toy company sentenced in drug money laundering case ICE | U.S. Immigration and Customs Enforcement (.gov)",
+  "lang": "en",
+  "sig": 17,
+  "why": "capture",
+  "v": 2,
+  "ll": [
+   0.4,
+   37.892
+  ],
+  "place": "Kenya",
+  "lvl": "edition",
+  "iso": "KEN",
+  "country": "Kenya",
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "subs": "Eastern Africa"
  },
  {
   "title": "Tribunal Italiano Somete a Filial del Banco Revolut a Supervisión por Blanqueo de Capitales",
@@ -4484,28 +4572,6 @@
   "subs": "Southern Europe"
  },
  {
-  "title": "Revolut, la banca digitale commissariata per riciclaggio. Servizi e clienti: che cosa succede ora",
-  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNEFEdVpyX2dCb2R1VlNndEU5QzBlaENhakRjRlJNdWRjdjBmNThYRHZIeXFMbWRYaFQ2a1RVUk9MTlFKTUwwMHpEdDhHYmcxOTFwRnZlRnVDMXZLNXFONmxBdEdTb2k4N1BFeGdFajc5S0tDdEFQMnBXNVFCTmlZS3gyeXh3SV9YUXc5VEhobEdKd3FFeXFFSmlyc203U3loT0NidmZ3Vnhycm11c2V0dFRJM0dkT0dlVW84akx6SExzU3NZb01HV3FhQQ?oc=5",
-  "date": "2026-11-16T08:00:00Z",
-  "source": "LaMiaFinanza",
-  "snippet": "Revolut, la banca digitale commissariata per riciclaggio. Servizi e clienti: che cosa succede ora LaMiaFinanza",
-  "lang": "it",
-  "sig": 14,
-  "why": "capture",
-  "v": 2,
-  "ll": [
-   45.104,
-   10.705
-  ],
-  "place": "Italy",
-  "lvl": "edition",
-  "iso": "ITA",
-  "country": "Italy",
-  "region": "Europe",
-  "subregion": "Southern Europe",
-  "subs": "Southern Europe"
- },
- {
   "title": "La banca centrale del Brasile affronta critiche per le dichiarazioni sul riciclaggio di denaro tramite stablecoin",
   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdEFFeHVjeWZqUGNLMFJhbEVZZFVZMTJBVXpqRnhaQ1NZN2puMUFPclByMjMtUXdYb2lWZUFtdUswWnhNV2UtbkgyejctTl9JNVJfU1RhZW9Hc0M1QXUxc0gwNjY1eGxoSkFpa0EtX2ZkcWJwaTJHaldmZ3RPb1ZZa1EwYUdNYUM5WlBmczU0ZmdXcDVQMGtLSGhteExYTWxkbHpmUHR5N285ZzRqMU9LX21BYjFPLTlJV0xoenFLNjE4dVE?oc=5",
   "date": "2026-11-16T08:00:00Z",
@@ -4528,6 +4594,28 @@
   "subs": "South America"
  },
  {
+  "title": "Revolut, la banca digitale commissariata per riciclaggio. Servizi e clienti: che cosa succede ora",
+  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNEFEdVpyX2dCb2R1VlNndEU5QzBlaENhakRjRlJNdWRjdjBmNThYRHZIeXFMbWRYaFQ2a1RVUk9MTlFKTUwwMHpEdDhHYmcxOTFwRnZlRnVDMXZLNXFONmxBdEdTb2k4N1BFeGdFajc5S0tDdEFQMnBXNVFCTmlZS3gyeXh3SV9YUXc5VEhobEdKd3FFeXFFSmlyc203U3loT0NidmZ3Vnhycm11c2V0dFRJM0dkT0dlVW84akx6SExzU3NZb01HV3FhQQ?oc=5",
+  "date": "2026-11-16T08:00:00Z",
+  "source": "LaMiaFinanza",
+  "snippet": "Revolut, la banca digitale commissariata per riciclaggio. Servizi e clienti: che cosa succede ora LaMiaFinanza",
+  "lang": "it",
+  "sig": 14,
+  "why": "capture",
+  "v": 2,
+  "ll": [
+   45.104,
+   10.705
+  ],
+  "place": "Italy",
+  "lvl": "edition",
+  "iso": "ITA",
+  "country": "Italy",
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "subs": "Southern Europe"
+ },
+ {
   "title": "PENYIDIK KEJARI SABU RAIJUA TETAPKAN MANTAN PLT. BUPATI SABU RAIJUA SEBAGAI TERSANGKA",
   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNOWtEZ0R6RG5DZ3U1S0s2ejJPcjFHWFpJZVRGWk9mSElUWW8zcXRTc1ZFdWtiYVhwS1dlWkUybzhuSTA1R1BtVWtjUFZvRVZCdkRhWlZES0Uzc1k3Zlp3eVEzYUdjcXlZYzV6RFhVOWhCUVhPOXFubDEyWGdDR0RSVXoxbEE4UkVKWVBXdTdRdWlQX3FyTGlObE1OYW9xRlo4cEpDbjJrTW9xaU9PSmgtNnFCLTZtQUVDR0tlY0NfZmV4dVpVWmtkR3lLYlo1b0VD?oc=5",
   "date": "2026-11-16T08:00:00Z",
@@ -4543,6 +4631,28 @@
   ],
   "place": "Sabu Raijua, Indonesia",
   "lvl": "region",
+  "iso": "IDN",
+  "country": "Indonesia",
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "subs": "South-Eastern Asia"
+ },
+ {
+  "title": "Mantan Plt Bupati Sabu ditetapkan sebagai tersangka korupsi",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSXNfRS1HV19jZXBPSmdBRTJtb3l5TWNjU1FMa2Q5bUpHNy05dld6d19BVjMzV3JnUElDdE0zTWlqRHZSTTdldWhxQzMyODliTmdfZjB6eXBZUFlTdm5jOGhqd1hsM25GazJyQWdFOVhoT21nazdkcTltNGtRdncxRjNhU1NZSFZoM09MWWhtU2FqTllzenUtTDFUYkE1cVptQ3JNQWZR?oc=5",
+  "date": "2026-11-16T08:00:00Z",
+  "source": "ANTARA News",
+  "snippet": "Mantan Plt Bupati Sabu ditetapkan sebagai tersangka korupsi ANTARA News",
+  "lang": "id",
+  "sig": 15,
+  "why": "capture",
+  "v": 2,
+  "ll": [
+   -1.002,
+   114.104
+  ],
+  "place": "Indonesia",
+  "lvl": "edition",
   "iso": "IDN",
   "country": "Indonesia",
   "region": "Asia",
@@ -4599,28 +4709,6 @@
   "date": "2026-11-16T08:00:00Z",
   "source": "lintas ntt",
   "snippet": "Mantan Plt Bupati Sabu Raijua Ditahan Terkait Dugaan Korupsi Senilai Rp3,88 Miliar lintas ntt",
-  "lang": "id",
-  "sig": 15,
-  "why": "capture",
-  "v": 2,
-  "ll": [
-   -10.51,
-   121.84
-  ],
-  "place": "Sabu Raijua, Indonesia",
-  "lvl": "region",
-  "iso": "IDN",
-  "country": "Indonesia",
-  "region": "Asia",
-  "subregion": "South-Eastern Asia",
-  "subs": "South-Eastern Asia"
- },
- {
-  "title": "Mantan Plt Bupati Sabu Raijua Jadi Tersangka Korupsi Rp3,8 Miliar, Langsung Dijebloskan ke Rutan",
-  "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOU0JwQXlIS2w2eWt5SFZfYUhsRnBZT1NoT0ZsdXVwbndENWNWREk1eW5saTJLLWJ3S2xTTDlIMThqb0Q4cTlSUm9wek9NNGM1MlUyM3lXSTBBOWhrcjE4YlA5NzZyUFRVdXZFdXNHS1pXQTNOaXFNNnFSbEhmQ3lKcXZOSzRJMVB2cTBySGt4RGxaM0pSN2FfMnFTVkNQMXkzdmR3bzdva0RJb0daamllQUg1RW1NM2lTSzR5eUcyQUswdWJLV3NpWEl4XzZkVEw5dlZzZjc1MGHSAd4BQVVfeXFMTVd4VnlUazFlb2pxM2o3b2VRZmtIVU1PY2RETm55XzRvUEpuVUlIR0RCNG9ZdHh6TW5NMFUxU21vMzZ2UTRiUmYwaW41N0oxNnVGNVQ4RURoblZpT2ZwYmY4NFo0RmdXS1RNdF8wN25fWm1fT1FxZUREZmxVNnhrVk1hZXRrY0FMd09TSjQ0Y18wY3NDaTlSdXdxeGhCd3BXdUMzZXdrLWthREkwaTNXT1RaZTQ1NFpoSlhabDQwOVl6MmgtZW5XRkpZc3BVUHVweXFlb0hKRDNxbXhIamZR?oc=5",
-  "date": "2026-11-16T08:00:00Z",
-  "source": "VIVA.co.id",
-  "snippet": "Mantan Plt Bupati Sabu Raijua Jadi Tersangka Korupsi Rp3,8 Miliar, Langsung Dijebloskan ke Rutan VIVA.co.id",
   "lang": "id",
   "sig": 15,
   "why": "capture",
